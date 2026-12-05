@@ -1,0 +1,37 @@
+{
+  "bridgeCardCount": 12,
+  "edgeCount": 1056,
+  "forgeTargetCount": 8,
+  "grammarNodeCount": 92,
+  "graphHashes": {
+    "edges.jsonl": "32bff107d8a6728fe88844fed9c9a56494dea04e7cfe19ff3ee683a58552bffe",
+    "nodes.jsonl": "c92e1b777379b78a149b5409db5aa6030ca94a261303b9a7e3d2072b1b79a42d"
+  },
+  "lessonCount": 12,
+  "nodeCount": 478,
+  "projections": {
+    "connectionsAndBridges.json": {
+      "bytes": 28143,
+      "sha256": "381c47325e7e64cd8ab70411a67f074e479bc6a48c514e84438ec9f6b3b7684c"
+    },
+    "grammarAtlas.json": {
+      "bytes": 94200,
+      "sha256": "9b9d81496dbdf8f7e17d937dbc8c1f581b40021dd159760d209f9d906964a880"
+    },
+    "levelVocabulary.json": {
+      "bytes": 189333,
+      "sha256": "73d0bfd12877dfb1d06e55829c59ae47eb08fca82d1048fd17143cb0cd4673eb"
+    },
+    "linkedLessons.json": {
+      "bytes": 353543,
+      "sha256": "525f4c654099d71ec8225e54bb975f99a7a3c6d3b621ea59f657f454dcf1f8ba"
+    },
+    "referenceTables.json": {
+      "bytes": 28742,
+      "sha256": "39c281a9e6809426af8591dbe048b3569681b79c4844043ac0385b436f98d1c9"
+    }
+  },
+  "referenceTableCount": 6,
+  "version": 1,
+  "vocabularyCount": 188
+}

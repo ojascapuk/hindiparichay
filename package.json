@@ -1,0 +1,35 @@
+{
+  "name": "hindiparichay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conversation-first, CEFR-aligned (A1-C2) Modern Standard Hindi learning portal taught through English and Russian.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build:vercel": "node scripts/verify_projections_node.mjs && tsc -b && vite build",
+    "build": "npm run content:build && npm run build:vercel",
+    "preview": "vite preview --host 127.0.0.1",
+    "content:catalog": "python3 scripts/catalog_materials.py",
+    "content:build": "python3 scripts/build_content.py",
+    "content:verify": "python3 scripts/verify_content.py",
+    "verify:projections": "node scripts/verify_projections_node.mjs",
+    "docker:test": "docker compose run --rm --build test",
+    "docker:vercel-check": "docker compose run --rm --build vercel-check",
+    "docker:preview": "docker compose up --build -d preview",
+    "docker:down": "docker compose down",
+    "test": "npm run content:build && npm run content:verify && npm run verify:projections && tsc -b && tsc -p tsconfig.test.json && python3 -m unittest discover -s tests -p 'test_*.py' -v && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5"
+  }
+}

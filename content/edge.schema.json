@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HindiParichay Knowledge Graph Edge",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "from", "to"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^edge:[a-z0-9][a-z0-9-]*$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "requires",
+        "teaches",
+        "practises-word",
+        "has-example",
+        "has-exercise",
+        "has-reading",
+        "has-practice",
+        "contains",
+        "related-concept",
+        "linguistic-relation",
+        "same-spelling",
+        "mentions-spelling"
+      ]
+    },
+    "from": {
+      "type": "string",
+      "pattern": "^(lesson|word|grammar|dialogue|example|exercise|reading|listening|table|connection|bridge|forge):[a-z0-9][a-z0-9-]*$"
+    },
+    "to": {
+      "type": "string",
+      "pattern": "^(lesson|word|grammar|dialogue|example|exercise|reading|listening|table|connection|bridge|forge):[a-z0-9][a-z0-9-]*$"
+    },
+    "metadata": {
+      "type": "object"
+    }
+  }
+}

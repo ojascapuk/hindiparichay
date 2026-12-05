@@ -1,0 +1,1056 @@
+{"from": "grammar:area-function-words", "id": "edge:contains-grammar-area-function-words-grammar-topic-particles-conjunctions", "metadata": {"layer": "topic"}, "to": "grammar:topic-particles-conjunctions", "type": "contains"}
+{"from": "grammar:area-modifiers", "id": "edge:contains-grammar-area-modifiers-grammar-topic-adjectives-adverbs", "metadata": {"layer": "topic"}, "to": "grammar:topic-adjectives-adverbs", "type": "contains"}
+{"from": "grammar:area-nouns-postpositions", "id": "edge:contains-grammar-area-nouns-postpositions-grammar-topic-case-postpositions", "metadata": {"layer": "topic"}, "to": "grammar:topic-case-postpositions", "type": "contains"}
+{"from": "grammar:area-nouns-postpositions", "id": "edge:contains-grammar-area-nouns-postpositions-grammar-topic-gender-number", "metadata": {"layer": "topic"}, "to": "grammar:topic-gender-number", "type": "contains"}
+{"from": "grammar:area-pronouns-honourifics-numerals", "id": "edge:contains-grammar-area-pronouns-honourifics-numerals-grammar-topic-pronouns-time", "metadata": {"layer": "topic"}, "to": "grammar:topic-pronouns-time", "type": "contains"}
+{"from": "grammar:area-script-phonology", "id": "edge:contains-grammar-area-script-phonology-grammar-topic-devanagari-contrasts", "metadata": {"layer": "topic"}, "to": "grammar:topic-devanagari-contrasts", "type": "contains"}
+{"from": "grammar:area-syntax", "id": "edge:contains-grammar-area-syntax-grammar-topic-clause-structure", "metadata": {"layer": "topic"}, "to": "grammar:topic-clause-structure", "type": "contains"}
+{"from": "grammar:area-verbs-aspect-alignment", "id": "edge:contains-grammar-area-verbs-aspect-alignment-grammar-topic-alignment-modality", "metadata": {"layer": "topic"}, "to": "grammar:topic-alignment-modality", "type": "contains"}
+{"from": "grammar:area-verbs-aspect-alignment", "id": "edge:contains-grammar-area-verbs-aspect-alignment-grammar-topic-aspect-tense", "metadata": {"layer": "topic"}, "to": "grammar:topic-aspect-tense", "type": "contains"}
+{"from": "grammar:area-verbs-aspect-alignment", "id": "edge:contains-grammar-area-verbs-aspect-alignment-grammar-topic-copula-present-past", "metadata": {"layer": "topic"}, "to": "grammar:topic-copula-present-past", "type": "contains"}
+{"from": "grammar:area-word-formation-strata", "id": "edge:contains-grammar-area-word-formation-strata-grammar-topic-strata-roots", "metadata": {"layer": "topic"}, "to": "grammar:topic-strata-roots", "type": "contains"}
+{"from": "grammar:rule-adjective-agreement", "id": "edge:contains-grammar-rule-adjective-agreement-grammar-ex-adjective-agreement", "metadata": {"layer": "example"}, "to": "grammar:ex-adjective-agreement", "type": "contains"}
+{"from": "grammar:rule-aspiration-retroflex", "id": "edge:contains-grammar-rule-aspiration-retroflex-grammar-ex-aspiration-retroflex", "metadata": {"layer": "example"}, "to": "grammar:ex-aspiration-retroflex", "type": "contains"}
+{"from": "grammar:rule-basic-numerals", "id": "edge:contains-grammar-rule-basic-numerals-grammar-ex-numerals", "metadata": {"layer": "example"}, "to": "grammar:ex-numerals", "type": "contains"}
+{"from": "grammar:rule-chahiye-dative", "id": "edge:contains-grammar-rule-chahiye-dative-grammar-ex-chahiye", "metadata": {"layer": "example"}, "to": "grammar:ex-chahiye", "type": "contains"}
+{"from": "grammar:rule-clock-time", "id": "edge:contains-grammar-rule-clock-time-grammar-ex-clock-time", "metadata": {"layer": "example"}, "to": "grammar:ex-clock-time", "type": "contains"}
+{"from": "grammar:rule-compound-postpositions", "id": "edge:contains-grammar-rule-compound-postpositions-grammar-ex-compound-postpositions", "metadata": {"layer": "example"}, "to": "grammar:ex-compound-postpositions", "type": "contains"}
+{"from": "grammar:rule-compound-verbs", "id": "edge:contains-grammar-rule-compound-verbs-grammar-ex-compound-verbs", "metadata": {"layer": "example"}, "to": "grammar:ex-compound-verbs", "type": "contains"}
+{"from": "grammar:rule-copula-present", "id": "edge:contains-grammar-rule-copula-present-grammar-ex-copula-present", "metadata": {"layer": "example"}, "to": "grammar:ex-copula-present", "type": "contains"}
+{"from": "grammar:rule-dative-experiencer", "id": "edge:contains-grammar-rule-dative-experiencer-grammar-ex-dative-experiencer", "metadata": {"layer": "example"}, "to": "grammar:ex-dative-experiencer", "type": "contains"}
+{"from": "grammar:rule-discourse-particles", "id": "edge:contains-grammar-rule-discourse-particles-grammar-ex-particles", "metadata": {"layer": "example"}, "to": "grammar:ex-particles", "type": "contains"}
+{"from": "grammar:rule-ergative-ne", "id": "edge:contains-grammar-rule-ergative-ne-grammar-ex-ergative-ne", "metadata": {"layer": "example"}, "to": "grammar:ex-ergative-ne", "type": "contains"}
+{"from": "grammar:rule-future-tense", "id": "edge:contains-grammar-rule-future-tense-grammar-ex-future-tense", "metadata": {"layer": "example"}, "to": "grammar:ex-future-tense", "type": "contains"}
+{"from": "grammar:rule-habitual-aspect", "id": "edge:contains-grammar-rule-habitual-aspect-grammar-ex-habitual-aspect", "metadata": {"layer": "example"}, "to": "grammar:ex-habitual-aspect", "type": "contains"}
+{"from": "grammar:rule-honourific-aap-tum", "id": "edge:contains-grammar-rule-honourific-aap-tum-grammar-ex-honourifics", "metadata": {"layer": "example"}, "to": "grammar:ex-honourifics", "type": "contains"}
+{"from": "grammar:rule-irregular-past-participles", "id": "edge:contains-grammar-rule-irregular-past-participles-grammar-ex-irregular-past", "metadata": {"layer": "example"}, "to": "grammar:ex-irregular-past", "type": "contains"}
+{"from": "grammar:rule-ki-complement-clauses", "id": "edge:contains-grammar-rule-ki-complement-clauses-grammar-ex-ki-clause", "metadata": {"layer": "example"}, "to": "grammar:ex-ki-clause", "type": "contains"}
+{"from": "grammar:rule-lexical-strata", "id": "edge:contains-grammar-rule-lexical-strata-grammar-ex-lexical-strata", "metadata": {"layer": "example"}, "to": "grammar:ex-lexical-strata", "type": "contains"}
+{"from": "grammar:rule-marked-masc-nouns", "id": "edge:contains-grammar-rule-marked-masc-nouns-grammar-ex-marked-masc", "metadata": {"layer": "example"}, "to": "grammar:ex-marked-masc", "type": "contains"}
+{"from": "grammar:rule-nasal-nukta-schwa", "id": "edge:contains-grammar-rule-nasal-nukta-schwa-grammar-ex-nasal-nukta-schwa", "metadata": {"layer": "example"}, "to": "grammar:ex-nasal-nukta-schwa", "type": "contains"}
+{"from": "grammar:rule-noun-gender-basics", "id": "edge:contains-grammar-rule-noun-gender-basics-grammar-ex-noun-gender", "metadata": {"layer": "example"}, "to": "grammar:ex-noun-gender", "type": "contains"}
+{"from": "grammar:rule-noun-plurals", "id": "edge:contains-grammar-rule-noun-plurals-grammar-ex-noun-plurals", "metadata": {"layer": "example"}, "to": "grammar:ex-noun-plurals", "type": "contains"}
+{"from": "grammar:rule-obligative-constructions", "id": "edge:contains-grammar-rule-obligative-constructions-grammar-ex-obligative", "metadata": {"layer": "example"}, "to": "grammar:ex-obligative", "type": "contains"}
+{"from": "grammar:rule-oblique-singular", "id": "edge:contains-grammar-rule-oblique-singular-grammar-ex-oblique-singular", "metadata": {"layer": "example"}, "to": "grammar:ex-oblique-singular", "type": "contains"}
+{"from": "grammar:rule-opinion-frames", "id": "edge:contains-grammar-rule-opinion-frames-grammar-ex-opinion-frames", "metadata": {"layer": "example"}, "to": "grammar:ex-opinion-frames", "type": "contains"}
+{"from": "grammar:rule-past-copula", "id": "edge:contains-grammar-rule-past-copula-grammar-ex-past-copula", "metadata": {"layer": "example"}, "to": "grammar:ex-past-copula", "type": "contains"}
+{"from": "grammar:rule-polite-imperatives", "id": "edge:contains-grammar-rule-polite-imperatives-grammar-ex-polite-imperatives", "metadata": {"layer": "example"}, "to": "grammar:ex-polite-imperatives", "type": "contains"}
+{"from": "grammar:rule-polite-requests", "id": "edge:contains-grammar-rule-polite-requests-grammar-ex-polite-requests", "metadata": {"layer": "example"}, "to": "grammar:ex-polite-requests", "type": "contains"}
+{"from": "grammar:rule-possession-ke-paas", "id": "edge:contains-grammar-rule-possession-ke-paas-grammar-ex-possession-split", "metadata": {"layer": "example"}, "to": "grammar:ex-possession-split", "type": "contains"}
+{"from": "grammar:rule-possessive-body-parts", "id": "edge:contains-grammar-rule-possessive-body-parts-grammar-ex-pronoun-oblique", "metadata": {"layer": "example"}, "to": "grammar:ex-pronoun-oblique", "type": "contains"}
+{"from": "grammar:rule-possessive-ka-ke-ki", "id": "edge:contains-grammar-rule-possessive-ka-ke-ki-grammar-ex-possessive-ka-ke-ki", "metadata": {"layer": "example"}, "to": "grammar:ex-possessive-ka-ke-ki", "type": "contains"}
+{"from": "grammar:rule-progressive-aspect", "id": "edge:contains-grammar-rule-progressive-aspect-grammar-ex-progressive-aspect", "metadata": {"layer": "example"}, "to": "grammar:ex-progressive-aspect", "type": "contains"}
+{"from": "grammar:rule-reason-conjunctions", "id": "edge:contains-grammar-rule-reason-conjunctions-grammar-ex-reason-conjunctions", "metadata": {"layer": "example"}, "to": "grammar:ex-reason-conjunctions", "type": "contains"}
+{"from": "grammar:rule-simple-postpositions", "id": "edge:contains-grammar-rule-simple-postpositions-grammar-ex-simple-postpositions", "metadata": {"layer": "example"}, "to": "grammar:ex-simple-postpositions", "type": "contains"}
+{"from": "grammar:rule-sov-order", "id": "edge:contains-grammar-rule-sov-order-grammar-ex-sov-order", "metadata": {"layer": "example"}, "to": "grammar:ex-sov-order", "type": "contains"}
+{"from": "grammar:rule-subjunctive-suggestions", "id": "edge:contains-grammar-rule-subjunctive-suggestions-grammar-ex-subjunctive", "metadata": {"layer": "example"}, "to": "grammar:ex-subjunctive", "type": "contains"}
+{"from": "grammar:rule-time-postpositions", "id": "edge:contains-grammar-rule-time-postpositions-grammar-ex-time-postpositions", "metadata": {"layer": "example"}, "to": "grammar:ex-time-postpositions", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-function-words", "metadata": {"layer": "area"}, "to": "grammar:area-function-words", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-modifiers", "metadata": {"layer": "area"}, "to": "grammar:area-modifiers", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-nouns-postpositions", "metadata": {"layer": "area"}, "to": "grammar:area-nouns-postpositions", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-pronouns-honourifics-numerals", "metadata": {"layer": "area"}, "to": "grammar:area-pronouns-honourifics-numerals", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-script-phonology", "metadata": {"layer": "area"}, "to": "grammar:area-script-phonology", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-syntax", "metadata": {"layer": "area"}, "to": "grammar:area-syntax", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-verbs-aspect-alignment", "metadata": {"layer": "area"}, "to": "grammar:area-verbs-aspect-alignment", "type": "contains"}
+{"from": "grammar:system-hindi", "id": "edge:contains-grammar-system-hindi-grammar-area-word-formation-strata", "metadata": {"layer": "area"}, "to": "grammar:area-word-formation-strata", "type": "contains"}
+{"from": "grammar:topic-adjectives-adverbs", "id": "edge:contains-grammar-topic-adjectives-adverbs-grammar-rule-adjective-agreement", "metadata": {"layer": "rule"}, "to": "grammar:rule-adjective-agreement", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-chahiye-dative", "metadata": {"layer": "rule"}, "to": "grammar:rule-chahiye-dative", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-compound-verbs", "metadata": {"layer": "rule"}, "to": "grammar:rule-compound-verbs", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-dative-experiencer", "metadata": {"layer": "rule"}, "to": "grammar:rule-dative-experiencer", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-ergative-ne", "metadata": {"layer": "rule"}, "to": "grammar:rule-ergative-ne", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-irregular-past-participles", "metadata": {"layer": "rule"}, "to": "grammar:rule-irregular-past-participles", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-obligative-constructions", "metadata": {"layer": "rule"}, "to": "grammar:rule-obligative-constructions", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-polite-imperatives", "metadata": {"layer": "rule"}, "to": "grammar:rule-polite-imperatives", "type": "contains"}
+{"from": "grammar:topic-alignment-modality", "id": "edge:contains-grammar-topic-alignment-modality-grammar-rule-polite-requests", "metadata": {"layer": "rule"}, "to": "grammar:rule-polite-requests", "type": "contains"}
+{"from": "grammar:topic-aspect-tense", "id": "edge:contains-grammar-topic-aspect-tense-grammar-rule-future-tense", "metadata": {"layer": "rule"}, "to": "grammar:rule-future-tense", "type": "contains"}
+{"from": "grammar:topic-aspect-tense", "id": "edge:contains-grammar-topic-aspect-tense-grammar-rule-habitual-aspect", "metadata": {"layer": "rule"}, "to": "grammar:rule-habitual-aspect", "type": "contains"}
+{"from": "grammar:topic-aspect-tense", "id": "edge:contains-grammar-topic-aspect-tense-grammar-rule-progressive-aspect", "metadata": {"layer": "rule"}, "to": "grammar:rule-progressive-aspect", "type": "contains"}
+{"from": "grammar:topic-aspect-tense", "id": "edge:contains-grammar-topic-aspect-tense-grammar-rule-subjunctive-suggestions", "metadata": {"layer": "rule"}, "to": "grammar:rule-subjunctive-suggestions", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-compound-postpositions", "metadata": {"layer": "rule"}, "to": "grammar:rule-compound-postpositions", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-oblique-singular", "metadata": {"layer": "rule"}, "to": "grammar:rule-oblique-singular", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-possession-ke-paas", "metadata": {"layer": "rule"}, "to": "grammar:rule-possession-ke-paas", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-possessive-ka-ke-ki", "metadata": {"layer": "rule"}, "to": "grammar:rule-possessive-ka-ke-ki", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-simple-postpositions", "metadata": {"layer": "rule"}, "to": "grammar:rule-simple-postpositions", "type": "contains"}
+{"from": "grammar:topic-case-postpositions", "id": "edge:contains-grammar-topic-case-postpositions-grammar-rule-time-postpositions", "metadata": {"layer": "rule"}, "to": "grammar:rule-time-postpositions", "type": "contains"}
+{"from": "grammar:topic-clause-structure", "id": "edge:contains-grammar-topic-clause-structure-grammar-rule-ki-complement-clauses", "metadata": {"layer": "rule"}, "to": "grammar:rule-ki-complement-clauses", "type": "contains"}
+{"from": "grammar:topic-clause-structure", "id": "edge:contains-grammar-topic-clause-structure-grammar-rule-opinion-frames", "metadata": {"layer": "rule"}, "to": "grammar:rule-opinion-frames", "type": "contains"}
+{"from": "grammar:topic-clause-structure", "id": "edge:contains-grammar-topic-clause-structure-grammar-rule-sov-order", "metadata": {"layer": "rule"}, "to": "grammar:rule-sov-order", "type": "contains"}
+{"from": "grammar:topic-copula-present-past", "id": "edge:contains-grammar-topic-copula-present-past-grammar-rule-copula-present", "metadata": {"layer": "rule"}, "to": "grammar:rule-copula-present", "type": "contains"}
+{"from": "grammar:topic-copula-present-past", "id": "edge:contains-grammar-topic-copula-present-past-grammar-rule-past-copula", "metadata": {"layer": "rule"}, "to": "grammar:rule-past-copula", "type": "contains"}
+{"from": "grammar:topic-devanagari-contrasts", "id": "edge:contains-grammar-topic-devanagari-contrasts-grammar-rule-aspiration-retroflex", "metadata": {"layer": "rule"}, "to": "grammar:rule-aspiration-retroflex", "type": "contains"}
+{"from": "grammar:topic-devanagari-contrasts", "id": "edge:contains-grammar-topic-devanagari-contrasts-grammar-rule-nasal-nukta-schwa", "metadata": {"layer": "rule"}, "to": "grammar:rule-nasal-nukta-schwa", "type": "contains"}
+{"from": "grammar:topic-gender-number", "id": "edge:contains-grammar-topic-gender-number-grammar-rule-marked-masc-nouns", "metadata": {"layer": "rule"}, "to": "grammar:rule-marked-masc-nouns", "type": "contains"}
+{"from": "grammar:topic-gender-number", "id": "edge:contains-grammar-topic-gender-number-grammar-rule-noun-gender-basics", "metadata": {"layer": "rule"}, "to": "grammar:rule-noun-gender-basics", "type": "contains"}
+{"from": "grammar:topic-gender-number", "id": "edge:contains-grammar-topic-gender-number-grammar-rule-noun-plurals", "metadata": {"layer": "rule"}, "to": "grammar:rule-noun-plurals", "type": "contains"}
+{"from": "grammar:topic-particles-conjunctions", "id": "edge:contains-grammar-topic-particles-conjunctions-grammar-rule-discourse-particles", "metadata": {"layer": "rule"}, "to": "grammar:rule-discourse-particles", "type": "contains"}
+{"from": "grammar:topic-particles-conjunctions", "id": "edge:contains-grammar-topic-particles-conjunctions-grammar-rule-reason-conjunctions", "metadata": {"layer": "rule"}, "to": "grammar:rule-reason-conjunctions", "type": "contains"}
+{"from": "grammar:topic-pronouns-time", "id": "edge:contains-grammar-topic-pronouns-time-grammar-rule-basic-numerals", "metadata": {"layer": "rule"}, "to": "grammar:rule-basic-numerals", "type": "contains"}
+{"from": "grammar:topic-pronouns-time", "id": "edge:contains-grammar-topic-pronouns-time-grammar-rule-clock-time", "metadata": {"layer": "rule"}, "to": "grammar:rule-clock-time", "type": "contains"}
+{"from": "grammar:topic-pronouns-time", "id": "edge:contains-grammar-topic-pronouns-time-grammar-rule-honourific-aap-tum", "metadata": {"layer": "rule"}, "to": "grammar:rule-honourific-aap-tum", "type": "contains"}
+{"from": "grammar:topic-pronouns-time", "id": "edge:contains-grammar-topic-pronouns-time-grammar-rule-possessive-body-parts", "metadata": {"layer": "rule"}, "to": "grammar:rule-possessive-body-parts", "type": "contains"}
+{"from": "grammar:topic-strata-roots", "id": "edge:contains-grammar-topic-strata-roots-grammar-rule-lexical-strata", "metadata": {"layer": "rule"}, "to": "grammar:rule-lexical-strata", "type": "contains"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-example-lesson-a1-01-first-connections-example-a1-01-ex1", "to": "example:a1-01-ex1", "type": "has-example"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-example-lesson-a1-01-first-connections-example-a1-01-ex2", "to": "example:a1-01-ex2", "type": "has-example"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-example-lesson-a1-01-first-connections-example-a1-01-ex3", "to": "example:a1-01-ex3", "type": "has-example"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-example-lesson-a1-01-first-connections-example-a1-01-ex4", "to": "example:a1-01-ex4", "type": "has-example"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-example-lesson-a1-02-chai-stall-cafe-example-a1-02-ex1", "to": "example:a1-02-ex1", "type": "has-example"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-example-lesson-a1-02-chai-stall-cafe-example-a1-02-ex2", "to": "example:a1-02-ex2", "type": "has-example"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-example-lesson-a1-02-chai-stall-cafe-example-a1-02-ex3", "to": "example:a1-02-ex3", "type": "has-example"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-example-lesson-a1-02-chai-stall-cafe-example-a1-02-ex4", "to": "example:a1-02-ex4", "type": "has-example"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-example-lesson-a1-03-city-directions-example-a1-03-ex1", "to": "example:a1-03-ex1", "type": "has-example"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-example-lesson-a1-03-city-directions-example-a1-03-ex2", "to": "example:a1-03-ex2", "type": "has-example"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-example-lesson-a1-03-city-directions-example-a1-03-ex3", "to": "example:a1-03-ex3", "type": "has-example"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-example-lesson-a1-03-city-directions-example-a1-03-ex4", "to": "example:a1-03-ex4", "type": "has-example"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-example-lesson-a1-04-local-market-shop-example-a1-04-ex1", "to": "example:a1-04-ex1", "type": "has-example"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-example-lesson-a1-04-local-market-shop-example-a1-04-ex2", "to": "example:a1-04-ex2", "type": "has-example"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-example-lesson-a1-04-local-market-shop-example-a1-04-ex3", "to": "example:a1-04-ex3", "type": "has-example"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-example-lesson-a1-04-local-market-shop-example-a1-04-ex4", "to": "example:a1-04-ex4", "type": "has-example"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-example-lesson-a1-05-home-and-family-example-a1-05-ex1", "to": "example:a1-05-ex1", "type": "has-example"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-example-lesson-a1-05-home-and-family-example-a1-05-ex2", "to": "example:a1-05-ex2", "type": "has-example"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-example-lesson-a1-05-home-and-family-example-a1-05-ex3", "to": "example:a1-05-ex3", "type": "has-example"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-example-lesson-a1-05-home-and-family-example-a1-05-ex4", "to": "example:a1-05-ex4", "type": "has-example"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-example-lesson-a1-06-daily-routine-example-a1-06-ex1", "to": "example:a1-06-ex1", "type": "has-example"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-example-lesson-a1-06-daily-routine-example-a1-06-ex2", "to": "example:a1-06-ex2", "type": "has-example"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-example-lesson-a1-06-daily-routine-example-a1-06-ex3", "to": "example:a1-06-ex3", "type": "has-example"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-example-lesson-a1-06-daily-routine-example-a1-06-ex4", "to": "example:a1-06-ex4", "type": "has-example"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-example-lesson-a2-01-travel-train-tickets-example-a2-01-ex1", "to": "example:a2-01-ex1", "type": "has-example"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-example-lesson-a2-01-travel-train-tickets-example-a2-01-ex2", "to": "example:a2-01-ex2", "type": "has-example"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-example-lesson-a2-01-travel-train-tickets-example-a2-01-ex3", "to": "example:a2-01-ex3", "type": "has-example"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-example-lesson-a2-01-travel-train-tickets-example-a2-01-ex4", "to": "example:a2-01-ex4", "type": "has-example"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-example-lesson-a2-02-practical-health-needs-example-a2-02-ex1", "to": "example:a2-02-ex1", "type": "has-example"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-example-lesson-a2-02-practical-health-needs-example-a2-02-ex2", "to": "example:a2-02-ex2", "type": "has-example"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-example-lesson-a2-02-practical-health-needs-example-a2-02-ex3", "to": "example:a2-02-ex3", "type": "has-example"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-example-lesson-a2-02-practical-health-needs-example-a2-02-ex4", "to": "example:a2-02-ex4", "type": "has-example"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-example-lesson-a2-03-weekend-stories-example-a2-03-ex1", "to": "example:a2-03-ex1", "type": "has-example"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-example-lesson-a2-03-weekend-stories-example-a2-03-ex2", "to": "example:a2-03-ex2", "type": "has-example"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-example-lesson-a2-03-weekend-stories-example-a2-03-ex3", "to": "example:a2-03-ex3", "type": "has-example"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-example-lesson-a2-03-weekend-stories-example-a2-03-ex4", "to": "example:a2-03-ex4", "type": "has-example"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-example-lesson-a2-04-invitations-and-plans-example-a2-04-ex1", "to": "example:a2-04-ex1", "type": "has-example"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-example-lesson-a2-04-invitations-and-plans-example-a2-04-ex2", "to": "example:a2-04-ex2", "type": "has-example"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-example-lesson-a2-04-invitations-and-plans-example-a2-04-ex3", "to": "example:a2-04-ex3", "type": "has-example"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-example-lesson-a2-04-invitations-and-plans-example-a2-04-ex4", "to": "example:a2-04-ex4", "type": "has-example"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-example-lesson-a2-05-hotel-stay-example-a2-05-ex1", "to": "example:a2-05-ex1", "type": "has-example"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-example-lesson-a2-05-hotel-stay-example-a2-05-ex2", "to": "example:a2-05-ex2", "type": "has-example"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-example-lesson-a2-05-hotel-stay-example-a2-05-ex3", "to": "example:a2-05-ex3", "type": "has-example"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-example-lesson-a2-05-hotel-stay-example-a2-05-ex4", "to": "example:a2-05-ex4", "type": "has-example"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-example-lesson-a2-06-conversation-repair-example-a2-06-ex1", "to": "example:a2-06-ex1", "type": "has-example"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-example-lesson-a2-06-conversation-repair-example-a2-06-ex2", "to": "example:a2-06-ex2", "type": "has-example"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-example-lesson-a2-06-conversation-repair-example-a2-06-ex3", "to": "example:a2-06-ex3", "type": "has-example"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-example-lesson-a2-06-conversation-repair-example-a2-06-ex4", "to": "example:a2-06-ex4", "type": "has-example"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-exercise-lesson-a1-01-first-connections-exercise-a1-01-chk1", "to": "exercise:a1-01-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-exercise-lesson-a1-01-first-connections-exercise-a1-01-chk2", "to": "exercise:a1-01-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-exercise-lesson-a1-01-first-connections-exercise-a1-01-chk3", "to": "exercise:a1-01-chk3", "type": "has-exercise"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-exercise-lesson-a1-02-chai-stall-cafe-exercise-a1-02-chk1", "to": "exercise:a1-02-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-exercise-lesson-a1-02-chai-stall-cafe-exercise-a1-02-chk2", "to": "exercise:a1-02-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-exercise-lesson-a1-02-chai-stall-cafe-exercise-a1-02-chk3", "to": "exercise:a1-02-chk3", "type": "has-exercise"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-exercise-lesson-a1-03-city-directions-exercise-a1-03-chk1", "to": "exercise:a1-03-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-exercise-lesson-a1-03-city-directions-exercise-a1-03-chk2", "to": "exercise:a1-03-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-exercise-lesson-a1-03-city-directions-exercise-a1-03-chk3", "to": "exercise:a1-03-chk3", "type": "has-exercise"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-exercise-lesson-a1-04-local-market-shop-exercise-a1-04-chk1", "to": "exercise:a1-04-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-exercise-lesson-a1-04-local-market-shop-exercise-a1-04-chk2", "to": "exercise:a1-04-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-exercise-lesson-a1-04-local-market-shop-exercise-a1-04-chk3", "to": "exercise:a1-04-chk3", "type": "has-exercise"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-exercise-lesson-a1-05-home-and-family-exercise-a1-05-chk1", "to": "exercise:a1-05-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-exercise-lesson-a1-05-home-and-family-exercise-a1-05-chk2", "to": "exercise:a1-05-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-exercise-lesson-a1-05-home-and-family-exercise-a1-05-chk3", "to": "exercise:a1-05-chk3", "type": "has-exercise"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-exercise-lesson-a1-06-daily-routine-exercise-a1-06-chk1", "to": "exercise:a1-06-chk1", "type": "has-exercise"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-exercise-lesson-a1-06-daily-routine-exercise-a1-06-chk2", "to": "exercise:a1-06-chk2", "type": "has-exercise"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-exercise-lesson-a1-06-daily-routine-exercise-a1-06-chk3", "to": "exercise:a1-06-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-exercise-lesson-a2-01-travel-train-tickets-exercise-a2-01-chk1", "to": "exercise:a2-01-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-exercise-lesson-a2-01-travel-train-tickets-exercise-a2-01-chk2", "to": "exercise:a2-01-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-exercise-lesson-a2-01-travel-train-tickets-exercise-a2-01-chk3", "to": "exercise:a2-01-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-exercise-lesson-a2-02-practical-health-needs-exercise-a2-02-chk1", "to": "exercise:a2-02-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-exercise-lesson-a2-02-practical-health-needs-exercise-a2-02-chk2", "to": "exercise:a2-02-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-exercise-lesson-a2-02-practical-health-needs-exercise-a2-02-chk3", "to": "exercise:a2-02-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-exercise-lesson-a2-03-weekend-stories-exercise-a2-03-chk1", "to": "exercise:a2-03-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-exercise-lesson-a2-03-weekend-stories-exercise-a2-03-chk2", "to": "exercise:a2-03-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-exercise-lesson-a2-03-weekend-stories-exercise-a2-03-chk3", "to": "exercise:a2-03-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-exercise-lesson-a2-04-invitations-and-plans-exercise-a2-04-chk1", "to": "exercise:a2-04-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-exercise-lesson-a2-04-invitations-and-plans-exercise-a2-04-chk2", "to": "exercise:a2-04-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-exercise-lesson-a2-04-invitations-and-plans-exercise-a2-04-chk3", "to": "exercise:a2-04-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-exercise-lesson-a2-05-hotel-stay-exercise-a2-05-chk1", "to": "exercise:a2-05-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-exercise-lesson-a2-05-hotel-stay-exercise-a2-05-chk2", "to": "exercise:a2-05-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-exercise-lesson-a2-05-hotel-stay-exercise-a2-05-chk3", "to": "exercise:a2-05-chk3", "type": "has-exercise"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-exercise-lesson-a2-06-conversation-repair-exercise-a2-06-chk1", "to": "exercise:a2-06-chk1", "type": "has-exercise"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-exercise-lesson-a2-06-conversation-repair-exercise-a2-06-chk2", "to": "exercise:a2-06-chk2", "type": "has-exercise"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-exercise-lesson-a2-06-conversation-repair-exercise-a2-06-chk3", "to": "exercise:a2-06-chk3", "type": "has-exercise"}
+{"from": "listening:a1-01-intro-clip", "id": "edge:has-exercise-listening-a1-01-intro-clip-exercise-a1-01-ls1", "to": "exercise:a1-01-ls1", "type": "has-exercise"}
+{"from": "listening:a1-02-order-clip", "id": "edge:has-exercise-listening-a1-02-order-clip-exercise-a1-02-ls1", "to": "exercise:a1-02-ls1", "type": "has-exercise"}
+{"from": "listening:a1-03-directions-clip", "id": "edge:has-exercise-listening-a1-03-directions-clip-exercise-a1-03-ls1", "to": "exercise:a1-03-ls1", "type": "has-exercise"}
+{"from": "listening:a1-04-stall-clip", "id": "edge:has-exercise-listening-a1-04-stall-clip-exercise-a1-04-ls1", "to": "exercise:a1-04-ls1", "type": "has-exercise"}
+{"from": "listening:a1-05-family-clip", "id": "edge:has-exercise-listening-a1-05-family-clip-exercise-a1-05-ls1", "to": "exercise:a1-05-ls1", "type": "has-exercise"}
+{"from": "listening:a1-06-routine-clip", "id": "edge:has-exercise-listening-a1-06-routine-clip-exercise-a1-06-ls1", "to": "exercise:a1-06-ls1", "type": "has-exercise"}
+{"from": "listening:a2-01-station-clip", "id": "edge:has-exercise-listening-a2-01-station-clip-exercise-a2-01-ls1", "to": "exercise:a2-01-ls1", "type": "has-exercise"}
+{"from": "listening:a2-02-clinic-clip", "id": "edge:has-exercise-listening-a2-02-clinic-clip-exercise-a2-02-ls1", "to": "exercise:a2-02-ls1", "type": "has-exercise"}
+{"from": "listening:a2-03-story-clip", "id": "edge:has-exercise-listening-a2-03-story-clip-exercise-a2-03-ls1", "to": "exercise:a2-03-ls1", "type": "has-exercise"}
+{"from": "listening:a2-04-invite-clip", "id": "edge:has-exercise-listening-a2-04-invite-clip-exercise-a2-04-ls1", "to": "exercise:a2-04-ls1", "type": "has-exercise"}
+{"from": "listening:a2-05-hotel-clip", "id": "edge:has-exercise-listening-a2-05-hotel-clip-exercise-a2-05-ls1", "to": "exercise:a2-05-ls1", "type": "has-exercise"}
+{"from": "listening:a2-06-repair-clip", "id": "edge:has-exercise-listening-a2-06-repair-clip-exercise-a2-06-ls1", "to": "exercise:a2-06-ls1", "type": "has-exercise"}
+{"from": "reading:a1-01-welcome-note", "id": "edge:has-exercise-reading-a1-01-welcome-note-exercise-a1-01-rd1", "to": "exercise:a1-01-rd1", "type": "has-exercise"}
+{"from": "reading:a1-01-welcome-note", "id": "edge:has-exercise-reading-a1-01-welcome-note-exercise-a1-01-rd2", "to": "exercise:a1-01-rd2", "type": "has-exercise"}
+{"from": "reading:a1-02-cafe-board", "id": "edge:has-exercise-reading-a1-02-cafe-board-exercise-a1-02-rd1", "to": "exercise:a1-02-rd1", "type": "has-exercise"}
+{"from": "reading:a1-02-cafe-board", "id": "edge:has-exercise-reading-a1-02-cafe-board-exercise-a1-02-rd2", "to": "exercise:a1-02-rd2", "type": "has-exercise"}
+{"from": "reading:a1-03-neighbourhood-map", "id": "edge:has-exercise-reading-a1-03-neighbourhood-map-exercise-a1-03-rd1", "to": "exercise:a1-03-rd1", "type": "has-exercise"}
+{"from": "reading:a1-03-neighbourhood-map", "id": "edge:has-exercise-reading-a1-03-neighbourhood-map-exercise-a1-03-rd2", "to": "exercise:a1-03-rd2", "type": "has-exercise"}
+{"from": "reading:a1-04-market-list", "id": "edge:has-exercise-reading-a1-04-market-list-exercise-a1-04-rd1", "to": "exercise:a1-04-rd1", "type": "has-exercise"}
+{"from": "reading:a1-04-market-list", "id": "edge:has-exercise-reading-a1-04-market-list-exercise-a1-04-rd2", "to": "exercise:a1-04-rd2", "type": "has-exercise"}
+{"from": "reading:a1-05-family-home", "id": "edge:has-exercise-reading-a1-05-family-home-exercise-a1-05-rd1", "to": "exercise:a1-05-rd1", "type": "has-exercise"}
+{"from": "reading:a1-05-family-home", "id": "edge:has-exercise-reading-a1-05-family-home-exercise-a1-05-rd2", "to": "exercise:a1-05-rd2", "type": "has-exercise"}
+{"from": "reading:a1-06-routine-journal", "id": "edge:has-exercise-reading-a1-06-routine-journal-exercise-a1-06-rd1", "to": "exercise:a1-06-rd1", "type": "has-exercise"}
+{"from": "reading:a1-06-routine-journal", "id": "edge:has-exercise-reading-a1-06-routine-journal-exercise-a1-06-rd2", "to": "exercise:a1-06-rd2", "type": "has-exercise"}
+{"from": "reading:a2-01-train-announcement", "id": "edge:has-exercise-reading-a2-01-train-announcement-exercise-a2-01-rd1", "to": "exercise:a2-01-rd1", "type": "has-exercise"}
+{"from": "reading:a2-01-train-announcement", "id": "edge:has-exercise-reading-a2-01-train-announcement-exercise-a2-01-rd2", "to": "exercise:a2-01-rd2", "type": "has-exercise"}
+{"from": "reading:a2-02-pharmacy-note", "id": "edge:has-exercise-reading-a2-02-pharmacy-note-exercise-a2-02-rd1", "to": "exercise:a2-02-rd1", "type": "has-exercise"}
+{"from": "reading:a2-02-pharmacy-note", "id": "edge:has-exercise-reading-a2-02-pharmacy-note-exercise-a2-02-rd2", "to": "exercise:a2-02-rd2", "type": "has-exercise"}
+{"from": "reading:a2-03-weekend-diary", "id": "edge:has-exercise-reading-a2-03-weekend-diary-exercise-a2-03-rd1", "to": "exercise:a2-03-rd1", "type": "has-exercise"}
+{"from": "reading:a2-03-weekend-diary", "id": "edge:has-exercise-reading-a2-03-weekend-diary-exercise-a2-03-rd2", "to": "exercise:a2-03-rd2", "type": "has-exercise"}
+{"from": "reading:a2-04-invitation-message", "id": "edge:has-exercise-reading-a2-04-invitation-message-exercise-a2-04-rd1", "to": "exercise:a2-04-rd1", "type": "has-exercise"}
+{"from": "reading:a2-04-invitation-message", "id": "edge:has-exercise-reading-a2-04-invitation-message-exercise-a2-04-rd2", "to": "exercise:a2-04-rd2", "type": "has-exercise"}
+{"from": "reading:a2-05-hotel-card", "id": "edge:has-exercise-reading-a2-05-hotel-card-exercise-a2-05-rd1", "to": "exercise:a2-05-rd1", "type": "has-exercise"}
+{"from": "reading:a2-05-hotel-card", "id": "edge:has-exercise-reading-a2-05-hotel-card-exercise-a2-05-rd2", "to": "exercise:a2-05-rd2", "type": "has-exercise"}
+{"from": "reading:a2-06-study-reflection", "id": "edge:has-exercise-reading-a2-06-study-reflection-exercise-a2-06-rd1", "to": "exercise:a2-06-rd1", "type": "has-exercise"}
+{"from": "reading:a2-06-study-reflection", "id": "edge:has-exercise-reading-a2-06-study-reflection-exercise-a2-06-rd2", "to": "exercise:a2-06-rd2", "type": "has-exercise"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-practice-lesson-a1-01-first-connections-dialogue-a1-01-first-connections", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-01-first-connections", "type": "has-practice"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-practice-lesson-a1-01-first-connections-listening-a1-01-intro-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-01-intro-clip", "type": "has-practice"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-practice-lesson-a1-02-chai-stall-cafe-dialogue-a1-02-chai-stall-cafe", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-02-chai-stall-cafe", "type": "has-practice"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-practice-lesson-a1-02-chai-stall-cafe-listening-a1-02-order-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-02-order-clip", "type": "has-practice"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-practice-lesson-a1-03-city-directions-dialogue-a1-03-city-directions", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-03-city-directions", "type": "has-practice"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-practice-lesson-a1-03-city-directions-listening-a1-03-directions-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-03-directions-clip", "type": "has-practice"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-practice-lesson-a1-04-local-market-shop-dialogue-a1-04-local-market-shop", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-04-local-market-shop", "type": "has-practice"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-practice-lesson-a1-04-local-market-shop-listening-a1-04-stall-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-04-stall-clip", "type": "has-practice"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-practice-lesson-a1-05-home-and-family-dialogue-a1-05-home-and-family", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-05-home-and-family", "type": "has-practice"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-practice-lesson-a1-05-home-and-family-listening-a1-05-family-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-05-family-clip", "type": "has-practice"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-practice-lesson-a1-06-daily-routine-dialogue-a1-06-daily-routine", "metadata": {"kind": "dialogue"}, "to": "dialogue:a1-06-daily-routine", "type": "has-practice"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-practice-lesson-a1-06-daily-routine-listening-a1-06-routine-clip", "metadata": {"kind": "listening"}, "to": "listening:a1-06-routine-clip", "type": "has-practice"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-practice-lesson-a2-01-travel-train-tickets-dialogue-a2-01-travel-train-tickets", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-01-travel-train-tickets", "type": "has-practice"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-practice-lesson-a2-01-travel-train-tickets-listening-a2-01-station-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-01-station-clip", "type": "has-practice"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-practice-lesson-a2-02-practical-health-needs-dialogue-a2-02-practical-health-needs", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-02-practical-health-needs", "type": "has-practice"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-practice-lesson-a2-02-practical-health-needs-listening-a2-02-clinic-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-02-clinic-clip", "type": "has-practice"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-practice-lesson-a2-03-weekend-stories-dialogue-a2-03-weekend-stories", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-03-weekend-stories", "type": "has-practice"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-practice-lesson-a2-03-weekend-stories-listening-a2-03-story-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-03-story-clip", "type": "has-practice"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-practice-lesson-a2-04-invitations-and-plans-dialogue-a2-04-invitations-and-plans", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-04-invitations-and-plans", "type": "has-practice"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-practice-lesson-a2-04-invitations-and-plans-listening-a2-04-invite-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-04-invite-clip", "type": "has-practice"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-practice-lesson-a2-05-hotel-stay-dialogue-a2-05-hotel-stay", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-05-hotel-stay", "type": "has-practice"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-practice-lesson-a2-05-hotel-stay-listening-a2-05-hotel-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-05-hotel-clip", "type": "has-practice"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-practice-lesson-a2-06-conversation-repair-dialogue-a2-06-conversation-repair", "metadata": {"kind": "dialogue"}, "to": "dialogue:a2-06-conversation-repair", "type": "has-practice"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-practice-lesson-a2-06-conversation-repair-listening-a2-06-repair-clip", "metadata": {"kind": "listening"}, "to": "listening:a2-06-repair-clip", "type": "has-practice"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:has-reading-lesson-a1-01-first-connections-reading-a1-01-welcome-note", "to": "reading:a1-01-welcome-note", "type": "has-reading"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:has-reading-lesson-a1-02-chai-stall-cafe-reading-a1-02-cafe-board", "to": "reading:a1-02-cafe-board", "type": "has-reading"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:has-reading-lesson-a1-03-city-directions-reading-a1-03-neighbourhood-map", "to": "reading:a1-03-neighbourhood-map", "type": "has-reading"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:has-reading-lesson-a1-04-local-market-shop-reading-a1-04-market-list", "to": "reading:a1-04-market-list", "type": "has-reading"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:has-reading-lesson-a1-05-home-and-family-reading-a1-05-family-home", "to": "reading:a1-05-family-home", "type": "has-reading"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:has-reading-lesson-a1-06-daily-routine-reading-a1-06-routine-journal", "to": "reading:a1-06-routine-journal", "type": "has-reading"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:has-reading-lesson-a2-01-travel-train-tickets-reading-a2-01-train-announcement", "to": "reading:a2-01-train-announcement", "type": "has-reading"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:has-reading-lesson-a2-02-practical-health-needs-reading-a2-02-pharmacy-note", "to": "reading:a2-02-pharmacy-note", "type": "has-reading"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:has-reading-lesson-a2-03-weekend-stories-reading-a2-03-weekend-diary", "to": "reading:a2-03-weekend-diary", "type": "has-reading"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:has-reading-lesson-a2-04-invitations-and-plans-reading-a2-04-invitation-message", "to": "reading:a2-04-invitation-message", "type": "has-reading"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:has-reading-lesson-a2-05-hotel-stay-reading-a2-05-hotel-card", "to": "reading:a2-05-hotel-card", "type": "has-reading"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:has-reading-lesson-a2-06-conversation-repair-reading-a2-06-study-reflection", "to": "reading:a2-06-study-reflection", "type": "has-reading"}
+{"from": "connection:agreement-chain", "id": "edge:linguistic-relation-connection-agreement-chain-grammar-system-hindi", "metadata": {"diagramId": "connection:agreement-chain", "enrichmentScope": "cross-level-enrichment", "relationCount": 2}, "to": "grammar:system-hindi", "type": "linguistic-relation"}
+{"from": "connection:causative-triads", "id": "edge:linguistic-relation-connection-causative-triads-grammar-system-hindi", "metadata": {"diagramId": "connection:causative-triads", "enrichmentScope": "cross-level-enrichment", "relationCount": 4}, "to": "grammar:system-hindi", "type": "linguistic-relation"}
+{"from": "connection:derivational-roots", "id": "edge:linguistic-relation-connection-derivational-roots-grammar-system-hindi", "metadata": {"diagramId": "connection:derivational-roots", "enrichmentScope": "cross-level-enrichment", "relationCount": 5}, "to": "grammar:system-hindi", "type": "linguistic-relation"}
+{"from": "connection:oblique-postpositions", "id": "edge:linguistic-relation-connection-oblique-postpositions-grammar-system-hindi", "metadata": {"diagramId": "connection:oblique-postpositions", "enrichmentScope": "cross-level-enrichment", "relationCount": 3}, "to": "grammar:system-hindi", "type": "linguistic-relation"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-hafta", "metadata": {"token": "हफ़्ता"}, "to": "word:hafta", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-kahan", "metadata": {"token": "कहाँ"}, "to": "word:kahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-naam", "metadata": {"token": "नाम"}, "to": "word:naam", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-shahar", "metadata": {"token": "शहर"}, "to": "word:shahar", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-theek", "metadata": {"token": "ठीक"}, "to": "word:theek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "dialogue:a1-01-first-connections", "id": "edge:mentions-spelling-dialogue-a1-01-first-connections-word-yahan", "metadata": {"token": "यहाँ"}, "to": "word:yahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-chahiye", "metadata": {"token": "चाहिए"}, "to": "word:chahiye", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-chai", "metadata": {"token": "चाय"}, "to": "word:chai", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-cheeni", "metadata": {"token": "चीनी"}, "to": "word:cheeni", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-dhanyavaad", "metadata": {"token": "धन्यवाद"}, "to": "word:dhanyavaad", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-garam", "metadata": {"token": "गरम"}, "to": "word:garam", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-paani", "metadata": {"token": "पानी"}, "to": "word:paani", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-pasand", "metadata": {"token": "पसंद"}, "to": "word:pasand", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-roti", "metadata": {"token": "रोटी"}, "to": "word:roti", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-saath", "metadata": {"token": "साथ"}, "to": "word:saath", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-thanda", "metadata": {"token": "ठंडा"}, "to": "word:thanda", "type": "mentions-spelling"}
+{"from": "dialogue:a1-02-chai-stall-cafe", "id": "edge:mentions-spelling-dialogue-a1-02-chai-stall-cafe-word-yaa", "metadata": {"token": "या"}, "to": "word:yaa", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-baayen", "metadata": {"token": "बाएँ"}, "to": "word:baayen", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-bada", "metadata": {"token": "बड़ा"}, "to": "word:bada", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-daayen", "metadata": {"token": "दाएँ"}, "to": "word:daayen", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-door", "metadata": {"token": "दूर"}, "to": "word:door", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-kahan", "metadata": {"token": "कहाँ"}, "to": "word:kahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-nazdeek", "metadata": {"token": "नज़दीक"}, "to": "word:nazdeek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-sadak", "metadata": {"token": "सड़क"}, "to": "word:sadak", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-seedha", "metadata": {"token": "सीधा"}, "to": "word:seedha", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-station", "metadata": {"token": "स्टेशन"}, "to": "word:station", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-wahan", "metadata": {"token": "वहाँ"}, "to": "word:wahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-yaa", "metadata": {"token": "या"}, "to": "word:yaa", "type": "mentions-spelling"}
+{"from": "dialogue:a1-03-city-directions", "id": "edge:mentions-spelling-dialogue-a1-03-city-directions-word-yahan", "metadata": {"token": "यहाँ"}, "to": "word:yahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-aam-common", "metadata": {"token": "आम"}, "to": "word:aam-common", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-aam-mango", "metadata": {"token": "आम"}, "to": "word:aam-mango", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-achchha", "metadata": {"token": "अच्छा"}, "to": "word:achchha", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-chhah", "metadata": {"token": "छह"}, "to": "word:chhah", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-sau", "metadata": {"token": "सौ"}, "to": "word:sau", "type": "mentions-spelling"}
+{"from": "dialogue:a1-04-local-market-shop", "id": "edge:mentions-spelling-dialogue-a1-04-local-market-shop-word-theek", "metadata": {"token": "ठीक"}, "to": "word:theek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-abhi", "metadata": {"token": "अभी"}, "to": "word:abhi", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-bada", "metadata": {"token": "बड़ा"}, "to": "word:bada", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-bahan", "metadata": {"token": "बहन"}, "to": "word:bahan", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-bhai", "metadata": {"token": "भाई"}, "to": "word:bhai", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-chhota", "metadata": {"token": "छोटा"}, "to": "word:chhota", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-ghar", "metadata": {"token": "घर"}, "to": "word:ghar", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-ka", "metadata": {"token": "का"}, "to": "word:ka", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-kitaab", "metadata": {"token": "किताब"}, "to": "word:kitaab", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-naam", "metadata": {"token": "नाम"}, "to": "word:naam", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-parivaar", "metadata": {"token": "परिवार"}, "to": "word:parivaar", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-pita", "metadata": {"token": "पिता"}, "to": "word:pita", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-teen", "metadata": {"token": "तीन"}, "to": "word:teen", "type": "mentions-spelling"}
+{"from": "dialogue:a1-05-home-and-family", "id": "edge:mentions-spelling-dialogue-a1-05-home-and-family-word-vah", "metadata": {"token": "वह"}, "to": "word:vah", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-achchha", "metadata": {"token": "अच्छा"}, "to": "word:achchha", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-chai", "metadata": {"token": "चाय"}, "to": "word:chai", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-chhah", "metadata": {"token": "छह"}, "to": "word:chhah", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-das", "metadata": {"token": "दस"}, "to": "word:das", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-dopahar", "metadata": {"token": "दोपहर"}, "to": "word:dopahar", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-ka", "metadata": {"token": "का"}, "to": "word:ka", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-kaam", "metadata": {"token": "काम"}, "to": "word:kaam", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-khana", "metadata": {"token": "खाना"}, "to": "word:khana", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-khana-verb", "metadata": {"token": "खाना"}, "to": "word:khana-verb", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-raat", "metadata": {"token": "रात"}, "to": "word:raat", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-roz", "metadata": {"token": "रोज़"}, "to": "word:roz", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-tak", "metadata": {"token": "तक"}, "to": "word:tak", "type": "mentions-spelling"}
+{"from": "dialogue:a1-06-daily-routine", "id": "edge:mentions-spelling-dialogue-a1-06-daily-routine-word-yaa", "metadata": {"token": "या"}, "to": "word:yaa", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-abhi", "metadata": {"token": "अभी"}, "to": "word:abhi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-der", "metadata": {"token": "देर"}, "to": "word:der", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-dopahar", "metadata": {"token": "दोपहर"}, "to": "word:dopahar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-gaadi", "metadata": {"token": "गाड़ी"}, "to": "word:gaadi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-jaana", "metadata": {"token": "जाना"}, "to": "word:jaana", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-jaldi", "metadata": {"token": "जल्दी"}, "to": "word:jaldi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-pahunchna", "metadata": {"token": "पहुँचना"}, "to": "word:pahunchna", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-platform", "metadata": {"token": "प्लेटफ़ॉर्म"}, "to": "word:platform", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-tak", "metadata": {"token": "तक"}, "to": "word:tak", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-ticket", "metadata": {"token": "टिकट"}, "to": "word:ticket", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-train", "metadata": {"token": "ट्रेन"}, "to": "word:train", "type": "mentions-spelling"}
+{"from": "dialogue:a2-01-travel-train-tickets", "id": "edge:mentions-spelling-dialogue-a2-01-travel-train-tickets-word-yahan", "metadata": {"token": "यहाँ"}, "to": "word:yahan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-aaraam", "metadata": {"token": "आराम"}, "to": "word:aaraam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-baat", "metadata": {"token": "बात"}, "to": "word:baat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-bukhaar", "metadata": {"token": "बुखार"}, "to": "word:bukhaar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-dard", "metadata": {"token": "दर्द"}, "to": "word:dard", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-davaai", "metadata": {"token": "दवाई"}, "to": "word:davaai", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-din", "metadata": {"token": "दिन"}, "to": "word:din", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-garam", "metadata": {"token": "गरम"}, "to": "word:garam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-khaansi", "metadata": {"token": "खाँसी"}, "to": "word:khaansi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-khana", "metadata": {"token": "खाना"}, "to": "word:khana", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-khana-verb", "metadata": {"token": "खाना"}, "to": "word:khana-verb", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-mausam", "metadata": {"token": "मौसम"}, "to": "word:mausam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-paani", "metadata": {"token": "पानी"}, "to": "word:paani", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-pet", "metadata": {"token": "पेट"}, "to": "word:pet", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-raat", "metadata": {"token": "रात"}, "to": "word:raat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-sardi", "metadata": {"token": "सर्दी"}, "to": "word:sardi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-sir", "metadata": {"token": "सिर"}, "to": "word:sir", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-tabiyat", "metadata": {"token": "तबीयत"}, "to": "word:tabiyat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-theek", "metadata": {"token": "ठीक"}, "to": "word:theek", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-yaa", "metadata": {"token": "या"}, "to": "word:yaa", "type": "mentions-spelling"}
+{"from": "dialogue:a2-02-practical-health-needs", "id": "edge:mentions-spelling-dialogue-a2-02-practical-health-needs-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-baarish", "metadata": {"token": "बारिश"}, "to": "word:baarish", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-bahan", "metadata": {"token": "बहन"}, "to": "word:bahan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-chai", "metadata": {"token": "चाय"}, "to": "word:chai", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-chhutti", "metadata": {"token": "छुट्टी"}, "to": "word:chhutti", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-film", "metadata": {"token": "फ़िल्म"}, "to": "word:film", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-garam", "metadata": {"token": "गरम"}, "to": "word:garam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-ghar", "metadata": {"token": "घर"}, "to": "word:ghar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-isliye", "metadata": {"token": "इसलिए"}, "to": "word:isliye", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-jaana", "metadata": {"token": "जाना"}, "to": "word:jaana", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-kahaani", "metadata": {"token": "कहानी"}, "to": "word:kahaani", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-kahan", "metadata": {"token": "कहाँ"}, "to": "word:kahan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-03-weekend-stories", "id": "edge:mentions-spelling-dialogue-a2-03-weekend-stories-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-chhutti", "metadata": {"token": "छुट्टी"}, "to": "word:chhutti", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-film", "metadata": {"token": "फ़िल्म"}, "to": "word:film", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-garam", "metadata": {"token": "गरम"}, "to": "word:garam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-ghar", "metadata": {"token": "घर"}, "to": "word:ghar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-isliye", "metadata": {"token": "इसलिए"}, "to": "word:isliye", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-khaali", "metadata": {"token": "ख़ाली"}, "to": "word:khaali", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-phal", "metadata": {"token": "फल"}, "to": "word:phal", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-shaayad", "metadata": {"token": "शायद"}, "to": "word:shaayad", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-theek", "metadata": {"token": "ठीक"}, "to": "word:theek", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-zaroor", "metadata": {"token": "ज़रूर"}, "to": "word:zaroor", "type": "mentions-spelling"}
+{"from": "dialogue:a2-04-invitations-and-plans", "id": "edge:mentions-spelling-dialogue-a2-04-invitations-and-plans-word-zaruurat", "metadata": {"token": "ज़रूरत"}, "to": "word:zaruurat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-abhi", "metadata": {"token": "अभी"}, "to": "word:abhi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-chaabi", "metadata": {"token": "चाबी"}, "to": "word:chaabi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-das", "metadata": {"token": "दस"}, "to": "word:das", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-haan", "metadata": {"token": "हाँ"}, "to": "word:haan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-ka", "metadata": {"token": "का"}, "to": "word:ka", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-kamra", "metadata": {"token": "कमरा"}, "to": "word:kamra", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-khidki", "metadata": {"token": "खिड़की"}, "to": "word:khidki", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-madad", "metadata": {"token": "मदद"}, "to": "word:madad", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-naam", "metadata": {"token": "नाम"}, "to": "word:naam", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-naashta", "metadata": {"token": "नाश्ता"}, "to": "word:naashta", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-pankha", "metadata": {"token": "पंखा"}, "to": "word:pankha", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-sau", "metadata": {"token": "सौ"}, "to": "word:sau", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-taiyaar", "metadata": {"token": "तैयार"}, "to": "word:taiyaar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-tak", "metadata": {"token": "तक"}, "to": "word:tak", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-yahan", "metadata": {"token": "यहाँ"}, "to": "word:yahan", "type": "mentions-spelling"}
+{"from": "dialogue:a2-05-hotel-stay", "id": "edge:mentions-spelling-dialogue-a2-05-hotel-stay-word-zaruurat", "metadata": {"token": "ज़रूरत"}, "to": "word:zaruurat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-achchha", "metadata": {"token": "अच्छा"}, "to": "word:achchha", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-baat", "metadata": {"token": "बात"}, "to": "word:baat", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-das", "metadata": {"token": "दस"}, "to": "word:das", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-dheere", "metadata": {"token": "धीरे"}, "to": "word:dheere", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-jaldi", "metadata": {"token": "जल्दी"}, "to": "word:jaldi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-ka", "metadata": {"token": "का"}, "to": "word:ka", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-karna", "metadata": {"token": "करना"}, "to": "word:karna", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-madad", "metadata": {"token": "मदद"}, "to": "word:madad", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-matlab", "metadata": {"token": "मतलब"}, "to": "word:matlab", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-roz", "metadata": {"token": "रोज़"}, "to": "word:roz", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-saaf", "metadata": {"token": "साफ़"}, "to": "word:saaf", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-sahi", "metadata": {"token": "सही"}, "to": "word:sahi", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-savaal", "metadata": {"token": "सवाल"}, "to": "word:savaal", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-shabd", "metadata": {"token": "शब्द"}, "to": "word:shabd", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-teen", "metadata": {"token": "तीन"}, "to": "word:teen", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-vichaar", "metadata": {"token": "विचार"}, "to": "word:vichaar", "type": "mentions-spelling"}
+{"from": "dialogue:a2-06-conversation-repair", "id": "edge:mentions-spelling-dialogue-a2-06-conversation-repair-word-yaa", "metadata": {"token": "या"}, "to": "word:yaa", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex1", "id": "edge:mentions-spelling-example-a1-01-ex1-word-naam", "metadata": {"token": "नाम"}, "to": "word:naam", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex1", "id": "edge:mentions-spelling-example-a1-01-ex1-word-namaste", "metadata": {"token": "नमस्ते"}, "to": "word:namaste", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex2", "id": "edge:mentions-spelling-example-a1-01-ex2-word-aap", "metadata": {"token": "आप"}, "to": "word:aap", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex3", "id": "edge:mentions-spelling-example-a1-01-ex3-word-kahan", "metadata": {"token": "कहाँ"}, "to": "word:kahan", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex3", "id": "edge:mentions-spelling-example-a1-01-ex3-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex3", "id": "edge:mentions-spelling-example-a1-01-ex3-word-tum", "metadata": {"token": "तुम"}, "to": "word:tum", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex4", "id": "edge:mentions-spelling-example-a1-01-ex4-word-dost", "metadata": {"token": "दोस्त"}, "to": "word:dost", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex4", "id": "edge:mentions-spelling-example-a1-01-ex4-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex1", "id": "edge:mentions-spelling-example-a1-02-ex1-word-coffee", "metadata": {"token": "कॉफ़ी"}, "to": "word:coffee", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex1", "id": "edge:mentions-spelling-example-a1-02-ex1-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex2", "id": "edge:mentions-spelling-example-a1-02-ex2-word-paani", "metadata": {"token": "पानी"}, "to": "word:paani", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex2", "id": "edge:mentions-spelling-example-a1-02-ex2-word-thanda", "metadata": {"token": "ठंडा"}, "to": "word:thanda", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex3", "id": "edge:mentions-spelling-example-a1-02-ex3-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex3", "id": "edge:mentions-spelling-example-a1-02-ex3-word-dahi", "metadata": {"token": "दही"}, "to": "word:dahi", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex3", "id": "edge:mentions-spelling-example-a1-02-ex3-word-pasand", "metadata": {"token": "पसंद"}, "to": "word:pasand", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex3", "id": "edge:mentions-spelling-example-a1-02-ex3-word-taaza", "metadata": {"token": "ताज़ा"}, "to": "word:taaza", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex4", "id": "edge:mentions-spelling-example-a1-02-ex4-word-chai", "metadata": {"token": "चाय"}, "to": "word:chai", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex4", "id": "edge:mentions-spelling-example-a1-02-ex4-word-cheeni", "metadata": {"token": "चीनी"}, "to": "word:cheeni", "type": "mentions-spelling"}
+{"from": "example:a1-02-ex4", "id": "edge:mentions-spelling-example-a1-02-ex4-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex1", "id": "edge:mentions-spelling-example-a1-03-ex1-word-aspataal", "metadata": {"token": "अस्पताल"}, "to": "word:aspataal", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex2", "id": "edge:mentions-spelling-example-a1-03-ex2-word-kitaab", "metadata": {"token": "किताब"}, "to": "word:kitaab", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex2", "id": "edge:mentions-spelling-example-a1-03-ex2-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex2", "id": "edge:mentions-spelling-example-a1-03-ex2-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex2", "id": "edge:mentions-spelling-example-a1-03-ex2-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex3", "id": "edge:mentions-spelling-example-a1-03-ex3-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex3", "id": "edge:mentions-spelling-example-a1-03-ex3-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex4", "id": "edge:mentions-spelling-example-a1-03-ex4-word-door", "metadata": {"token": "दूर"}, "to": "word:door", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex4", "id": "edge:mentions-spelling-example-a1-03-ex4-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "example:a1-03-ex4", "id": "edge:mentions-spelling-example-a1-03-ex4-word-yahan", "metadata": {"token": "यहाँ"}, "to": "word:yahan", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex1", "id": "edge:mentions-spelling-example-a1-04-ex1-word-kitaab", "metadata": {"token": "किताब"}, "to": "word:kitaab", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex1", "id": "edge:mentions-spelling-example-a1-04-ex1-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex2", "id": "edge:mentions-spelling-example-a1-04-ex2-word-mahanga", "metadata": {"token": "महँगा"}, "to": "word:mahanga", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex2", "id": "edge:mentions-spelling-example-a1-04-ex2-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex2", "id": "edge:mentions-spelling-example-a1-04-ex2-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex3", "id": "edge:mentions-spelling-example-a1-04-ex3-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex3", "id": "edge:mentions-spelling-example-a1-04-ex3-word-sabzi", "metadata": {"token": "सब्ज़ी"}, "to": "word:sabzi", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex4", "id": "edge:mentions-spelling-example-a1-04-ex4-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex4", "id": "edge:mentions-spelling-example-a1-04-ex4-word-dukaan", "metadata": {"token": "दुकान"}, "to": "word:dukaan", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex4", "id": "edge:mentions-spelling-example-a1-04-ex4-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a1-04-ex4", "id": "edge:mentions-spelling-example-a1-04-ex4-word-phal", "metadata": {"token": "फल"}, "to": "word:phal", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex1", "id": "edge:mentions-spelling-example-a1-05-ex1-word-dukaan", "metadata": {"token": "दुकान"}, "to": "word:dukaan", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex1", "id": "edge:mentions-spelling-example-a1-05-ex1-word-pita", "metadata": {"token": "पिता"}, "to": "word:pita", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex2", "id": "edge:mentions-spelling-example-a1-05-ex2-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex3", "id": "edge:mentions-spelling-example-a1-05-ex3-word-chaabi", "metadata": {"token": "चाबी"}, "to": "word:chaabi", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex3", "id": "edge:mentions-spelling-example-a1-05-ex3-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-bahan", "metadata": {"token": "बहन"}, "to": "word:bahan", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-ghar", "metadata": {"token": "घर"}, "to": "word:ghar", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-maa", "metadata": {"token": "माँ"}, "to": "word:maa", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "example:a1-05-ex4", "id": "edge:mentions-spelling-example-a1-05-ex4-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex1", "id": "edge:mentions-spelling-example-a1-06-ex1-word-abhi", "metadata": {"token": "अभी"}, "to": "word:abhi", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex1", "id": "edge:mentions-spelling-example-a1-06-ex1-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex2", "id": "edge:mentions-spelling-example-a1-06-ex2-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex3", "id": "edge:mentions-spelling-example-a1-06-ex3-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex3", "id": "edge:mentions-spelling-example-a1-06-ex3-word-ko", "metadata": {"token": "को"}, "to": "word:ko", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex3", "id": "edge:mentions-spelling-example-a1-06-ex3-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex3", "id": "edge:mentions-spelling-example-a1-06-ex3-word-shaam", "metadata": {"token": "शाम"}, "to": "word:shaam", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex4", "id": "edge:mentions-spelling-example-a1-06-ex4-word-baje", "metadata": {"token": "बजे"}, "to": "word:baje", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex4", "id": "edge:mentions-spelling-example-a1-06-ex4-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex4", "id": "edge:mentions-spelling-example-a1-06-ex4-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex4", "id": "edge:mentions-spelling-example-a1-06-ex4-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "example:a1-06-ex4", "id": "edge:mentions-spelling-example-a1-06-ex4-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex1", "id": "edge:mentions-spelling-example-a2-01-ex1-word-abhi", "metadata": {"token": "अभी"}, "to": "word:abhi", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex1", "id": "edge:mentions-spelling-example-a2-01-ex1-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex1", "id": "edge:mentions-spelling-example-a2-01-ex1-word-station", "metadata": {"token": "स्टेशन"}, "to": "word:station", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex2", "id": "edge:mentions-spelling-example-a2-01-ex2-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex2", "id": "edge:mentions-spelling-example-a2-01-ex2-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex2", "id": "edge:mentions-spelling-example-a2-01-ex2-word-ticket", "metadata": {"token": "टिकट"}, "to": "word:ticket", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex3", "id": "edge:mentions-spelling-example-a2-01-ex3-word-der", "metadata": {"token": "देर"}, "to": "word:der", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex3", "id": "edge:mentions-spelling-example-a2-01-ex3-word-lena", "metadata": {"token": "लेना"}, "to": "word:lena", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex3", "id": "edge:mentions-spelling-example-a2-01-ex3-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-gaadi", "metadata": {"token": "गाड़ी"}, "to": "word:gaadi", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "example:a2-01-ex4", "id": "edge:mentions-spelling-example-a2-01-ex4-word-platform", "metadata": {"token": "प्लेटफ़ॉर्म"}, "to": "word:platform", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex1", "id": "edge:mentions-spelling-example-a2-02-ex1-word-dard", "metadata": {"token": "दर्द"}, "to": "word:dard", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex1", "id": "edge:mentions-spelling-example-a2-02-ex1-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex1", "id": "edge:mentions-spelling-example-a2-02-ex1-word-sir", "metadata": {"token": "सिर"}, "to": "word:sir", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex2", "id": "edge:mentions-spelling-example-a2-02-ex2-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex2", "id": "edge:mentions-spelling-example-a2-02-ex2-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex2", "id": "edge:mentions-spelling-example-a2-02-ex2-word-tabiyat", "metadata": {"token": "तबीयत"}, "to": "word:tabiyat", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex2", "id": "edge:mentions-spelling-example-a2-02-ex2-word-theek", "metadata": {"token": "ठीक"}, "to": "word:theek", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex3", "id": "edge:mentions-spelling-example-a2-02-ex3-word-davaai", "metadata": {"token": "दवाई"}, "to": "word:davaai", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex4", "id": "edge:mentions-spelling-example-a2-02-ex4-word-aspataal", "metadata": {"token": "अस्पताल"}, "to": "word:aspataal", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex4", "id": "edge:mentions-spelling-example-a2-02-ex4-word-davaai", "metadata": {"token": "दवाई"}, "to": "word:davaai", "type": "mentions-spelling"}
+{"from": "example:a2-02-ex4", "id": "edge:mentions-spelling-example-a2-02-ex4-word-dukaan", "metadata": {"token": "दुकान"}, "to": "word:dukaan", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex1", "id": "edge:mentions-spelling-example-a2-03-ex1-word-do", "metadata": {"token": "दो"}, "to": "word:do", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex1", "id": "edge:mentions-spelling-example-a2-03-ex1-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex2", "id": "edge:mentions-spelling-example-a2-03-ex2-word-bahut", "metadata": {"token": "बहुत"}, "to": "word:bahut", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex2", "id": "edge:mentions-spelling-example-a2-03-ex2-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex2", "id": "edge:mentions-spelling-example-a2-03-ex2-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex2", "id": "edge:mentions-spelling-example-a2-03-ex2-word-mausam", "metadata": {"token": "मौसम"}, "to": "word:mausam", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex2", "id": "edge:mentions-spelling-example-a2-03-ex2-word-thanda", "metadata": {"token": "ठंडा"}, "to": "word:thanda", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex3", "id": "edge:mentions-spelling-example-a2-03-ex3-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex3", "id": "edge:mentions-spelling-example-a2-03-ex3-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex3", "id": "edge:mentions-spelling-example-a2-03-ex3-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex3", "id": "edge:mentions-spelling-example-a2-03-ex3-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex4", "id": "edge:mentions-spelling-example-a2-03-ex4-word-par-but", "metadata": {"token": "पर"}, "to": "word:par-but", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex4", "id": "edge:mentions-spelling-example-a2-03-ex4-word-par-on", "metadata": {"token": "पर"}, "to": "word:par-on", "type": "mentions-spelling"}
+{"from": "example:a2-03-ex4", "id": "edge:mentions-spelling-example-a2-03-ex4-word-par-wing", "metadata": {"token": "पर"}, "to": "word:par-wing", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex1", "id": "edge:mentions-spelling-example-a2-04-ex1-word-chai", "metadata": {"token": "चाय"}, "to": "word:chai", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex1", "id": "edge:mentions-spelling-example-a2-04-ex1-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex1", "id": "edge:mentions-spelling-example-a2-04-ex1-word-kya", "metadata": {"token": "क्या"}, "to": "word:kya", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex1", "id": "edge:mentions-spelling-example-a2-04-ex1-word-saath", "metadata": {"token": "साथ"}, "to": "word:saath", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex2", "id": "edge:mentions-spelling-example-a2-04-ex2-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex2", "id": "edge:mentions-spelling-example-a2-04-ex2-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex2", "id": "edge:mentions-spelling-example-a2-04-ex2-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex2", "id": "edge:mentions-spelling-example-a2-04-ex2-word-taiyaar", "metadata": {"token": "तैयार"}, "to": "word:taiyaar", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-aaj", "metadata": {"token": "आज"}, "to": "word:aaj", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-jaldi", "metadata": {"token": "जल्दी"}, "to": "word:jaldi", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-kaam", "metadata": {"token": "काम"}, "to": "word:kaam", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-kal-tomorrow", "metadata": {"token": "कल"}, "to": "word:kal-tomorrow", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-kal-yesterday", "metadata": {"token": "कल"}, "to": "word:kal-yesterday", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-kyonki", "metadata": {"token": "क्योंकि"}, "to": "word:kyonki", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-main", "metadata": {"token": "मैं"}, "to": "word:main", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex3", "id": "edge:mentions-spelling-example-a2-04-ex3-word-subah", "metadata": {"token": "सुबह"}, "to": "word:subah", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex4", "id": "edge:mentions-spelling-example-a2-04-ex4-word-ham", "metadata": {"token": "हम"}, "to": "word:ham", "type": "mentions-spelling"}
+{"from": "example:a2-04-ex4", "id": "edge:mentions-spelling-example-a2-04-ex4-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex1", "id": "edge:mentions-spelling-example-a2-05-ex1-word-garam", "metadata": {"token": "गरम"}, "to": "word:garam", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex1", "id": "edge:mentions-spelling-example-a2-05-ex1-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex1", "id": "edge:mentions-spelling-example-a2-05-ex1-word-paani", "metadata": {"token": "पानी"}, "to": "word:paani", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex2", "id": "edge:mentions-spelling-example-a2-05-ex2-word-bijli", "metadata": {"token": "बिजली"}, "to": "word:bijli", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex2", "id": "edge:mentions-spelling-example-a2-05-ex2-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex2", "id": "edge:mentions-spelling-example-a2-05-ex2-word-nahiin", "metadata": {"token": "नहीं"}, "to": "word:nahiin", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex3", "id": "edge:mentions-spelling-example-a2-05-ex3-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex3", "id": "edge:mentions-spelling-example-a2-05-ex3-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex3", "id": "edge:mentions-spelling-example-a2-05-ex3-word-saaf", "metadata": {"token": "साफ़"}, "to": "word:saaf", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex4", "id": "edge:mentions-spelling-example-a2-05-ex4-word-aur", "metadata": {"token": "और"}, "to": "word:aur", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex4", "id": "edge:mentions-spelling-example-a2-05-ex4-word-men", "metadata": {"token": "में"}, "to": "word:men", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex4", "id": "edge:mentions-spelling-example-a2-05-ex4-word-sona-gold", "metadata": {"token": "सोना"}, "to": "word:sona-gold", "type": "mentions-spelling"}
+{"from": "example:a2-05-ex4", "id": "edge:mentions-spelling-example-a2-05-ex4-word-sona-to-sleep", "metadata": {"token": "सोना"}, "to": "word:sona-to-sleep", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex1", "id": "edge:mentions-spelling-example-a2-06-ex1-word-kripya", "metadata": {"token": "कृपया"}, "to": "word:kripya", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex1", "id": "edge:mentions-spelling-example-a2-06-ex1-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex1", "id": "edge:mentions-spelling-example-a2-06-ex1-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex2", "id": "edge:mentions-spelling-example-a2-06-ex2-word-ka", "metadata": {"token": "का"}, "to": "word:ka", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex2", "id": "edge:mentions-spelling-example-a2-06-ex2-word-matlab", "metadata": {"token": "मतलब"}, "to": "word:matlab", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex2", "id": "edge:mentions-spelling-example-a2-06-ex2-word-sahi", "metadata": {"token": "सही"}, "to": "word:sahi", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex2", "id": "edge:mentions-spelling-example-a2-06-ex2-word-shabd", "metadata": {"token": "शब्द"}, "to": "word:shabd", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex3", "id": "edge:mentions-spelling-example-a2-06-ex3-word-javaab", "metadata": {"token": "जवाब"}, "to": "word:javaab", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex3", "id": "edge:mentions-spelling-example-a2-06-ex3-word-sahi", "metadata": {"token": "सही"}, "to": "word:sahi", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex3", "id": "edge:mentions-spelling-example-a2-06-ex3-word-se", "metadata": {"token": "से"}, "to": "word:se", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex3", "id": "edge:mentions-spelling-example-a2-06-ex3-word-vichaar", "metadata": {"token": "विचार"}, "to": "word:vichaar", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex3", "id": "edge:mentions-spelling-example-a2-06-ex3-word-yah", "metadata": {"token": "यह"}, "to": "word:yah", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex4", "id": "edge:mentions-spelling-example-a2-06-ex4-word-bhasha", "metadata": {"token": "भाषा"}, "to": "word:bhasha", "type": "mentions-spelling"}
+{"from": "example:a2-06-ex4", "id": "edge:mentions-spelling-example-a2-06-ex4-word-ek", "metadata": {"token": "एक"}, "to": "word:ek", "type": "mentions-spelling"}
+{"from": "example:a1-01-ex1", "id": "edge:practises-word-example-a1-01-ex1-word-hona", "to": "word:hona", "type": "practises-word"}
+{"from": "example:a1-01-ex1", "id": "edge:practises-word-example-a1-01-ex1-word-naam", "to": "word:naam", "type": "practises-word"}
+{"from": "example:a1-01-ex1", "id": "edge:practises-word-example-a1-01-ex1-word-namaste", "to": "word:namaste", "type": "practises-word"}
+{"from": "example:a1-01-ex2", "id": "edge:practises-word-example-a1-01-ex2-word-aap", "to": "word:aap", "type": "practises-word"}
+{"from": "example:a1-01-ex2", "id": "edge:practises-word-example-a1-01-ex2-word-hona", "to": "word:hona", "type": "practises-word"}
+{"from": "example:a1-01-ex3", "id": "edge:practises-word-example-a1-01-ex3-word-kahan", "to": "word:kahan", "type": "practises-word"}
+{"from": "example:a1-01-ex3", "id": "edge:practises-word-example-a1-01-ex3-word-se", "to": "word:se", "type": "practises-word"}
+{"from": "example:a1-01-ex3", "id": "edge:practises-word-example-a1-01-ex3-word-tum", "to": "word:tum", "type": "practises-word"}
+{"from": "example:a1-01-ex4", "id": "edge:practises-word-example-a1-01-ex4-word-dost", "to": "word:dost", "type": "practises-word"}
+{"from": "example:a1-01-ex4", "id": "edge:practises-word-example-a1-01-ex4-word-ham", "to": "word:ham", "type": "practises-word"}
+{"from": "example:a1-01-ex4", "id": "edge:practises-word-example-a1-01-ex4-word-hona", "to": "word:hona", "type": "practises-word"}
+{"from": "example:a1-02-ex1", "id": "edge:practises-word-example-a1-02-ex1-word-chahiye", "to": "word:chahiye", "type": "practises-word"}
+{"from": "example:a1-02-ex1", "id": "edge:practises-word-example-a1-02-ex1-word-coffee", "to": "word:coffee", "type": "practises-word"}
+{"from": "example:a1-02-ex2", "id": "edge:practises-word-example-a1-02-ex2-word-paani", "to": "word:paani", "type": "practises-word"}
+{"from": "example:a1-02-ex2", "id": "edge:practises-word-example-a1-02-ex2-word-thanda", "to": "word:thanda", "type": "practises-word"}
+{"from": "example:a1-02-ex3", "id": "edge:practises-word-example-a1-02-ex3-word-dahi", "to": "word:dahi", "type": "practises-word"}
+{"from": "example:a1-02-ex3", "id": "edge:practises-word-example-a1-02-ex3-word-pasand", "to": "word:pasand", "type": "practises-word"}
+{"from": "example:a1-02-ex3", "id": "edge:practises-word-example-a1-02-ex3-word-taaza", "to": "word:taaza", "type": "practises-word"}
+{"from": "example:a1-02-ex4", "id": "edge:practises-word-example-a1-02-ex4-word-chai", "to": "word:chai", "type": "practises-word"}
+{"from": "example:a1-02-ex4", "id": "edge:practises-word-example-a1-02-ex4-word-cheeni", "to": "word:cheeni", "type": "practises-word"}
+{"from": "example:a1-02-ex4", "id": "edge:practises-word-example-a1-02-ex4-word-kripya", "to": "word:kripya", "type": "practises-word"}
+{"from": "example:a1-03-ex1", "id": "edge:practises-word-example-a1-03-ex1-word-aspataal", "to": "word:aspataal", "type": "practises-word"}
+{"from": "example:a1-03-ex1", "id": "edge:practises-word-example-a1-03-ex1-word-ke-saamne", "to": "word:ke-saamne", "type": "practises-word"}
+{"from": "example:a1-03-ex2", "id": "edge:practises-word-example-a1-03-ex2-word-kitaab", "to": "word:kitaab", "type": "practises-word"}
+{"from": "example:a1-03-ex2", "id": "edge:practises-word-example-a1-03-ex2-word-par-on", "to": "word:par-on", "type": "practises-word"}
+{"from": "example:a1-03-ex3", "id": "edge:practises-word-example-a1-03-ex3-word-do", "to": "word:do", "type": "practises-word"}
+{"from": "example:a1-03-ex3", "id": "edge:practises-word-example-a1-03-ex3-word-kamra", "to": "word:kamra", "type": "practises-word"}
+{"from": "example:a1-03-ex3", "id": "edge:practises-word-example-a1-03-ex3-word-men", "to": "word:men", "type": "practises-word"}
+{"from": "example:a1-03-ex4", "id": "edge:practises-word-example-a1-03-ex4-word-door", "to": "word:door", "type": "practises-word"}
+{"from": "example:a1-03-ex4", "id": "edge:practises-word-example-a1-03-ex4-word-se", "to": "word:se", "type": "practises-word"}
+{"from": "example:a1-03-ex4", "id": "edge:practises-word-example-a1-03-ex4-word-yahan", "to": "word:yahan", "type": "practises-word"}
+{"from": "example:a1-04-ex1", "id": "edge:practises-word-example-a1-04-ex1-word-kitaab", "to": "word:kitaab", "type": "practises-word"}
+{"from": "example:a1-04-ex1", "id": "edge:practises-word-example-a1-04-ex1-word-kitna", "to": "word:kitna", "type": "practises-word"}
+{"from": "example:a1-04-ex2", "id": "edge:practises-word-example-a1-04-ex2-word-mahanga", "to": "word:mahanga", "type": "practises-word"}
+{"from": "example:a1-04-ex2", "id": "edge:practises-word-example-a1-04-ex2-word-nahiin", "to": "word:nahiin", "type": "practises-word"}
+{"from": "example:a1-04-ex3", "id": "edge:practises-word-example-a1-04-ex3-word-do", "to": "word:do", "type": "practises-word"}
+{"from": "example:a1-04-ex3", "id": "edge:practises-word-example-a1-04-ex3-word-sabzi", "to": "word:sabzi", "type": "practises-word"}
+{"from": "example:a1-04-ex3", "id": "edge:practises-word-example-a1-04-ex3-word-taaza", "to": "word:taaza", "type": "practises-word"}
+{"from": "example:a1-04-ex4", "id": "edge:practises-word-example-a1-04-ex4-word-dukaan", "to": "word:dukaan", "type": "practises-word"}
+{"from": "example:a1-04-ex4", "id": "edge:practises-word-example-a1-04-ex4-word-phal", "to": "word:phal", "type": "practises-word"}
+{"from": "example:a1-04-ex4", "id": "edge:practises-word-example-a1-04-ex4-word-sasta", "to": "word:sasta", "type": "practises-word"}
+{"from": "example:a1-05-ex1", "id": "edge:practises-word-example-a1-05-ex1-word-bada", "to": "word:bada", "type": "practises-word"}
+{"from": "example:a1-05-ex1", "id": "edge:practises-word-example-a1-05-ex1-word-dukaan", "to": "word:dukaan", "type": "practises-word"}
+{"from": "example:a1-05-ex1", "id": "edge:practises-word-example-a1-05-ex1-word-pita", "to": "word:pita", "type": "practises-word"}
+{"from": "example:a1-05-ex2", "id": "edge:practises-word-example-a1-05-ex2-word-beti", "to": "word:beti", "type": "practises-word"}
+{"from": "example:a1-05-ex2", "id": "edge:practises-word-example-a1-05-ex2-word-do", "to": "word:do", "type": "practises-word"}
+{"from": "example:a1-05-ex3", "id": "edge:practises-word-example-a1-05-ex3-word-chaabi", "to": "word:chaabi", "type": "practises-word"}
+{"from": "example:a1-05-ex3", "id": "edge:practises-word-example-a1-05-ex3-word-ke-paas", "to": "word:ke-paas", "type": "practises-word"}
+{"from": "example:a1-05-ex4", "id": "edge:practises-word-example-a1-05-ex4-word-aur", "to": "word:aur", "type": "practises-word"}
+{"from": "example:a1-05-ex4", "id": "edge:practises-word-example-a1-05-ex4-word-bahan", "to": "word:bahan", "type": "practises-word"}
+{"from": "example:a1-05-ex4", "id": "edge:practises-word-example-a1-05-ex4-word-ghar", "to": "word:ghar", "type": "practises-word"}
+{"from": "example:a1-05-ex4", "id": "edge:practises-word-example-a1-05-ex4-word-maa", "to": "word:maa", "type": "practises-word"}
+{"from": "example:a1-06-ex1", "id": "edge:practises-word-example-a1-06-ex1-word-abhi", "to": "word:abhi", "type": "practises-word"}
+{"from": "example:a1-06-ex1", "id": "edge:practises-word-example-a1-06-ex1-word-baje", "to": "word:baje", "type": "practises-word"}
+{"from": "example:a1-06-ex1", "id": "edge:practises-word-example-a1-06-ex1-word-ek", "to": "word:ek", "type": "practises-word"}
+{"from": "example:a1-06-ex2", "id": "edge:practises-word-example-a1-06-ex2-word-baje", "to": "word:baje", "type": "practises-word"}
+{"from": "example:a1-06-ex2", "id": "edge:practises-word-example-a1-06-ex2-word-hona", "to": "word:hona", "type": "practises-word"}
+{"from": "example:a1-06-ex3", "id": "edge:practises-word-example-a1-06-ex3-word-ham", "to": "word:ham", "type": "practises-word"}
+{"from": "example:a1-06-ex3", "id": "edge:practises-word-example-a1-06-ex3-word-men", "to": "word:men", "type": "practises-word"}
+{"from": "example:a1-06-ex3", "id": "edge:practises-word-example-a1-06-ex3-word-shaam", "to": "word:shaam", "type": "practises-word"}
+{"from": "example:a1-06-ex4", "id": "edge:practises-word-example-a1-06-ex4-word-baje", "to": "word:baje", "type": "practises-word"}
+{"from": "example:a1-06-ex4", "id": "edge:practises-word-example-a1-06-ex4-word-kal-tomorrow", "to": "word:kal-tomorrow", "type": "practises-word"}
+{"from": "example:a1-06-ex4", "id": "edge:practises-word-example-a1-06-ex4-word-subah", "to": "word:subah", "type": "practises-word"}
+{"from": "example:a2-01-ex1", "id": "edge:practises-word-example-a2-01-ex1-word-abhi", "to": "word:abhi", "type": "practises-word"}
+{"from": "example:a2-01-ex1", "id": "edge:practises-word-example-a2-01-ex1-word-jaana", "to": "word:jaana", "type": "practises-word"}
+{"from": "example:a2-01-ex1", "id": "edge:practises-word-example-a2-01-ex1-word-station", "to": "word:station", "type": "practises-word"}
+{"from": "example:a2-01-ex2", "id": "edge:practises-word-example-a2-01-ex2-word-aaj", "to": "word:aaj", "type": "practises-word"}
+{"from": "example:a2-01-ex2", "id": "edge:practises-word-example-a2-01-ex2-word-ticket", "to": "word:ticket", "type": "practises-word"}
+{"from": "example:a2-01-ex3", "id": "edge:practises-word-example-a2-01-ex3-word-der", "to": "word:der", "type": "practises-word"}
+{"from": "example:a2-01-ex3", "id": "edge:practises-word-example-a2-01-ex3-word-lena", "to": "word:lena", "type": "practises-word"}
+{"from": "example:a2-01-ex3", "id": "edge:practises-word-example-a2-01-ex3-word-padna", "to": "word:padna", "type": "practises-word"}
+{"from": "example:a2-01-ex4", "id": "edge:practises-word-example-a2-01-ex4-word-aana", "to": "word:aana", "type": "practises-word"}
+{"from": "example:a2-01-ex4", "id": "edge:practises-word-example-a2-01-ex4-word-gaadi", "to": "word:gaadi", "type": "practises-word"}
+{"from": "example:a2-01-ex4", "id": "edge:practises-word-example-a2-01-ex4-word-platform", "to": "word:platform", "type": "practises-word"}
+{"from": "example:a2-02-ex1", "id": "edge:practises-word-example-a2-02-ex1-word-dard", "to": "word:dard", "type": "practises-word"}
+{"from": "example:a2-02-ex1", "id": "edge:practises-word-example-a2-02-ex1-word-sir", "to": "word:sir", "type": "practises-word"}
+{"from": "example:a2-02-ex2", "id": "edge:practises-word-example-a2-02-ex2-word-tabiyat", "to": "word:tabiyat", "type": "practises-word"}
+{"from": "example:a2-02-ex2", "id": "edge:practises-word-example-a2-02-ex2-word-theek", "to": "word:theek", "type": "practises-word"}
+{"from": "example:a2-02-ex3", "id": "edge:practises-word-example-a2-02-ex3-word-davaai", "to": "word:davaai", "type": "practises-word"}
+{"from": "example:a2-02-ex3", "id": "edge:practises-word-example-a2-02-ex3-word-lena", "to": "word:lena", "type": "practises-word"}
+{"from": "example:a2-02-ex4", "id": "edge:practises-word-example-a2-02-ex4-word-aspataal", "to": "word:aspataal", "type": "practises-word"}
+{"from": "example:a2-02-ex4", "id": "edge:practises-word-example-a2-02-ex4-word-davaai", "to": "word:davaai", "type": "practises-word"}
+{"from": "example:a2-02-ex4", "id": "edge:practises-word-example-a2-02-ex4-word-dukaan", "to": "word:dukaan", "type": "practises-word"}
+{"from": "example:a2-03-ex1", "id": "edge:practises-word-example-a2-03-ex1-word-kal-yesterday", "to": "word:kal-yesterday", "type": "practises-word"}
+{"from": "example:a2-03-ex1", "id": "edge:practises-word-example-a2-03-ex1-word-kitaab", "to": "word:kitaab", "type": "practises-word"}
+{"from": "example:a2-03-ex1", "id": "edge:practises-word-example-a2-03-ex1-word-padhna", "to": "word:padhna", "type": "practises-word"}
+{"from": "example:a2-03-ex2", "id": "edge:practises-word-example-a2-03-ex2-word-kal-yesterday", "to": "word:kal-yesterday", "type": "practises-word"}
+{"from": "example:a2-03-ex2", "id": "edge:practises-word-example-a2-03-ex2-word-mausam", "to": "word:mausam", "type": "practises-word"}
+{"from": "example:a2-03-ex2", "id": "edge:practises-word-example-a2-03-ex2-word-thanda", "to": "word:thanda", "type": "practises-word"}
+{"from": "example:a2-03-ex3", "id": "edge:practises-word-example-a2-03-ex3-word-hafta", "to": "word:hafta", "type": "practises-word"}
+{"from": "example:a2-03-ex3", "id": "edge:practises-word-example-a2-03-ex3-word-jaana", "to": "word:jaana", "type": "practises-word"}
+{"from": "example:a2-03-ex3", "id": "edge:practises-word-example-a2-03-ex3-word-pichhla", "to": "word:pichhla", "type": "practises-word"}
+{"from": "example:a2-03-ex4", "id": "edge:practises-word-example-a2-03-ex4-word-par-wing", "to": "word:par-wing", "type": "practises-word"}
+{"from": "example:a2-04-ex1", "id": "edge:practises-word-example-a2-04-ex1-word-chai", "to": "word:chai", "type": "practises-word"}
+{"from": "example:a2-04-ex1", "id": "edge:practises-word-example-a2-04-ex1-word-peena", "to": "word:peena", "type": "practises-word"}
+{"from": "example:a2-04-ex1", "id": "edge:practises-word-example-a2-04-ex1-word-saath", "to": "word:saath", "type": "practises-word"}
+{"from": "example:a2-04-ex2", "id": "edge:practises-word-example-a2-04-ex2-word-kal-tomorrow", "to": "word:kal-tomorrow", "type": "practises-word"}
+{"from": "example:a2-04-ex2", "id": "edge:practises-word-example-a2-04-ex2-word-taiyaar", "to": "word:taiyaar", "type": "practises-word"}
+{"from": "example:a2-04-ex3", "id": "edge:practises-word-example-a2-04-ex3-word-kaam", "to": "word:kaam", "type": "practises-word"}
+{"from": "example:a2-04-ex3", "id": "edge:practises-word-example-a2-04-ex3-word-kyonki", "to": "word:kyonki", "type": "practises-word"}
+{"from": "example:a2-04-ex3", "id": "edge:practises-word-example-a2-04-ex3-word-sona-to-sleep", "to": "word:sona-to-sleep", "type": "practises-word"}
+{"from": "example:a2-04-ex4", "id": "edge:practises-word-example-a2-04-ex4-word-ke-baad", "to": "word:ke-baad", "type": "practises-word"}
+{"from": "example:a2-04-ex4", "id": "edge:practises-word-example-a2-04-ex4-word-milna", "to": "word:milna", "type": "practises-word"}
+{"from": "example:a2-04-ex4", "id": "edge:practises-word-example-a2-04-ex4-word-naya", "to": "word:naya", "type": "practises-word"}
+{"from": "example:a2-05-ex1", "id": "edge:practises-word-example-a2-05-ex1-word-karna", "to": "word:karna", "type": "practises-word"}
+{"from": "example:a2-05-ex1", "id": "edge:practises-word-example-a2-05-ex1-word-kripya", "to": "word:kripya", "type": "practises-word"}
+{"from": "example:a2-05-ex1", "id": "edge:practises-word-example-a2-05-ex1-word-paani", "to": "word:paani", "type": "practises-word"}
+{"from": "example:a2-05-ex2", "id": "edge:practises-word-example-a2-05-ex2-word-aana", "to": "word:aana", "type": "practises-word"}
+{"from": "example:a2-05-ex2", "id": "edge:practises-word-example-a2-05-ex2-word-bijli", "to": "word:bijli", "type": "practises-word"}
+{"from": "example:a2-05-ex2", "id": "edge:practises-word-example-a2-05-ex2-word-kamra", "to": "word:kamra", "type": "practises-word"}
+{"from": "example:a2-05-ex3", "id": "edge:practises-word-example-a2-05-ex3-word-dena", "to": "word:dena", "type": "practises-word"}
+{"from": "example:a2-05-ex3", "id": "edge:practises-word-example-a2-05-ex3-word-saaf", "to": "word:saaf", "type": "practises-word"}
+{"from": "example:a2-05-ex4", "id": "edge:practises-word-example-a2-05-ex4-word-men", "to": "word:men", "type": "practises-word"}
+{"from": "example:a2-05-ex4", "id": "edge:practises-word-example-a2-05-ex4-word-sona-gold", "to": "word:sona-gold", "type": "practises-word"}
+{"from": "example:a2-06-ex1", "id": "edge:practises-word-example-a2-06-ex1-word-dohraana", "to": "word:dohraana", "type": "practises-word"}
+{"from": "example:a2-06-ex1", "id": "edge:practises-word-example-a2-06-ex1-word-phir-se", "to": "word:phir-se", "type": "practises-word"}
+{"from": "example:a2-06-ex2", "id": "edge:practises-word-example-a2-06-ex2-word-bataana", "to": "word:bataana", "type": "practises-word"}
+{"from": "example:a2-06-ex2", "id": "edge:practises-word-example-a2-06-ex2-word-matlab", "to": "word:matlab", "type": "practises-word"}
+{"from": "example:a2-06-ex2", "id": "edge:practises-word-example-a2-06-ex2-word-sahi", "to": "word:sahi", "type": "practises-word"}
+{"from": "example:a2-06-ex2", "id": "edge:practises-word-example-a2-06-ex2-word-shabd", "to": "word:shabd", "type": "practises-word"}
+{"from": "example:a2-06-ex3", "id": "edge:practises-word-example-a2-06-ex3-word-javaab", "to": "word:javaab", "type": "practises-word"}
+{"from": "example:a2-06-ex3", "id": "edge:practises-word-example-a2-06-ex3-word-sahi", "to": "word:sahi", "type": "practises-word"}
+{"from": "example:a2-06-ex3", "id": "edge:practises-word-example-a2-06-ex3-word-vichaar", "to": "word:vichaar", "type": "practises-word"}
+{"from": "example:a2-06-ex4", "id": "edge:practises-word-example-a2-06-ex4-word-bhasha", "to": "word:bhasha", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-aap", "to": "word:aap", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-achchha", "to": "word:achchha", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-bahut", "to": "word:bahut", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-desh", "to": "word:desh", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-dhanyavaad", "to": "word:dhanyavaad", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-haan", "to": "word:haan", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-ham", "to": "word:ham", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-hona", "to": "word:hona", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-kya", "to": "word:kya", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-main", "to": "word:main", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-naam", "to": "word:naam", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-nahiin", "to": "word:nahiin", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-namaste", "to": "word:namaste", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-se", "to": "word:se", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-shahar", "to": "word:shahar", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-theek", "to": "word:theek", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-tum", "to": "word:tum", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-vah", "to": "word:vah", "type": "practises-word"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:practises-word-lesson-a1-01-first-connections-word-yah", "to": "word:yah", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-chahiye", "to": "word:chahiye", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-chai", "to": "word:chai", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-cheeni", "to": "word:cheeni", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-coffee", "to": "word:coffee", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-dahi", "to": "word:dahi", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-doodh", "to": "word:doodh", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-garam", "to": "word:garam", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-khana", "to": "word:khana", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-kripya", "to": "word:kripya", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-meetha", "to": "word:meetha", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-paani", "to": "word:paani", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-pasand", "to": "word:pasand", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-peena", "to": "word:peena", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-roti", "to": "word:roti", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-thanda", "to": "word:thanda", "type": "practises-word"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:practises-word-lesson-a1-02-chai-stall-cafe-word-yaa", "to": "word:yaa", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-baayen", "to": "word:baayen", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-daayen", "to": "word:daayen", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-door", "to": "word:door", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-jagah", "to": "word:jagah", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-kahan", "to": "word:kahan", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-ke-paas", "to": "word:ke-paas", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-ke-saamne", "to": "word:ke-saamne", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-men", "to": "word:men", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-nazdeek", "to": "word:nazdeek", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-par-on", "to": "word:par-on", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-sadak", "to": "word:sadak", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-se", "to": "word:se", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-seedha", "to": "word:seedha", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-shahar", "to": "word:shahar", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-wahan", "to": "word:wahan", "type": "practises-word"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:practises-word-lesson-a1-03-city-directions-word-yahan", "to": "word:yahan", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-aam-mango", "to": "word:aam-mango", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-baazaar", "to": "word:baazaar", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-chhah", "to": "word:chhah", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-das", "to": "word:das", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-do", "to": "word:do", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-dukaan", "to": "word:dukaan", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-ek", "to": "word:ek", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-kela", "to": "word:kela", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-kitna", "to": "word:kitna", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-mahanga", "to": "word:mahanga", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-meetha", "to": "word:meetha", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-phal", "to": "word:phal", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-rupaya", "to": "word:rupaya", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-sabzi", "to": "word:sabzi", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-sasta", "to": "word:sasta", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-sau", "to": "word:sau", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-taaza", "to": "word:taaza", "type": "practises-word"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:practises-word-lesson-a1-04-local-market-shop-word-teen", "to": "word:teen", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-aur", "to": "word:aur", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-bada", "to": "word:bada", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-bahan", "to": "word:bahan", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-beta", "to": "word:beta", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-beti", "to": "word:beti", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-bhai", "to": "word:bhai", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-chhota", "to": "word:chhota", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-dost", "to": "word:dost", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-ghar", "to": "word:ghar", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-ka", "to": "word:ka", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-kamra", "to": "word:kamra", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-ke-paas", "to": "word:ke-paas", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-kitaab", "to": "word:kitaab", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-maa", "to": "word:maa", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-parivaar", "to": "word:parivaar", "type": "practises-word"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:practises-word-lesson-a1-05-home-and-family-word-pita", "to": "word:pita", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-aaj", "to": "word:aaj", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-abhi", "to": "word:abhi", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-baje", "to": "word:baje", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-din", "to": "word:din", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-dopahar", "to": "word:dopahar", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-kaam", "to": "word:kaam", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-kal-tomorrow", "to": "word:kal-tomorrow", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-khana-verb", "to": "word:khana-verb", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-likhna", "to": "word:likhna", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-padhna", "to": "word:padhna", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-peena", "to": "word:peena", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-raat", "to": "word:raat", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-roz", "to": "word:roz", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-samay", "to": "word:samay", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-shaam", "to": "word:shaam", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-sona-to-sleep", "to": "word:sona-to-sleep", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-subah", "to": "word:subah", "type": "practises-word"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:practises-word-lesson-a1-06-daily-routine-word-uthna", "to": "word:uthna", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-aana", "to": "word:aana", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-der", "to": "word:der", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-gaadi", "to": "word:gaadi", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-jaana", "to": "word:jaana", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-jaldi", "to": "word:jaldi", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-ke-liye", "to": "word:ke-liye", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-padna", "to": "word:padna", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-pahunchna", "to": "word:pahunchna", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-platform", "to": "word:platform", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-safar", "to": "word:safar", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-station", "to": "word:station", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-tak", "to": "word:tak", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-ticket", "to": "word:ticket", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-train", "to": "word:train", "type": "practises-word"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:practises-word-lesson-a2-01-travel-train-tickets-word-yatra", "to": "word:yatra", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-aankh", "to": "word:aankh", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-aaraam", "to": "word:aaraam", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-aspataal", "to": "word:aspataal", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-bukhaar", "to": "word:bukhaar", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-dard", "to": "word:dard", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-davaai", "to": "word:davaai", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-haath", "to": "word:haath", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-ke-bina", "to": "word:ke-bina", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-khaansi", "to": "word:khaansi", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-lena", "to": "word:lena", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-pair", "to": "word:pair", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-pet", "to": "word:pet", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-sardi", "to": "word:sardi", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-sir", "to": "word:sir", "type": "practises-word"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:practises-word-lesson-a2-02-practical-health-needs-word-tabiyat", "to": "word:tabiyat", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-baarish", "to": "word:baarish", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-bolna", "to": "word:bolna", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-chhutti", "to": "word:chhutti", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-dekhna", "to": "word:dekhna", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-film", "to": "word:film", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-hafta", "to": "word:hafta", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-kahaani", "to": "word:kahaani", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-kal-yesterday", "to": "word:kal-yesterday", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-karna", "to": "word:karna", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-mausam", "to": "word:mausam", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-milna", "to": "word:milna", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-par-but", "to": "word:par-but", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-par-wing", "to": "word:par-wing", "type": "practises-word"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:practises-word-lesson-a2-03-weekend-stories-word-pichhla", "to": "word:pichhla", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-aam-common", "to": "word:aam-common", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-agla", "to": "word:agla", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-banaana", "to": "word:banaana", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-bulaana", "to": "word:bulaana", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-chalna", "to": "word:chalna", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-isliye", "to": "word:isliye", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-ke-baad", "to": "word:ke-baad", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-khaali", "to": "word:khaali", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-kyonki", "to": "word:kyonki", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-naya", "to": "word:naya", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-puraana", "to": "word:puraana", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-saath", "to": "word:saath", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-shaayad", "to": "word:shaayad", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-taiyaar", "to": "word:taiyaar", "type": "practises-word"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:practises-word-lesson-a2-04-invitations-and-plans-word-zaroor", "to": "word:zaroor", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-badalna", "to": "word:badalna", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-bhejna", "to": "word:bhejna", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-bijli", "to": "word:bijli", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-bistar", "to": "word:bistar", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-chaabi", "to": "word:chaabi", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-darwaaza", "to": "word:darwaaza", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-dena", "to": "word:dena", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-hotel", "to": "word:hotel", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-kamra", "to": "word:kamra", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-khidki", "to": "word:khidki", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-naashta", "to": "word:naashta", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-pankha", "to": "word:pankha", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-saaf", "to": "word:saaf", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-sona-gold", "to": "word:sona-gold", "type": "practises-word"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:practises-word-lesson-a2-05-hotel-stay-word-zaruurat", "to": "word:zaruurat", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-baat", "to": "word:baat", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-bataana", "to": "word:bataana", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-bhasha", "to": "word:bhasha", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-dheere", "to": "word:dheere", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-dohraana", "to": "word:dohraana", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-javaab", "to": "word:javaab", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-koi-baat-nahiin", "to": "word:koi-baat-nahiin", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-maaf-kiijiye", "to": "word:maaf-kiijiye", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-madad", "to": "word:madad", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-matlab", "to": "word:matlab", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-phir-se", "to": "word:phir-se", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-sahi", "to": "word:sahi", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-samajhna", "to": "word:samajhna", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-savaal", "to": "word:savaal", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-shabd", "to": "word:shabd", "type": "practises-word"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:practises-word-lesson-a2-06-conversation-repair-word-vichaar", "to": "word:vichaar", "type": "practises-word"}
+{"from": "grammar:rule-dative-experiencer", "id": "edge:related-concept-grammar-rule-dative-experiencer-grammar-rule-chahiye-dative", "metadata": {"en": "Both health symptoms (मुझे बुखार है) and requests (मुझे चाय चाहिए) place the person in the dative case with को/मुझे.", "ru": "И симптомы (मुझे बुखार है), и желания (मुझे चाय चाहिए) ставят лицо в дательный падеж с को/मुझे."}, "to": "grammar:rule-chahiye-dative", "type": "related-concept"}
+{"from": "grammar:rule-ergative-ne", "id": "edge:related-concept-grammar-rule-ergative-ne-grammar-rule-irregular-past-participles", "metadata": {"en": "Ergative sentences frequently combine ने with irregular transitive participles (किया, दिया, लिया, पी).", "ru": "Эргативные предложения часто сочетают ने с нерегулярными формами переходных глаголов (किया, दिया, लिया, पी)."}, "to": "grammar:rule-irregular-past-participles", "type": "related-concept"}
+{"from": "grammar:rule-future-tense", "id": "edge:related-concept-grammar-rule-future-tense-grammar-rule-subjunctive-suggestions", "metadata": {"en": "The future tense directly builds on the subjunctive stem by adding -गा, -गी, or -गे.", "ru": "Будущее время образуется прямо от основы сослагательного наклонения с помощью суффиксов -गा, -गी, -गे."}, "to": "grammar:rule-subjunctive-suggestions", "type": "related-concept"}
+{"from": "grammar:rule-nasal-nukta-schwa", "id": "edge:related-concept-grammar-rule-nasal-nukta-schwa-grammar-rule-lexical-strata", "metadata": {"en": "Nukta letters (क़ ख़ ग़ ज़ फ़) mostly appear in Perso-Arabic and English lexical strata, whereas ड़/ढ़ appear in inherited tadbhava words.", "ru": "Буквы с нуктой (क़ ख़ ग़ ज़ फ़) характерны для персо-арабского и английского пластов, а ड़/ढ़ — для исконной лексики."}, "to": "grammar:rule-lexical-strata", "type": "related-concept"}
+{"from": "grammar:rule-oblique-singular", "id": "edge:related-concept-grammar-rule-oblique-singular-grammar-rule-adjective-agreement", "metadata": {"en": "Oblique case triggers -आ -> -ए changes on both agreeing adjectives and marked masculine nouns together.", "ru": "Косвенный падеж одновременно переводит -आ в -ए и у согласуемых прилагательных, и у маркированных существительных мужского рода."}, "to": "grammar:rule-adjective-agreement", "type": "related-concept"}
+{"from": "grammar:rule-possessive-ka-ke-ki", "id": "edge:related-concept-grammar-rule-possessive-ka-ke-ki-grammar-rule-possession-ke-paas", "metadata": {"en": "Choosing between का/के/की, के पास, and को depends on whether the possessed item is a relative, an object, or an internal state.", "ru": "Выбор между का/के/की, के पास и को зависит от того, идёт ли речь о родстве, вещи или внутреннем состоянии."}, "to": "grammar:rule-possession-ke-paas", "type": "related-concept"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:requires-lesson-a1-02-chai-stall-cafe-lesson-a1-01-first-connections", "to": "lesson:a1-01-first-connections", "type": "requires"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:requires-lesson-a1-03-city-directions-lesson-a1-02-chai-stall-cafe", "to": "lesson:a1-02-chai-stall-cafe", "type": "requires"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:requires-lesson-a1-04-local-market-shop-lesson-a1-03-city-directions", "to": "lesson:a1-03-city-directions", "type": "requires"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:requires-lesson-a1-05-home-and-family-lesson-a1-04-local-market-shop", "to": "lesson:a1-04-local-market-shop", "type": "requires"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:requires-lesson-a1-06-daily-routine-lesson-a1-05-home-and-family", "to": "lesson:a1-05-home-and-family", "type": "requires"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:requires-lesson-a2-01-travel-train-tickets-lesson-a1-06-daily-routine", "to": "lesson:a1-06-daily-routine", "type": "requires"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:requires-lesson-a2-02-practical-health-needs-lesson-a2-01-travel-train-tickets", "to": "lesson:a2-01-travel-train-tickets", "type": "requires"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:requires-lesson-a2-03-weekend-stories-lesson-a2-02-practical-health-needs", "to": "lesson:a2-02-practical-health-needs", "type": "requires"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:requires-lesson-a2-04-invitations-and-plans-lesson-a2-03-weekend-stories", "to": "lesson:a2-03-weekend-stories", "type": "requires"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:requires-lesson-a2-05-hotel-stay-lesson-a2-04-invitations-and-plans", "to": "lesson:a2-04-invitations-and-plans", "type": "requires"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:requires-lesson-a2-06-conversation-repair-lesson-a2-05-hotel-stay", "to": "lesson:a2-05-hotel-stay", "type": "requires"}
+{"from": "word:aam-mango", "id": "edge:same-spelling-word-aam-mango-word-aam-common", "metadata": {"devanagari": "आम", "note": "Distinct homograph senses; do not merge."}, "to": "word:aam-common", "type": "same-spelling"}
+{"from": "word:kal-tomorrow", "id": "edge:same-spelling-word-kal-tomorrow-word-kal-yesterday", "metadata": {"devanagari": "कल", "note": "Distinct homograph senses; do not merge."}, "to": "word:kal-yesterday", "type": "same-spelling"}
+{"from": "word:khana", "id": "edge:same-spelling-word-khana-word-khana-verb", "metadata": {"devanagari": "खाना", "note": "Distinct homograph senses; do not merge."}, "to": "word:khana-verb", "type": "same-spelling"}
+{"from": "word:par-but", "id": "edge:same-spelling-word-par-but-word-par-wing", "metadata": {"devanagari": "पर", "note": "Distinct homograph senses; do not merge."}, "to": "word:par-wing", "type": "same-spelling"}
+{"from": "word:par-on", "id": "edge:same-spelling-word-par-on-word-par-but", "metadata": {"devanagari": "पर", "note": "Distinct homograph senses; do not merge."}, "to": "word:par-but", "type": "same-spelling"}
+{"from": "word:par-on", "id": "edge:same-spelling-word-par-on-word-par-wing", "metadata": {"devanagari": "पर", "note": "Distinct homograph senses; do not merge."}, "to": "word:par-wing", "type": "same-spelling"}
+{"from": "word:sona-to-sleep", "id": "edge:same-spelling-word-sona-to-sleep-word-sona-gold", "metadata": {"devanagari": "सोना", "note": "Distinct homograph senses; do not merge."}, "to": "word:sona-gold", "type": "same-spelling"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:teaches-lesson-a1-01-first-connections-grammar-rule-copula-present", "to": "grammar:rule-copula-present", "type": "teaches"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:teaches-lesson-a1-01-first-connections-grammar-rule-honourific-aap-tum", "to": "grammar:rule-honourific-aap-tum", "type": "teaches"}
+{"from": "lesson:a1-01-first-connections", "id": "edge:teaches-lesson-a1-01-first-connections-grammar-rule-sov-order", "to": "grammar:rule-sov-order", "type": "teaches"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:teaches-lesson-a1-02-chai-stall-cafe-grammar-rule-chahiye-dative", "to": "grammar:rule-chahiye-dative", "type": "teaches"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:teaches-lesson-a1-02-chai-stall-cafe-grammar-rule-noun-gender-basics", "to": "grammar:rule-noun-gender-basics", "type": "teaches"}
+{"from": "lesson:a1-02-chai-stall-cafe", "id": "edge:teaches-lesson-a1-02-chai-stall-cafe-grammar-rule-polite-requests", "to": "grammar:rule-polite-requests", "type": "teaches"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:teaches-lesson-a1-03-city-directions-grammar-rule-compound-postpositions", "to": "grammar:rule-compound-postpositions", "type": "teaches"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:teaches-lesson-a1-03-city-directions-grammar-rule-oblique-singular", "to": "grammar:rule-oblique-singular", "type": "teaches"}
+{"from": "lesson:a1-03-city-directions", "id": "edge:teaches-lesson-a1-03-city-directions-grammar-rule-simple-postpositions", "to": "grammar:rule-simple-postpositions", "type": "teaches"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:teaches-lesson-a1-04-local-market-shop-grammar-rule-adjective-agreement", "to": "grammar:rule-adjective-agreement", "type": "teaches"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:teaches-lesson-a1-04-local-market-shop-grammar-rule-basic-numerals", "to": "grammar:rule-basic-numerals", "type": "teaches"}
+{"from": "lesson:a1-04-local-market-shop", "id": "edge:teaches-lesson-a1-04-local-market-shop-grammar-rule-marked-masc-nouns", "to": "grammar:rule-marked-masc-nouns", "type": "teaches"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:teaches-lesson-a1-05-home-and-family-grammar-rule-noun-plurals", "to": "grammar:rule-noun-plurals", "type": "teaches"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:teaches-lesson-a1-05-home-and-family-grammar-rule-possession-ke-paas", "to": "grammar:rule-possession-ke-paas", "type": "teaches"}
+{"from": "lesson:a1-05-home-and-family", "id": "edge:teaches-lesson-a1-05-home-and-family-grammar-rule-possessive-ka-ke-ki", "to": "grammar:rule-possessive-ka-ke-ki", "type": "teaches"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:teaches-lesson-a1-06-daily-routine-grammar-rule-clock-time", "to": "grammar:rule-clock-time", "type": "teaches"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:teaches-lesson-a1-06-daily-routine-grammar-rule-habitual-aspect", "to": "grammar:rule-habitual-aspect", "type": "teaches"}
+{"from": "lesson:a1-06-daily-routine", "id": "edge:teaches-lesson-a1-06-daily-routine-grammar-rule-time-postpositions", "to": "grammar:rule-time-postpositions", "type": "teaches"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:teaches-lesson-a2-01-travel-train-tickets-grammar-rule-future-tense", "to": "grammar:rule-future-tense", "type": "teaches"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:teaches-lesson-a2-01-travel-train-tickets-grammar-rule-obligative-constructions", "to": "grammar:rule-obligative-constructions", "type": "teaches"}
+{"from": "lesson:a2-01-travel-train-tickets", "id": "edge:teaches-lesson-a2-01-travel-train-tickets-grammar-rule-progressive-aspect", "to": "grammar:rule-progressive-aspect", "type": "teaches"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:teaches-lesson-a2-02-practical-health-needs-grammar-rule-dative-experiencer", "to": "grammar:rule-dative-experiencer", "type": "teaches"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:teaches-lesson-a2-02-practical-health-needs-grammar-rule-polite-imperatives", "to": "grammar:rule-polite-imperatives", "type": "teaches"}
+{"from": "lesson:a2-02-practical-health-needs", "id": "edge:teaches-lesson-a2-02-practical-health-needs-grammar-rule-possessive-body-parts", "to": "grammar:rule-possessive-body-parts", "type": "teaches"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:teaches-lesson-a2-03-weekend-stories-grammar-rule-ergative-ne", "to": "grammar:rule-ergative-ne", "type": "teaches"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:teaches-lesson-a2-03-weekend-stories-grammar-rule-irregular-past-participles", "to": "grammar:rule-irregular-past-participles", "type": "teaches"}
+{"from": "lesson:a2-03-weekend-stories", "id": "edge:teaches-lesson-a2-03-weekend-stories-grammar-rule-past-copula", "to": "grammar:rule-past-copula", "type": "teaches"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:teaches-lesson-a2-04-invitations-and-plans-grammar-rule-future-tense", "to": "grammar:rule-future-tense", "type": "teaches"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:teaches-lesson-a2-04-invitations-and-plans-grammar-rule-reason-conjunctions", "to": "grammar:rule-reason-conjunctions", "type": "teaches"}
+{"from": "lesson:a2-04-invitations-and-plans", "id": "edge:teaches-lesson-a2-04-invitations-and-plans-grammar-rule-subjunctive-suggestions", "to": "grammar:rule-subjunctive-suggestions", "type": "teaches"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:teaches-lesson-a2-05-hotel-stay-grammar-rule-compound-verbs", "to": "grammar:rule-compound-verbs", "type": "teaches"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:teaches-lesson-a2-05-hotel-stay-grammar-rule-polite-imperatives", "to": "grammar:rule-polite-imperatives", "type": "teaches"}
+{"from": "lesson:a2-05-hotel-stay", "id": "edge:teaches-lesson-a2-05-hotel-stay-grammar-rule-progressive-aspect", "to": "grammar:rule-progressive-aspect", "type": "teaches"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:teaches-lesson-a2-06-conversation-repair-grammar-rule-discourse-particles", "to": "grammar:rule-discourse-particles", "type": "teaches"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:teaches-lesson-a2-06-conversation-repair-grammar-rule-ki-complement-clauses", "to": "grammar:rule-ki-complement-clauses", "type": "teaches"}
+{"from": "lesson:a2-06-conversation-repair", "id": "edge:teaches-lesson-a2-06-conversation-repair-grammar-rule-opinion-frames", "to": "grammar:rule-opinion-frames", "type": "teaches"}

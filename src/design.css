@@ -1,0 +1,268 @@
+/* Interface typography is independent of the learner's reading preferences.
+   Lessons, translations, exercises and the reading preview keep those preferences. */
+:root {
+  --ui-font: 'Noto Sans Devanagari', 'Noto Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --sidebar-width: 248px;
+  --page: #f5f5f0;
+  --surface: #fffefa;
+  --sidebar: #eeefe8;
+  --ink: #253a32;
+  --muted: #637268;
+  --faint: #6b796e;
+  --border: #dadfd4;
+  --soft: #edf0e7;
+  --green: #37634c;
+  --green-soft: #e2eadb;
+  --orange: #99613a;
+  --orange-soft: #f4e7d9;
+}
+:root[data-theme='dark'] {
+  --page: #131b1a;
+  --surface: #1c2724;
+  --sidebar: #17211e;
+  --ink: #edf0e7;
+  --muted: #b0bdb3;
+  --faint: #98a89c;
+  --border: #34443b;
+  --soft: #25342c;
+  --green: #c0d7a3;
+  --green-soft: #304331;
+  --orange: #e4b18d;
+  --orange-soft: #40362c;
+}
+
+/* A quiet, compact workspace around the learning content. */
+.sidebar { width: var(--sidebar-width); padding: 24px 18px 0; height: 100dvh; overflow: hidden; }
+.sidebar-header { flex: 0 0 auto; min-width: 0; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.sidebar-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: var(--border) transparent; overscroll-behavior: contain; padding: 0 3px 8px; }
+.app-shell .sidebar :where(p, small, button, label) { overflow-wrap: normal; }
+.app-shell .sidebar, .topbar, .page-footer { font-family: var(--ui-font); }
+.brand { gap: 11px; padding: 0 3px; max-width: 100%; }
+.brand-mark { width: 39px; height: 44px; border-radius: 12px 12px 12px 3px; font-size: 39px; background: var(--green); color: var(--page); }
+:root .app-shell .brand strong { font-family: Georgia, 'Times New Roman', serif; font-size: 32px; letter-spacing: -1.5px; }
+:root .app-shell .brand small { font: 600 8px/1.4 var(--ui-font); letter-spacing: 1.5px; margin-top: 5px; white-space: nowrap; }
+.cefr-picker { margin: 22px 3px 0; font: 13px/1.5 var(--ui-font); }
+.cefr-picker legend { font-size: 11px; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 10px; }
+.cefr-options { gap: 6px; }
+.cefr-options label { padding: 8px; min-height: 43px; flex-direction: row; justify-content: center; align-items: center; gap: 8px; border-radius: 8px; background: transparent; font-weight: 600; }
+.cefr-options label.selected { background: var(--green-soft); border-color: var(--green); box-shadow: none; }
+.level-availability { width: 4px; height: 4px; border-radius: 50%; background: var(--faint); }
+.level-availability.available { background: var(--green); }
+.level-availability.planned { background: none; border: 1px solid var(--faint); }
+.level-picker-note { display: flex; align-items: center; gap: 6px; font-size: 9px; color: var(--muted); margin-top: 10px; }
+:root .app-shell .nav-label { font: 600 10px/1.5 var(--ui-font); letter-spacing: 1px; margin: 18px 8px 10px; }
+.sidebar nav { gap: 3px; }
+.sidebar .nav-item { font: 500 13px/1.4 var(--ui-font); min-height: 44px; padding: 10px 8px; gap: 9px; border-radius: 8px; }
+.sidebar .nav-item > span { min-width: 0; }
+.sidebar .nav-item svg { width: 17px; height: 17px; }
+.sidebar .nav-item.active { color: var(--ink); font-weight: 650; }
+.sidebar .nav-item.active::after { width: 5px; height: 5px; }
+.sidebar .settings-trigger { margin-top: 15px; border: 0; border-top: 1px solid var(--border); border-radius: 0; padding-top: 16px; }
+.sidebar .sidebar-bottom { flex: 0 0 auto; margin-top: 0; padding-top: 12px; border-top: 1px solid var(--border); }
+.focus-card { padding: 16px; border-radius: 12px; background: var(--green-soft); }
+:root .app-shell .focus-card .eyebrow { font: 600 9px/1.5 var(--ui-font); letter-spacing: 1px; }
+:root .app-shell .focus-card p { font: 500 15px/1.5 var(--ui-font); margin: 10px 0; }
+:root .app-shell .focus-card em { font-family: Georgia, serif; }
+.focus-card .timer { font: 400 27px/1.3 var(--ui-font); letter-spacing: -1px; font-variant-numeric: tabular-nums; }
+.focus-card .timer-row { gap: 0; margin-top: 10px; }
+.focus-card .timer-control { border-radius: 50%; }
+:root .app-shell .focus-card > small { font: 11px/1.5 var(--ui-font); }
+.sidebar-bottom > .nav-item { font-size: 11px; }
+:root .app-shell .sidebar-footer { font: 10px/1.5 var(--ui-font); padding: 10px 8px; }
+.sidebar-footer .tiny-flower { font-size: 24px; }
+main { margin-left: var(--sidebar-width); width: calc(100% - var(--sidebar-width)); }
+.topbar { min-height: 74px; padding: 12px 40px; }
+.breadcrumb { font-size: 11px; gap: 16px; }
+.breadcrumb strong { font-weight: 600; }
+.top-actions { gap: 12px; }
+.topbar .streak { font-size: 11px; }
+.top-avatar { height: 30px; width: 30px; font-size: 10px; }
+.page-content { max-width: 1460px; padding: 34px 40px 0; }
+.page-heading { margin-bottom: 30px; }
+:root .app-shell .page-heading h1 { font-family: var(--ui-font); letter-spacing: -1.8px; font-size: clamp(32px, 3.2vw, 48px); line-height: 1.15; }
+:root .app-shell .page-heading h1 em { font-family: Georgia, serif; letter-spacing: -1px; }
+.page-heading .eyebrow, .level-pill { font-family: var(--ui-font); }
+.level-pill { font-size: 11px; border-radius: 30px; padding: 8px 12px; }
+.page-footer { font-size: 11px; margin-top: 32px; }
+.btn { border-radius: 8px; }
+
+/* The progress label has its own readable column, never a fixed-size badge. */
+.course-summary { grid-template-columns: minmax(0, 1fr) minmax(200px, 240px); gap: 32px; padding: 28px; border-radius: 14px; }
+.course-summary-copy { min-width: 0; }
+:root .app-shell .course-summary h2 { font-family: var(--ui-font); font-size: 28px; line-height: 1.3; letter-spacing: -.7px; margin: 12px 0; }
+:root .app-shell .course-summary h2 em { font-family: Georgia, serif; }
+.course-summary-copy > p { max-width: 52ch; }
+.course-progress { min-width: 0; padding: 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--green-soft); font-family: var(--ui-font); }
+.course-progress .eyebrow { font: 600 10px/1.5 var(--ui-font); letter-spacing: 1px; color: var(--green); }
+.course-progress-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 12px 0 16px; }
+.course-progress-count > strong { font-size: 40px; font-weight: 500; line-height: 1; letter-spacing: -1.5px; font-variant-numeric: tabular-nums; }
+.course-progress-count > span { font-size: 13px; line-height: 1.5; color: var(--muted); }
+.course-progress progress { display: block; appearance: none; width: 100%; height: 6px; border: 0; border-radius: 6px; overflow: hidden; background: var(--border); color: var(--green); }
+.course-progress progress::-webkit-progress-bar { background: var(--border); border-radius: 6px; }
+.course-progress progress::-webkit-progress-value { background: var(--green); border-radius: 6px; }
+.course-progress progress::-moz-progress-bar { background: var(--green); border-radius: 6px; }
+:root .app-shell .course-progress p { font: 12px/1.5 var(--ui-font); color: var(--muted); margin-top: 10px; overflow-wrap: normal; }
+
+@media (max-width: 1150px) {
+  .course-summary { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .course-progress { width: 100%; }
+}
+@media (max-width: 600px) {
+  .course-summary { padding: 20px; }
+  :root .app-shell .course-summary h2 { font-size: 24px; }
+}
+@media (max-height: 750px) {
+  .sidebar { padding-top: 16px; }
+  .cefr-picker { margin-top: 14px; }
+  .sidebar .sidebar-footer { display: none; }
+  .sidebar .focus-card { margin-bottom: 4px; padding: 12px; }
+  .sidebar .focus-card > small { display: none; }
+}
+@media (max-height: 500px) {
+  /* In short landscape windows, keep every control reachable by scrolling. */
+  .sidebar { display: block; overflow-y: auto; }
+  .sidebar-scroll { overflow: visible; }
+}
+
+/* The curriculum is a designed overview; reading surfaces retain their scale. */
+.curriculum-overview { font: 14px/1.6 var(--ui-font); }
+:root .app-shell .curriculum-overview :is(h1, h2, h3, p, small) { font-family: var(--ui-font); }
+.curriculum-intro { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+:root .app-shell .curriculum-overview .eyebrow { font: 600 10px/1.5 var(--ui-font); letter-spacing: 1.8px; color: var(--muted); }
+.curriculum-intro-note { font-size: 11px; color: var(--muted); }
+.journey-hero { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; overflow: hidden; isolation: isolate; border: 1px solid #3a4e40; border-radius: 18px; background: #243c32; color: #f7f6e9; }
+.journey-hero::before { content: ''; position: absolute; z-index: -1; inset: 0; background-image: radial-gradient(#adc79c20 .65px, transparent .65px); background-size: 8px 8px; mask-image: linear-gradient(90deg, transparent 35%, #000); }
+.journey-copy { padding: 38px 0 34px 40px; z-index: 1; }
+.journey-kicker { font-size: 9px; letter-spacing: 1.8px; font-weight: 600; color: #d2ddc4; display: flex; align-items: center; gap: 9px; }
+.journey-kicker > span { width: 18px; height: 1px; background: #c8dda9; }
+:root .app-shell #journey-title { font-family: var(--ui-font); font-size: clamp(38px, 3.7vw, 61px); font-weight: 450; line-height: 1.08; letter-spacing: -2.8px; margin: 23px 0 19px; text-wrap: initial; }
+:root .app-shell #journey-title em { font-family: Georgia, 'Times New Roman', serif; color: #cfdda9; letter-spacing: -2.2px; font-weight: 400; }
+:root .app-shell .journey-copy p { font-size: 15px; line-height: 1.85; color: #d0d9cc; max-width: 365px; }
+.journey-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 25px; }
+.journey-actions .journey-cta { background: #d2e1b5; color: #22392c; font: 600 12px/1.5 var(--ui-font); min-height: 45px; padding: 12px 18px; gap: 25px; border-radius: 7px; }
+.journey-cta:hover { background: #e1edc8; transform: translateY(-2px); }
+.journey-actions > span { display: inline-flex; align-items: center; gap: 7px; font-size: 10px; color: #d0d9cc; }
+.journey-bottom { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #ffffff20; padding: 14px 40px; color: #c5d3bf; font-size: 10px; }
+.journey-bottom > span:first-child > span { font: italic 17px Georgia, serif; color: #e6edcf; margin-right: 7px; }
+.journey-bottom > span:last-child { font-size: 8px; letter-spacing: 1.7px; }
+.conversation-art { position: relative; min-height: 330px; align-self: stretch; margin: 10px 22px 0 0; }
+.conversation-orbits { position: absolute; width: 100%; height: 100%; stroke: #b8d49a30; stroke-width: 1; }
+.conversation-orbits .art-spark { stroke: #dcbd86; stroke-width: 2; }
+.conversation-orbits .art-dot { fill: #a9c58d; stroke: none; }
+.art-caption { position: absolute; top: 26px; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 7px; letter-spacing: 2.5px; color: #c0d2b5; }
+.greeting { position: absolute; display: flex; flex-direction: column; border-radius: 14px 14px 14px 2px; box-shadow: 0 14px 28px #10251a30; padding: 19px 25px; }
+.greeting > span:first-child { font: 500 35px/1.3 var(--ui-font); letter-spacing: -1.2px; }
+:root .app-shell .greeting small { font: 12px/1.5 var(--ui-font); margin-top: 3px; }
+.greeting-hello { background: #d7e3bc; color: #2c4434; width: 218px; left: 10%; top: 82px; transform: rotate(-9deg); }
+.greeting-dot { position: absolute; right: 21px; top: 23px; font-size: 29px; }
+.greeting-reply { background: #eac5a9; color: #533b2e; width: 260px; right: 5%; top: 187px; transform: rotate(7deg); border-radius: 14px 14px 2px 14px; }
+.greeting-reply > span:first-child { font-size: 24px; letter-spacing: -.9px; }
+.greeting-reply svg { position: absolute; right: 23px; bottom: 18px; }
+.art-footnote { position: absolute; bottom: 15px; width: 100%; text-align: center; font-size: 7px; letter-spacing: 1.5px; color: #bacbad; }
+.art-footnote > span { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: #b8cf95; margin-right: 7px; }
+.curriculum-section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin: 34px 0 18px; }
+:root .app-shell .curriculum-section-heading h2 { font-size: 25px; line-height: 1.3; letter-spacing: -.8px; font-weight: 500; margin-top: 6px; text-wrap: initial; }
+.availability-note { display: inline-flex; align-items: center; gap: 7px; font-size: 10px; color: var(--muted); white-space: nowrap; }
+.availability-note .live-dot { background: var(--green); }
+.module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.module-card { padding: 23px 26px 0; gap: 0; border-radius: 14px; background: var(--surface); border-color: var(--border); position: relative; overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+.module-card.selected { border-color: var(--green); }
+.module-card:hover { box-shadow: 0 8px 25px #122b1810; border-color: var(--green); }
+.module-card-heading { gap: 8px; }
+.module-number { color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: 1.5px; }
+.module-status { display: inline-flex; align-items: center; gap: 5px; color: var(--green); font-size: 10px; }
+.module-identity { display: flex; align-items: center; justify-content: space-between; margin-top: 17px; }
+.module-level { font: 400 63px/1.15 var(--ui-font); letter-spacing: -4px; color: var(--ink); }
+.module-symbol { display: grid; place-items: center; width: 66px; height: 66px; margin-right: 2px; border-radius: 50%; background: var(--green-soft); color: var(--green); transform: rotate(-12deg); }
+.module-symbol svg { width: 31px; height: 31px; stroke-width: 1.25; }
+.module-a2 .module-symbol { border-radius: 17px 17px 35px 17px; background: var(--orange-soft); color: var(--orange); transform: rotate(12deg); }
+:root .app-shell .module-card h3 { font-size: 22px; font-weight: 500; letter-spacing: -.6px; margin-top: 10px; line-height: 1.35; text-wrap: initial; }
+:root .app-shell .module-card .module-goal { font-size: 14px; line-height: 1.8; color: var(--muted); margin: 10px 0 20px; max-width: 42ch; }
+.module-card .module-counts { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 17px; font-size: 11px; line-height: 1.6; color: var(--muted); margin-top: auto; padding-bottom: 20px; }
+.module-counts > span { display: inline-flex; align-items: center; gap: 6px; }
+.module-counts svg { color: var(--green); width: 13px; }
+.module-link { display: flex; align-items: center; justify-content: space-between; min-height: 65px; width: calc(100% + 52px); margin: 0 -26px; padding: 12px 26px; border-top: 1px solid var(--border); font: 600 12px/1.5 var(--ui-font); text-align: left; color: var(--green); transition: background .2s; }
+.module-link:hover { background: var(--green-soft); }
+.module-link > span { height: 32px; width: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--green-soft); }
+.module-card.selected .module-link > span { color: var(--page); background: var(--green); }
+.module-link:focus-visible { outline-offset: -5px; }
+.future-chapters { margin-top: 32px; padding-top: 1px; border-top: 1px solid var(--border); }
+.future-chapters .curriculum-section-heading { margin-top: 24px; }
+.roadmap-note { font-size: 10px; color: var(--muted); }
+.future-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.future-module { position: relative; padding: 17px 18px 25px; border: 1px solid var(--border); border-radius: 10px; text-align: left; font-family: var(--ui-font); transition: background .2s, border-color .2s; }
+.future-module:hover, .future-module.selected { background: var(--soft); border-color: var(--green); }
+.future-module-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.future-module-top strong { font-size: 27px; font-weight: 400; letter-spacing: -1px; }
+.future-module-top > span { color: var(--muted); font-size: 9px; letter-spacing: 1px; }
+.future-module-title { display: block; font-size: 11px; color: var(--muted); margin: 12px 16px 0 0; }
+.future-module > svg { position: absolute; right: 15px; bottom: 18px; color: var(--muted); }
+:root .app-shell .curriculum-scope { display: flex; align-items: flex-start; gap: 9px; font-size: 11px; color: var(--muted); line-height: 1.7; max-inline-size: none; margin-top: 22px; }
+.curriculum-scope > svg { margin-top: 2px; }
+
+@media (min-width: 1600px) {
+  .page-content { padding: 42px 56px 0; }
+  .journey-copy { padding: 48px 0 44px 48px; }
+  .conversation-art { max-width: 480px; width: 100%; justify-self: center; }
+  .greeting-hello { top: 100px; }
+  .greeting-reply { top: 215px; }
+}
+@media (max-width: 1200px) {
+  .topbar { padding-inline: 28px; }
+  .page-content { padding: 28px 28px 0; }
+  .journey-copy { padding: 30px 0 30px 28px; }
+  :root .app-shell #journey-title { font-size: 42px; letter-spacing: -1.8px; }
+  .journey-hero { grid-template-columns: 1.2fr 1fr; }
+  .conversation-art { margin-right: 5px; min-height: 330px; }
+  .greeting-hello { left: 5%; width: 185px; }
+  .greeting-reply { width: 215px; right: 7%; }
+  .greeting-reply > span:first-child { font-size: 20px; }
+  .greeting-dot { font-size: 23px; right: 16px; }
+  .greeting > span:first-child { letter-spacing: -1px; }
+  .journey-bottom { padding-inline: 28px; }
+  .journey-bottom > span:last-child { display: none; }
+  .future-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1000px) {
+  main { margin-left: 0; width: 100%; }
+  .sidebar { width: var(--sidebar-width); }
+  .sidebar.is-open { box-shadow: 12px 0 40px #0003; }
+  .topbar .mobile-menu { margin-left: -10px; }
+}
+@media (max-width: 700px) {
+  .page-content { padding: 22px 20px 0; }
+  .topbar { padding: 10px 14px; min-height: 65px; flex-wrap: wrap; gap: 8px; }
+  .top-actions { gap: 6px; flex-wrap: wrap; }
+  .breadcrumb { gap: 8px; }
+  .topbar .breadcrumb > span, .topbar .breadcrumb > svg { display: none; }
+  .curriculum-intro-note { display: none; }
+  .journey-hero { grid-template-columns: 1fr; }
+  .journey-copy { padding: 30px 26px 10px; }
+  :root .app-shell #journey-title { font-size: clamp(36px, 7.5vw, 49px); }
+  .journey-actions { gap: 16px; margin-top: 22px; }
+  .conversation-art { min-height: 270px; width: min(100%, 370px); justify-self: center; margin: 0; }
+  .art-caption { display: none; }
+  .greeting-hello { top: 39px; left: 8%; width: 195px; }
+  .greeting-reply { top: 143px; right: 6%; width: 225px; }
+  .art-footnote { bottom: 9px; font-size: 6px; }
+  .journey-bottom { padding: 12px 26px; }
+  .curriculum-section-heading { align-items: flex-start; flex-direction: column; gap: 10px; margin-top: 28px; }
+  :root .app-shell .curriculum-section-heading h2 { font-size: 23px; }
+  .module-grid { grid-template-columns: 1fr; gap: 16px; }
+  .module-card { padding: 21px 23px 0; }
+  .module-link { width: calc(100% + 46px); margin-inline: -23px; padding-inline: 23px; }
+  .module-card .module-goal { max-width: none; }
+  .module-card .module-counts { gap: 8px 14px; }
+  .future-grid { gap: 10px; }
+  .future-module { padding: 16px 14px 30px; }
+  .future-module-top { align-items: flex-start; }
+  .future-module-top > span { font-size: 8px; padding-top: 8px; }
+  .future-module-title { font-size: 11px; margin-right: 0; }
+  .future-module > svg { bottom: 10px; right: 12px; width: 14px; }
+  .page-footer { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey-cta:hover { transform: none; }
+}
+
+.level-availability.developing { background: var(--orange, #bb7a42); }

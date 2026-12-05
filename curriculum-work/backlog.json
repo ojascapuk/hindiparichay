@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "backlog:a1-a2-vocabulary-bank",
+      "priority": "P0",
+      "completionCriterion": "Curated A1 and A2 deduplicated vocabulary with EN/RU parity, NFC Devanagari, gender/inflection, and homograph sense separation.",
+      "dependencyIds": [],
+      "status": "done"
+    },
+    {
+      "id": "backlog:a1-a2-12-week-lessons",
+      "priority": "P0",
+      "completionCriterion": "12 foundational A1 and A2 lessons covering 5-skill connected practice, dialogues, readings, synthetic TTS listenings, and checks.",
+      "dependencyIds": ["backlog:a1-a2-vocabulary-bank"],
+      "status": "done"
+    },
+    {
+      "id": "backlog:grammar-atlas-and-tables",
+      "priority": "P0",
+      "completionCriterion": "5-layer Grammar Atlas across 8 Hindi areas plus 6 shared elementary reference tables.",
+      "dependencyIds": ["backlog:a1-a2-12-week-lessons"],
+      "status": "done"
+    },
+    {
+      "id": "backlog:connections-and-word-workshop",
+      "priority": "P1",
+      "completionCriterion": "Cross-level structural diagrams, curated Word Forge targets, and sourced EN/RU/HI bridge cards.",
+      "dependencyIds": ["backlog:a1-a2-vocabulary-bank"],
+      "status": "done"
+    },
+    {
+      "id": "backlog:content-pipeline-and-tests",
+      "priority": "P0",
+      "completionCriterion": "Deterministic content compiler, Node projection verifier, SQLite FTS5 local index, and automated Python + Node tests passing.",
+      "dependencyIds": [
+        "backlog:a1-a2-12-week-lessons",
+        "backlog:grammar-atlas-and-tables",
+        "backlog:connections-and-word-workshop"
+      ],
+      "status": "done"
+    },
+    {
+      "id": "backlog:portal-frontend-ui",
+      "priority": "P1",
+      "completionCriterion": "Build Vite and React static portal consuming src/generated/*.json with full feature parity and local container preview verification.",
+      "dependencyIds": ["backlog:content-pipeline-and-tests"],
+      "status": "done"
+    },
+    {
+      "id": "backlog:b1-c2-focused-lessons",
+      "priority": "P2",
+      "completionCriterion": "Author B1 to C2 Focused lessons and ingest any source PDFs added to material/ or materials/.",
+      "dependencyIds": ["backlog:content-pipeline-and-tests"],
+      "status": "pending"
+    }
+  ]
+}

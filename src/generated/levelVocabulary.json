@@ -1,0 +1,5517 @@
+{
+  "homographGroups": {
+    "आम": [
+      "word:aam-mango",
+      "word:aam-common"
+    ],
+    "कल": [
+      "word:kal-tomorrow",
+      "word:kal-yesterday"
+    ],
+    "खाना": [
+      "word:khana",
+      "word:khana-verb"
+    ],
+    "पर": [
+      "word:par-on",
+      "word:par-but",
+      "word:par-wing"
+    ],
+    "सोना": [
+      "word:sona-to-sleep",
+      "word:sona-gold"
+    ]
+  },
+  "levels": {
+    "A1": [
+      {
+        "cyrillicApprox": "адж",
+        "devanagari": "आज",
+        "en": "today",
+        "example": {
+          "cyrillicApprox": "адж равивар хэ.",
+          "en": "Today is Sunday.",
+          "hi": "आज रविवार है।",
+          "latinApprox": "aaj ravivaar hai.",
+          "ru": "Сегодня воскресенье."
+        },
+        "gender": null,
+        "id": "word:aaj",
+        "inflection": null,
+        "latinApprox": "aaj",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "сегодня",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "ам",
+        "devanagari": "आम",
+        "en": "mango",
+        "example": {
+          "cyrillicApprox": "гармийо ме ам бахут митхе хоте хэ.",
+          "en": "In summer, mangoes are very sweet.",
+          "hi": "गर्मियों में आम बहुत मीठे होते हैं।",
+          "latinApprox": "garmiyon men aam bahut miithe hote hain.",
+          "ru": "Летом манго бывают очень сладкими."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:aam-mango",
+        "inflection": {
+          "obliqueSingular": "आम",
+          "pluralDirect": "आम",
+          "pluralOblique": "आमों"
+        },
+        "latinApprox": "aam",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "манго",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ап",
+        "devanagari": "आप",
+        "en": "you (polite)",
+        "example": {
+          "cyrillicApprox": "ап кэсе хэ?",
+          "en": "How are you?",
+          "hi": "आप कैसे हैं?",
+          "latinApprox": "aap kaise hain?",
+          "ru": "Как вы поживаете?"
+        },
+        "gender": null,
+        "id": "word:aap",
+        "inflection": null,
+        "latinApprox": "aap",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "вы (вежливое)",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "абхи",
+        "devanagari": "अभी",
+        "en": "right now",
+        "example": {
+          "cyrillicApprox": "мэ абхи падхаи кар раха ху.",
+          "en": "I am studying right now.",
+          "hi": "मैं अभी पढ़ाई कर रहा हूँ।",
+          "latinApprox": "main abhii padhaaii kar rahaa huun.",
+          "ru": "Я сейчас занимаюсь."
+        },
+        "gender": null,
+        "id": "word:abhi",
+        "inflection": null,
+        "latinApprox": "abhii",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "сейчас",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "аччха",
+        "devanagari": "अच्छा",
+        "en": "good and nice",
+        "example": {
+          "cyrillicApprox": "ях бахут аччха вичар хэ.",
+          "en": "This is a very good idea.",
+          "hi": "यह बहुत अच्छा विचार है।",
+          "latinApprox": "yah bahut achchhaa vichaar hai.",
+          "ru": "Это очень хорошая идея."
+        },
+        "gender": null,
+        "id": "word:achchha",
+        "inflection": null,
+        "latinApprox": "achchhaa",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "хороший и добрый",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "ор",
+        "devanagari": "और",
+        "en": "and",
+        "example": {
+          "cyrillicApprox": "чай ор самоса ле айе.",
+          "en": "Please bring tea and a samosa.",
+          "hi": "चाय और समोसा ले आइए।",
+          "latinApprox": "chaay aur samosaa le aaiye.",
+          "ru": "Принесите чай и самосу."
+        },
+        "gender": null,
+        "id": "word:aur",
+        "inflection": null,
+        "latinApprox": "aur",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "и",
+        "stratum": "tadbhava",
+        "topic": "connectors",
+        "wordClass": "conjunction"
+      },
+      {
+        "cyrillicApprox": "бае",
+        "devanagari": "बाएँ",
+        "en": "to the left",
+        "example": {
+          "cyrillicApprox": "бае тараф эк чхота парк хэ.",
+          "en": "To the left there is a small park.",
+          "hi": "बाएँ तरफ़ एक छोटा पार्क है।",
+          "latinApprox": "baayen taraf ek chhotaa paark hai.",
+          "ru": "Слева есть небольшой парк."
+        },
+        "gender": null,
+        "id": "word:baayen",
+        "inflection": null,
+        "latinApprox": "baayen",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "налево",
+        "stratum": "tadbhava",
+        "topic": "directions",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "базар",
+        "devanagari": "बाज़ार",
+        "en": "market",
+        "example": {
+          "cyrillicApprox": "адж базар ме бахут бхид хэ.",
+          "en": "Today the market is very crowded.",
+          "hi": "आज बाज़ार में बहुत भीड़ है।",
+          "latinApprox": "aaj baazaar men bahut bhiid hai.",
+          "ru": "Сегодня на рынке очень многолюдно."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:baazaar",
+        "inflection": {
+          "obliqueSingular": "बाज़ार",
+          "pluralDirect": "बाज़ार",
+          "pluralOblique": "बाज़ारों"
+        },
+        "latinApprox": "baazaar",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "рынок и базар",
+        "stratum": "perso-arabic",
+        "topic": "shopping",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бада",
+        "devanagari": "बड़ा",
+        "en": "big and elder",
+        "example": {
+          "cyrillicApprox": "унка гхар бахут бада хэ.",
+          "en": "Their house is very big.",
+          "hi": "उनका घर बहुत बड़ा है।",
+          "latinApprox": "unkaa ghar bahut badaa hai.",
+          "ru": "Их дом очень большой."
+        },
+        "gender": null,
+        "id": "word:bada",
+        "inflection": null,
+        "latinApprox": "badaa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "большой и старший",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "бахан",
+        "devanagari": "बहन",
+        "en": "sister",
+        "example": {
+          "cyrillicApprox": "мери бади бахан джайпур ме рахти хэ.",
+          "en": "My elder sister lives in Jaipur.",
+          "hi": "मेरी बड़ी बहन जयपुर में रहती हैं।",
+          "latinApprox": "merii badii bahan jaypur men rahtii hain.",
+          "ru": "Моя старшая сестра живёт в Джайпуре."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:bahan",
+        "inflection": {
+          "obliqueSingular": "बहन",
+          "pluralDirect": "बहनें",
+          "pluralOblique": "बहनों"
+        },
+        "latinApprox": "bahan",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "сестра",
+        "stratum": "tadbhava",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бахут",
+        "devanagari": "बहुत",
+        "en": "very and a lot",
+        "example": {
+          "cyrillicApprox": "адж бахут дхуп хэ.",
+          "en": "It is very sunny today.",
+          "hi": "आज बहुत धूप है।",
+          "latinApprox": "aaj bahut dhuup hai.",
+          "ru": "Сегодня очень солнечно."
+        },
+        "gender": null,
+        "id": "word:bahut",
+        "inflection": null,
+        "latinApprox": "bahut",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "очень и много",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "бадже",
+        "devanagari": "बजे",
+        "en": "o'clock",
+        "example": {
+          "cyrillicApprox": "какша нау бадже шуру хоти хэ.",
+          "en": "The class starts at nine o'clock.",
+          "hi": "कक्षा नौ बजे शुरू होती है।",
+          "latinApprox": "kakshaa nau baje shuruu hotii hai.",
+          "ru": "Занятие начинается в девять часов."
+        },
+        "gender": null,
+        "id": "word:baje",
+        "inflection": null,
+        "latinApprox": "baje",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "часов (о времени)",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "бета",
+        "devanagari": "बेटा",
+        "en": "son",
+        "example": {
+          "cyrillicApprox": "унка бета пач сал ка хэ.",
+          "en": "Their son is five years old.",
+          "hi": "उनका बेटा पाँच साल का है।",
+          "latinApprox": "unkaa betaa paanch saal kaa hai.",
+          "ru": "Их сыну пять лет."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:beta",
+        "inflection": {
+          "obliqueSingular": "बेटे",
+          "pluralDirect": "बेटे",
+          "pluralOblique": "बेटों"
+        },
+        "latinApprox": "betaa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "сын",
+        "stratum": "tadbhava",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бети",
+        "devanagari": "बेटी",
+        "en": "daughter",
+        "example": {
+          "cyrillicApprox": "унки бети сангит сикх рахи хэ.",
+          "en": "Their daughter is learning music.",
+          "hi": "उनकी बेटी संगीत सीख रही है।",
+          "latinApprox": "unkii betii sangiit siikh rahii hai.",
+          "ru": "Их дочь учится музыке."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:beti",
+        "inflection": {
+          "obliqueSingular": "बेटी",
+          "pluralDirect": "बेटियाँ",
+          "pluralOblique": "बेटियों"
+        },
+        "latinApprox": "betii",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "дочь",
+        "stratum": "tadbhava",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бхаи",
+        "devanagari": "भाई",
+        "en": "brother",
+        "example": {
+          "cyrillicApprox": "мера чхота бхаи коледж ме падхта хэ.",
+          "en": "My younger brother studies at college.",
+          "hi": "मेरा छोटा भाई कॉलेज में पढ़ता है।",
+          "latinApprox": "meraa chhotaa bhaaii kolej men padhtaa hai.",
+          "ru": "Мой младший брат учится в колледже."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:bhai",
+        "inflection": {
+          "obliqueSingular": "भाई",
+          "pluralDirect": "भाई",
+          "pluralOblique": "भाइयों"
+        },
+        "latinApprox": "bhaaii",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "брат",
+        "stratum": "tadbhava",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "чахие",
+        "devanagari": "चाहिए",
+        "en": "is needed and would like",
+        "example": {
+          "cyrillicApprox": "муджхе эк гилас пани чахие.",
+          "en": "I need one glass of water.",
+          "hi": "मुझे एक गिलास पानी चाहिए।",
+          "latinApprox": "mujhe ek gilaas paanii chaahiye.",
+          "ru": "Мне нужен один стакан воды."
+        },
+        "gender": null,
+        "id": "word:chahiye",
+        "inflection": null,
+        "latinApprox": "chaahiye",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "нужно и хочется",
+        "stratum": "tadbhava",
+        "topic": "modals",
+        "wordClass": "expression"
+      },
+      {
+        "cyrillicApprox": "чай",
+        "devanagari": "चाय",
+        "en": "tea",
+        "example": {
+          "cyrillicApprox": "муджхе эк кап гарам чай чахие.",
+          "en": "I would like one cup of hot tea.",
+          "hi": "मुझे एक कप गरम चाय चाहिए।",
+          "latinApprox": "mujhe ek kap garam chaay chaahiye.",
+          "ru": "Мне нужна одна чашка горячего чая."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:chai",
+        "inflection": {
+          "obliqueSingular": "चाय",
+          "pluralDirect": "चाय",
+          "pluralOblique": "चायों"
+        },
+        "latinApprox": "chaay",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "чай",
+        "stratum": "mixed",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "чини",
+        "devanagari": "चीनी",
+        "en": "sugar",
+        "example": {
+          "cyrillicApprox": "кам чини вали чай банайе.",
+          "en": "Make tea with less sugar.",
+          "hi": "कम चीनी वाली चाय बनाइए।",
+          "latinApprox": "kam chiinii vaalii chaay banaaiye.",
+          "ru": "Сделайте чай с меньшим количеством сахара."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:cheeni",
+        "inflection": {
+          "obliqueSingular": "चीनी",
+          "pluralDirect": "चीनी",
+          "pluralOblique": "चीनी"
+        },
+        "latinApprox": "chiinii",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "сахар",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "чхах",
+        "devanagari": "छह",
+        "en": "six",
+        "example": {
+          "cyrillicApprox": "хамаре пас чхах тикат хэ.",
+          "en": "We have six tickets.",
+          "hi": "हमारे पास छह टिकट हैं।",
+          "latinApprox": "hamaare paas chhah tikat hain.",
+          "ru": "У нас шесть билетов."
+        },
+        "gender": null,
+        "id": "word:chhah",
+        "inflection": null,
+        "latinApprox": "chhah",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop",
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "шесть",
+        "stratum": "tadbhava",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "чхота",
+        "devanagari": "छोटा",
+        "en": "small and younger",
+        "example": {
+          "cyrillicApprox": "ях эк чхота са багича хэ.",
+          "en": "This is a small garden.",
+          "hi": "यह एक छोटा सा बगीचा है।",
+          "latinApprox": "yah ek chhotaa saa bagiichaa hai.",
+          "ru": "Это небольшой сад."
+        },
+        "gender": null,
+        "id": "word:chhota",
+        "inflection": null,
+        "latinApprox": "chhotaa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated",
+          "retroflex"
+        ],
+        "ru": "маленький и младший",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "кофи",
+        "devanagari": "कॉफ़ी",
+        "en": "coffee",
+        "example": {
+          "cyrillicApprox": "кья яха кофи милти хэ?",
+          "en": "Is coffee available here?",
+          "hi": "क्या यहाँ कॉफ़ी मिलती है?",
+          "latinApprox": "kyaa yahaan kofii miltii hai?",
+          "ru": "Здесь продаётся кофе?"
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:coffee",
+        "inflection": {
+          "obliqueSingular": "कॉफ़ी",
+          "pluralDirect": "कॉफ़ी",
+          "pluralOblique": "कॉफ़ियों"
+        },
+        "latinApprox": "kofii",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "кофе",
+        "stratum": "english-loan",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дае",
+        "devanagari": "दाएँ",
+        "en": "to the right",
+        "example": {
+          "cyrillicApprox": "аге джакар дае мудие.",
+          "en": "Go ahead and turn right.",
+          "hi": "आगे जाकर दाएँ मुड़िए।",
+          "latinApprox": "aage jaakar daayen mudiye.",
+          "ru": "Пройдите вперёд и поверните направо."
+        },
+        "gender": null,
+        "id": "word:daayen",
+        "inflection": null,
+        "latinApprox": "daayen",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "nasalised-chandrabindu"
+        ],
+        "ru": "направо",
+        "stratum": "tadbhava",
+        "topic": "directions",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "дахи",
+        "devanagari": "दही",
+        "en": "yogurt and curd",
+        "example": {
+          "cyrillicApprox": "таза дахи бахут свадишт хэ.",
+          "en": "Fresh yogurt is very tasty.",
+          "hi": "ताज़ा दही बहुत स्वादिष्ट है।",
+          "latinApprox": "taazaa dahii bahut svaadisht hai.",
+          "ru": "Свежий йогурт очень вкусный."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:dahi",
+        "inflection": {
+          "obliqueSingular": "दही",
+          "pluralDirect": "दही",
+          "pluralOblique": "दहियों"
+        },
+        "latinApprox": "dahii",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "йогурт и простокваша",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дас",
+        "devanagari": "दस",
+        "en": "ten",
+        "example": {
+          "cyrillicApprox": "дукан дас бадже кхулти хэ.",
+          "en": "The shop opens at ten o'clock.",
+          "hi": "दुकान दस बजे खुलती है।",
+          "latinApprox": "dukaan das baje khultii hai.",
+          "ru": "Магазин открывается в десять часов."
+        },
+        "gender": null,
+        "id": "word:das",
+        "inflection": null,
+        "latinApprox": "das",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop",
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "десять",
+        "stratum": "tadbhava",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "деш",
+        "devanagari": "देश",
+        "en": "country",
+        "example": {
+          "cyrillicApprox": "бхарат эк вишал деш хэ.",
+          "en": "India is a vast country.",
+          "hi": "भारत एक विशाल देश है।",
+          "latinApprox": "bhaarat ek vishaal desh hai.",
+          "ru": "Индия — огромная страна."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:desh",
+        "inflection": {
+          "obliqueSingular": "देश",
+          "pluralDirect": "देश",
+          "pluralOblique": "देशों"
+        },
+        "latinApprox": "desh",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "страна",
+        "stratum": "tatsama",
+        "topic": "identity",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дханьявад",
+        "devanagari": "धन्यवाद",
+        "en": "thank you",
+        "example": {
+          "cyrillicApprox": "мадад ке лие бахут дханьявад.",
+          "en": "Thank you very much for the help.",
+          "hi": "मदद के लिए बहुत धन्यवाद।",
+          "latinApprox": "madad ke liye bahut dhanyavaad.",
+          "ru": "Большое спасибо за помощь."
+        },
+        "gender": null,
+        "id": "word:dhanyavaad",
+        "inflection": null,
+        "latinApprox": "dhanyavaad",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated",
+          "dental"
+        ],
+        "ru": "спасибо",
+        "stratum": "tatsama",
+        "topic": "greetings",
+        "wordClass": "expression"
+      },
+      {
+        "cyrillicApprox": "дин",
+        "devanagari": "दिन",
+        "en": "day",
+        "example": {
+          "cyrillicApprox": "адж бахут сухана дин хэ.",
+          "en": "Today is a very pleasant day.",
+          "hi": "आज बहुत सुहाना दिन है।",
+          "latinApprox": "aaj bahut suhaanaa din hai.",
+          "ru": "Сегодня очень приятный день."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:din",
+        "inflection": {
+          "obliqueSingular": "दिन",
+          "pluralDirect": "दिन",
+          "pluralOblique": "दिनों"
+        },
+        "latinApprox": "din",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "день",
+        "stratum": "tatsama",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "до",
+        "devanagari": "दो",
+        "en": "two",
+        "example": {
+          "cyrillicApprox": "до тикат дилли ке лие.",
+          "en": "Two tickets for Delhi.",
+          "hi": "दो टिकट दिल्ली के लिए।",
+          "latinApprox": "do tikat dilli ke liye.",
+          "ru": "Два билета до Дели."
+        },
+        "gender": null,
+        "id": "word:do",
+        "inflection": null,
+        "latinApprox": "do",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "два",
+        "stratum": "tadbhava",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "дудх",
+        "devanagari": "दूध",
+        "en": "milk",
+        "example": {
+          "cyrillicApprox": "чай ме тхода дудх далие.",
+          "en": "Put a little milk in the tea.",
+          "hi": "चाय में थोड़ा दूध डालिए।",
+          "latinApprox": "chaay men thodaa duudh daaliye.",
+          "ru": "Добавьте в чай немного молока."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:doodh",
+        "inflection": {
+          "obliqueSingular": "दूध",
+          "pluralDirect": "दूध",
+          "pluralOblique": "दूधों"
+        },
+        "latinApprox": "duudh",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "aspirated"
+        ],
+        "ru": "молоко",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дур",
+        "devanagari": "दूर",
+        "en": "far",
+        "example": {
+          "cyrillicApprox": "стешан яха се дур нахи хэ.",
+          "en": "The station is not far from here.",
+          "hi": "स्टेशन यहाँ से दूर नहीं है।",
+          "latinApprox": "steshan yahaan se duur nahiin hai.",
+          "ru": "Станция недалеко отсюда."
+        },
+        "gender": null,
+        "id": "word:door",
+        "inflection": null,
+        "latinApprox": "duur",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "далёкий и далеко",
+        "stratum": "tatsama",
+        "topic": "directions",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "допахар",
+        "devanagari": "दोपहर",
+        "en": "afternoon",
+        "example": {
+          "cyrillicApprox": "допахар ме хам кхана кхате хэ.",
+          "en": "In the afternoon we eat lunch.",
+          "hi": "दोपहर में हम खाना खाते हैं।",
+          "latinApprox": "dopahar men ham khaanaa khaate hain.",
+          "ru": "Днём мы обедаем."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:dopahar",
+        "inflection": {
+          "obliqueSingular": "दोपहर",
+          "pluralDirect": "दोपहरें",
+          "pluralOblique": "दोपहरों"
+        },
+        "latinApprox": "dopahar",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "полдень и день",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дост",
+        "devanagari": "दोस्त",
+        "en": "friend",
+        "example": {
+          "cyrillicApprox": "ях мера пурана дост хэ.",
+          "en": "This is my old friend.",
+          "hi": "यह मेरा पुराना दोस्त है।",
+          "latinApprox": "yah meraa puraanaa dost hai.",
+          "ru": "Это мой старый друг."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:dost",
+        "inflection": {
+          "obliqueSingular": "दोस्त",
+          "pluralDirect": "दोस्त",
+          "pluralOblique": "दोस्तों"
+        },
+        "latinApprox": "dost",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family",
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "друг и подруга",
+        "stratum": "perso-arabic",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дукан",
+        "devanagari": "दुकान",
+        "en": "shop",
+        "example": {
+          "cyrillicApprox": "ях пхало ки дукан хэ.",
+          "en": "This is a fruit shop.",
+          "hi": "यह फलों की दुकान है।",
+          "latinApprox": "yah phalon kii dukaan hai.",
+          "ru": "Это фруктовая лавка."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:dukaan",
+        "inflection": {
+          "obliqueSingular": "दुकान",
+          "pluralDirect": "दुकानें",
+          "pluralOblique": "दुकानों"
+        },
+        "latinApprox": "dukaan",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "магазин и лавка",
+        "stratum": "perso-arabic",
+        "topic": "shopping",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "эк",
+        "devanagari": "एक",
+        "en": "one",
+        "example": {
+          "cyrillicApprox": "эк кап чай диджие.",
+          "en": "Please give one cup of tea.",
+          "hi": "एक कप चाय दीजिए।",
+          "latinApprox": "ek kap chaay diijiye.",
+          "ru": "Дайте, пожалуйста, одну чашку чая."
+        },
+        "gender": null,
+        "id": "word:ek",
+        "inflection": null,
+        "latinApprox": "ek",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "один",
+        "stratum": "tatsama",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "гарам",
+        "devanagari": "गरम",
+        "en": "hot and warm",
+        "example": {
+          "cyrillicApprox": "самоса абхи гарам хэ.",
+          "en": "The samosa is still hot.",
+          "hi": "समोसा अभी गरम है।",
+          "latinApprox": "samosaa abhii garam hai.",
+          "ru": "Самоса всё ещё горячая."
+        },
+        "gender": null,
+        "id": "word:garam",
+        "inflection": null,
+        "latinApprox": "garam",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "горячий и тёплый",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "гхар",
+        "devanagari": "घर",
+        "en": "home and house",
+        "example": {
+          "cyrillicApprox": "мера гхар стешан ке пас хэ.",
+          "en": "My home is near the station.",
+          "hi": "मेरा घर स्टेशन के पास है।",
+          "latinApprox": "meraa ghar steshan ke paas hai.",
+          "ru": "Мой дом рядом со станцией."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:ghar",
+        "inflection": {
+          "obliqueSingular": "घर",
+          "pluralDirect": "घर",
+          "pluralOblique": "घरों"
+        },
+        "latinApprox": "ghar",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "дом",
+        "stratum": "tadbhava",
+        "topic": "home",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ха",
+        "devanagari": "हाँ",
+        "en": "yes",
+        "example": {
+          "cyrillicApprox": "ха, мэ хинди сикх раха ху.",
+          "en": "Yes, I am learning Hindi.",
+          "hi": "हाँ, मैं हिंदी सीख रहा हूँ।",
+          "latinApprox": "haan, main hindi siikh rahaa huun.",
+          "ru": "Да, я учу хинди."
+        },
+        "gender": null,
+        "id": "word:haan",
+        "inflection": null,
+        "latinApprox": "haan",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "да",
+        "stratum": "tadbhava",
+        "topic": "greetings",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "хам",
+        "devanagari": "हम",
+        "en": "we",
+        "example": {
+          "cyrillicApprox": "хам адж базар джа рахе хэ.",
+          "en": "We are going to the market today.",
+          "hi": "हम आज बाज़ार जा रहे हैं।",
+          "latinApprox": "ham aaj baazaar jaa rahe hain.",
+          "ru": "Мы сегодня идём на рынок."
+        },
+        "gender": null,
+        "id": "word:ham",
+        "inflection": null,
+        "latinApprox": "ham",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "мы",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "хона",
+        "devanagari": "होना",
+        "en": "to be and to happen",
+        "example": {
+          "cyrillicApprox": "мэ абхи гхар пар ху.",
+          "en": "I am at home right now.",
+          "hi": "मैं अभी घर पर हूँ।",
+          "latinApprox": "main abhi ghar par huun.",
+          "ru": "Я сейчас дома."
+        },
+        "gender": null,
+        "id": "word:hona",
+        "inflection": null,
+        "latinApprox": "honaa",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "быть и происходить",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "джагах",
+        "devanagari": "जगह",
+        "en": "place",
+        "example": {
+          "cyrillicApprox": "ях бахут сундар джагах хэ.",
+          "en": "This is a very beautiful place.",
+          "hi": "यह बहुत सुंदर जगह है।",
+          "latinApprox": "yah bahut sundar jagah hai.",
+          "ru": "Это очень красивое место."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:jagah",
+        "inflection": {
+          "obliqueSingular": "जगह",
+          "pluralDirect": "जगहें",
+          "pluralOblique": "जगहों"
+        },
+        "latinApprox": "jagah",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "место",
+        "stratum": "perso-arabic",
+        "topic": "places",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ка",
+        "devanagari": "का",
+        "en": "of and possessive marker",
+        "example": {
+          "cyrillicApprox": "рохан ка камра упар хэ.",
+          "en": "Rohan's room is upstairs.",
+          "hi": "रोहन का कमरा ऊपर है।",
+          "latinApprox": "rohan kaa kamraa uupar hai.",
+          "ru": "Комната Рохана наверху."
+        },
+        "gender": null,
+        "id": "word:ka",
+        "inflection": null,
+        "latinApprox": "kaa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "притяжательный послелог",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "кам",
+        "devanagari": "काम",
+        "en": "work and task",
+        "example": {
+          "cyrillicApprox": "муджхе дафтар ме бахут кам хэ.",
+          "en": "I have a lot of work at the office.",
+          "hi": "मुझे दफ़्तर में बहुत काम है।",
+          "latinApprox": "mujhe daftar men bahut kaam hai.",
+          "ru": "У меня много работы в офисе."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:kaam",
+        "inflection": {
+          "obliqueSingular": "काम",
+          "pluralDirect": "काम",
+          "pluralOblique": "कामों"
+        },
+        "latinApprox": "kaam",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "работа и дело",
+        "stratum": "tadbhava",
+        "topic": "daily-life",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "каха",
+        "devanagari": "कहाँ",
+        "en": "where",
+        "example": {
+          "cyrillicApprox": "базар каха хэ?",
+          "en": "Where is the market?",
+          "hi": "बाज़ार कहाँ है?",
+          "latinApprox": "baazaar kahaan hai?",
+          "ru": "Где находится рынок?"
+        },
+        "gender": null,
+        "id": "word:kahan",
+        "inflection": null,
+        "latinApprox": "kahaan",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "где и куда",
+        "stratum": "tadbhava",
+        "topic": "questions",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "кал",
+        "devanagari": "कल",
+        "en": "tomorrow",
+        "example": {
+          "cyrillicApprox": "кал субах хам джалди никленге.",
+          "en": "Tomorrow morning we will leave early.",
+          "hi": "कल सुबह हम जल्दी निकलेंगे।",
+          "latinApprox": "kal subah ham jaldii niklenge.",
+          "ru": "Завтра утром мы выедем рано."
+        },
+        "gender": null,
+        "id": "word:kal-tomorrow",
+        "inflection": null,
+        "latinApprox": "kal",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine",
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "завтра",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "камра",
+        "devanagari": "कमरा",
+        "en": "room",
+        "example": {
+          "cyrillicApprox": "ях камра бада ор хавадар хэ.",
+          "en": "This room is big and airy.",
+          "hi": "यह कमरा बड़ा और हवादार है।",
+          "latinApprox": "yah kamraa badaa aur havaadaar hai.",
+          "ru": "Эта комната большая и светлая."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:kamra",
+        "inflection": {
+          "obliqueSingular": "कमरे",
+          "pluralDirect": "कमरे",
+          "pluralOblique": "कमरों"
+        },
+        "latinApprox": "kamraa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family",
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "schwa-deletion"
+        ],
+        "ru": "комната",
+        "stratum": "perso-arabic",
+        "topic": "home",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ке пас",
+        "devanagari": "के पास",
+        "en": "near and in possession of",
+        "example": {
+          "cyrillicApprox": "скул парк ке пас хэ.",
+          "en": "The school is near the park.",
+          "hi": "स्कूल पार्क के पास है।",
+          "latinApprox": "skuul paark ke paas hai.",
+          "ru": "Школа находится рядом с парком."
+        },
+        "gender": null,
+        "id": "word:ke-paas",
+        "inflection": null,
+        "latinApprox": "ke paas",
+        "lessonIds": [
+          "lesson:a1-03-city-directions",
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "unaspirated"
+        ],
+        "ru": "рядом с и у кого-либо",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "ке самне",
+        "devanagari": "के सामने",
+        "en": "in front of",
+        "example": {
+          "cyrillicApprox": "бас стоп хотал ке самне хэ.",
+          "en": "The bus stop is in front of the hotel.",
+          "hi": "बस स्टॉप होटल के सामने है।",
+          "latinApprox": "bas stop hotal ke saamne hai.",
+          "ru": "Автобусная остановка напротив отеля."
+        },
+        "gender": null,
+        "id": "word:ke-saamne",
+        "inflection": null,
+        "latinApprox": "ke saamne",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "напротив и перед",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "кела",
+        "devanagari": "केला",
+        "en": "banana",
+        "example": {
+          "cyrillicApprox": "крипья чхах паке келе диджие.",
+          "en": "Please give me six ripe bananas.",
+          "hi": "कृपया छह पके केले दीजिए।",
+          "latinApprox": "kripyaa chhah pake kele diijiye.",
+          "ru": "Пожалуйста, дайте шесть спелых бананов."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:kela",
+        "inflection": {
+          "obliqueSingular": "केले",
+          "pluralDirect": "केले",
+          "pluralOblique": "केलों"
+        },
+        "latinApprox": "kelaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "банан",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кхана",
+        "devanagari": "खाना",
+        "en": "food and meal",
+        "example": {
+          "cyrillicApprox": "яха ка кхана бахут аччха хэ.",
+          "en": "The food here is very good.",
+          "hi": "यहाँ का खाना बहुत अच्छा है।",
+          "latinApprox": "yahaan kaa khaanaa bahut achchhaa hai.",
+          "ru": "Еда здесь очень хорошая."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:khana",
+        "inflection": {
+          "obliqueSingular": "खाने",
+          "pluralDirect": "खाने",
+          "pluralOblique": "खानों"
+        },
+        "latinApprox": "khaanaa",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated",
+          "dental"
+        ],
+        "ru": "еда и приём пищи",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кхана",
+        "devanagari": "खाना",
+        "en": "to eat",
+        "example": {
+          "cyrillicApprox": "хам рат атх бадже кхана кхате хэ.",
+          "en": "We eat dinner at eight at night.",
+          "hi": "हम रात आठ बजे खाना खाते हैं।",
+          "latinApprox": "ham raat aath baje khaanaa khaate hain.",
+          "ru": "Мы ужинаем в восемь часов вечера."
+        },
+        "gender": null,
+        "id": "word:khana-verb",
+        "inflection": null,
+        "latinApprox": "khaanaa",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated",
+          "dental"
+        ],
+        "ru": "есть и кушать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "китаб",
+        "devanagari": "किताब",
+        "en": "book",
+        "example": {
+          "cyrillicApprox": "мере пас хинди ки эк китаб хэ.",
+          "en": "I have a Hindi book.",
+          "hi": "मेरे पास हिंदी की एक किताब है।",
+          "latinApprox": "mere paas hindii kii ek kitaab hai.",
+          "ru": "У меня есть одна книга по хинди."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:kitaab",
+        "inflection": {
+          "obliqueSingular": "किताब",
+          "pluralDirect": "किताबें",
+          "pluralOblique": "किताबों"
+        },
+        "latinApprox": "kitaab",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "книга",
+        "stratum": "perso-arabic",
+        "topic": "study",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "китна",
+        "devanagari": "कितना",
+        "en": "how much and how many",
+        "example": {
+          "cyrillicApprox": "ях тхэла китне ка хэ?",
+          "en": "How much is this bag?",
+          "hi": "यह थैला कितने का है?",
+          "latinApprox": "yah thailaa kitne kaa hai?",
+          "ru": "Сколько стоит эта сумка?"
+        },
+        "gender": null,
+        "id": "word:kitna",
+        "inflection": null,
+        "latinApprox": "kitnaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "schwa-deletion"
+        ],
+        "ru": "сколько",
+        "stratum": "tadbhava",
+        "topic": "questions",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "ко",
+        "devanagari": "को",
+        "en": "to and dative or accusative marker",
+        "example": {
+          "cyrillicApprox": "дост ко эк сандеш бхеджие.",
+          "en": "Send a message to the friend.",
+          "hi": "दोस्त को एक संदेश भेजिए।",
+          "latinApprox": "dost ko ek sandesh bhejiye.",
+          "ru": "Отправьте сообщение другу."
+        },
+        "gender": null,
+        "id": "word:ko",
+        "inflection": null,
+        "latinApprox": "ko",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine",
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "к, для (дательный и винительный послелог)",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "крипья",
+        "devanagari": "कृपया",
+        "en": "please",
+        "example": {
+          "cyrillicApprox": "крипья дхире болие.",
+          "en": "Please speak slowly.",
+          "hi": "कृपया धीरे बोलिए।",
+          "latinApprox": "kripya dhiire boliye.",
+          "ru": "Пожалуйста, говорите медленно."
+        },
+        "gender": null,
+        "id": "word:kripya",
+        "inflection": null,
+        "latinApprox": "kripya",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe",
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "пожалуйста",
+        "stratum": "tatsama",
+        "topic": "greetings",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "кья",
+        "devanagari": "क्या",
+        "en": "what",
+        "example": {
+          "cyrillicApprox": "ях кья хэ?",
+          "en": "What is this?",
+          "hi": "यह क्या है?",
+          "latinApprox": "yah kyaa hai?",
+          "ru": "Что это?"
+        },
+        "gender": null,
+        "id": "word:kya",
+        "inflection": null,
+        "latinApprox": "kyaa",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "что и разве",
+        "stratum": "tadbhava",
+        "topic": "questions",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "ликхна",
+        "devanagari": "लिखना",
+        "en": "to write",
+        "example": {
+          "cyrillicApprox": "крипья апна нам яха ликхие.",
+          "en": "Please write your name here.",
+          "hi": "कृपया अपना नाम यहाँ लिखिए।",
+          "latinApprox": "kripyaa apnaa naam yahaan likhiye.",
+          "ru": "Пожалуйста, напишите здесь своё имя."
+        },
+        "gender": null,
+        "id": "word:likhna",
+        "inflection": null,
+        "latinApprox": "likhnaa",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "писать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "ма",
+        "devanagari": "माँ",
+        "en": "mother (informal and warm)",
+        "example": {
+          "cyrillicApprox": "мери ма бахут аччха кхана банати хэ.",
+          "en": "My mother cooks very good food.",
+          "hi": "मेरी माँ बहुत अच्छा खाना बनाती हैं।",
+          "latinApprox": "merii maan bahut achchhaa khaanaa banaatii hain.",
+          "ru": "Моя мама очень вкусно готовит."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:maa",
+        "inflection": {
+          "obliqueSingular": "माँ",
+          "pluralDirect": "माएँ",
+          "pluralOblique": "माओं"
+        },
+        "latinApprox": "maan",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "мама",
+        "stratum": "tadbhava",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "маханга",
+        "devanagari": "महँगा",
+        "en": "expensive",
+        "example": {
+          "cyrillicApprox": "ях хотал тхода маханга хэ.",
+          "en": "This hotel is a bit expensive.",
+          "hi": "यह होटल थोड़ा महँगा है।",
+          "latinApprox": "yah hotal thodaa mahangaa hai.",
+          "ru": "Этот отель немного дороговат."
+        },
+        "gender": null,
+        "id": "word:mahanga",
+        "inflection": null,
+        "latinApprox": "mahangaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "дорогой (по цене)",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "мэ",
+        "devanagari": "मैं",
+        "en": "I",
+        "example": {
+          "cyrillicApprox": "мэ дилли се ху.",
+          "en": "I am from Delhi.",
+          "hi": "मैं दिल्ली से हूँ।",
+          "latinApprox": "main dilli se huun.",
+          "ru": "Я из Дели."
+        },
+        "gender": null,
+        "id": "word:main",
+        "inflection": null,
+        "latinApprox": "main",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-anusvara"
+        ],
+        "ru": "я",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "митха",
+        "devanagari": "मीठा",
+        "en": "sweet",
+        "example": {
+          "cyrillicApprox": "ях ам бахут митха хэ.",
+          "en": "This mango is very sweet.",
+          "hi": "यह आम बहुत मीठा है।",
+          "latinApprox": "yah aam bahut miithaa hai.",
+          "ru": "Это манго очень сладкое."
+        },
+        "gender": null,
+        "id": "word:meetha",
+        "inflection": null,
+        "latinApprox": "miithaa",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe",
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "aspirated"
+        ],
+        "ru": "сладкий",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "ме",
+        "devanagari": "में",
+        "en": "in and inside",
+        "example": {
+          "cyrillicApprox": "камре ме эк мез хэ.",
+          "en": "There is a table in the room.",
+          "hi": "कमरे में एक मेज़ है।",
+          "latinApprox": "kamre men ek mez hai.",
+          "ru": "В комнате есть стол."
+        },
+        "gender": null,
+        "id": "word:men",
+        "inflection": null,
+        "latinApprox": "men",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-anusvara"
+        ],
+        "ru": "в и внутри",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "нам",
+        "devanagari": "नाम",
+        "en": "name",
+        "example": {
+          "cyrillicApprox": "апка шубх нам кья хэ?",
+          "en": "What is your good name?",
+          "hi": "आपका शुभ नाम क्या है?",
+          "latinApprox": "aapkaa shubh naam kyaa hai?",
+          "ru": "Как ваше имя?"
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:naam",
+        "inflection": {
+          "obliqueSingular": "नाम",
+          "pluralDirect": "नाम",
+          "pluralOblique": "नामों"
+        },
+        "latinApprox": "naam",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "имя",
+        "stratum": "tadbhava",
+        "topic": "identity",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "нахи",
+        "devanagari": "नहीं",
+        "en": "no and not",
+        "example": {
+          "cyrillicApprox": "нахи, муджхе чини нахи чахие.",
+          "en": "No, I do not want sugar.",
+          "hi": "नहीं, मुझे चीनी नहीं चाहिए।",
+          "latinApprox": "nahiin, mujhe chiini nahiin chaahiye.",
+          "ru": "Нет, мне не нужен сахар."
+        },
+        "gender": null,
+        "id": "word:nahiin",
+        "inflection": null,
+        "latinApprox": "nahiin",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-anusvara",
+          "dental"
+        ],
+        "ru": "нет и не",
+        "stratum": "tadbhava",
+        "topic": "greetings",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "намасте",
+        "devanagari": "नमस्ते",
+        "en": "hello and respectful greeting",
+        "example": {
+          "cyrillicApprox": "намасте, мера нам арав хэ.",
+          "en": "Hello, my name is Aarav.",
+          "hi": "नमस्ते, मेरा नाम आरव है।",
+          "latinApprox": "namaste, mera naam aarav hai.",
+          "ru": "Здравствуйте, меня зовут Арав."
+        },
+        "gender": null,
+        "id": "word:namaste",
+        "inflection": null,
+        "latinApprox": "namaste",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "unaspirated"
+        ],
+        "ru": "здравствуйте и привет",
+        "stratum": "tatsama",
+        "topic": "greetings",
+        "wordClass": "expression"
+      },
+      {
+        "cyrillicApprox": "наздик",
+        "devanagari": "नज़दीक",
+        "en": "close and nearby",
+        "example": {
+          "cyrillicApprox": "сабсе наздик медикал стор каха хэ?",
+          "en": "Where is the nearest medical store?",
+          "hi": "सबसे नज़दीक मेडिकल स्टोर कहाँ है?",
+          "latinApprox": "sabse nazdiik medikal stor kahaan hai?",
+          "ru": "Где ближайшая аптека?"
+        },
+        "gender": null,
+        "id": "word:nazdeek",
+        "inflection": null,
+        "latinApprox": "nazdiik",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nukta",
+          "dental"
+        ],
+        "ru": "близкий и близко",
+        "stratum": "perso-arabic",
+        "topic": "directions",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "пани",
+        "devanagari": "पानी",
+        "en": "water",
+        "example": {
+          "cyrillicApprox": "тхода тханда пани диджие.",
+          "en": "Please give me some cold water.",
+          "hi": "थोड़ा ठंडा पानी दीजिए।",
+          "latinApprox": "thodaa thandaa paanii diijiye.",
+          "ru": "Пожалуйста, дайте немного холодной воды."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:paani",
+        "inflection": {
+          "obliqueSingular": "पानी",
+          "pluralDirect": "पानी",
+          "pluralOblique": "पानियों"
+        },
+        "latinApprox": "paanii",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated",
+          "dental"
+        ],
+        "ru": "вода",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "падхна",
+        "devanagari": "पढ़ना",
+        "en": "to read and to study",
+        "example": {
+          "cyrillicApprox": "мэ роз бис минат хинди падхта ху.",
+          "en": "I study Hindi for twenty minutes every day.",
+          "hi": "मैं रोज़ बीस मिनट हिंदी पढ़ता हूँ।",
+          "latinApprox": "main roz biis minat hindii padhtaa huun.",
+          "ru": "Я занимаюсь хинди по двадцать минут каждый день."
+        },
+        "gender": null,
+        "id": "word:padhna",
+        "inflection": null,
+        "latinApprox": "padhnaa",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "aspirated",
+          "nukta"
+        ],
+        "ru": "читать и учиться",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "пар",
+        "devanagari": "पर",
+        "en": "on and at",
+        "example": {
+          "cyrillicApprox": "китаб мез пар хэ.",
+          "en": "The book is on the table.",
+          "hi": "किताब मेज़ पर है।",
+          "latinApprox": "kitaab mez par hai.",
+          "ru": "Книга лежит на столе."
+        },
+        "gender": null,
+        "id": "word:par-on",
+        "inflection": null,
+        "latinApprox": "par",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "на и у",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "паривар",
+        "devanagari": "परिवार",
+        "en": "family",
+        "example": {
+          "cyrillicApprox": "мере паривар ме чар лог хэ.",
+          "en": "There are four people in my family.",
+          "hi": "मेरे परिवार में चार लोग हैं।",
+          "latinApprox": "mere parivaar men chaar log hain.",
+          "ru": "В моей семье четыре человека."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:parivaar",
+        "inflection": {
+          "obliqueSingular": "परिवार",
+          "pluralDirect": "परिवार",
+          "pluralOblique": "परिवारों"
+        },
+        "latinApprox": "parivaar",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "семья",
+        "stratum": "tatsama",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пасанд",
+        "devanagari": "पसंद",
+        "en": "liking and preference",
+        "example": {
+          "cyrillicApprox": "муджхе масала чай пасанд хэ.",
+          "en": "I like masala chai.",
+          "hi": "मुझे मसाला चाय पसंद है।",
+          "latinApprox": "mujhe masaalaa chaay pasand hai.",
+          "ru": "Мне нравится чай масала."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:pasand",
+        "inflection": {
+          "obliqueSingular": "पसंद",
+          "pluralDirect": "पसंद",
+          "pluralOblique": "पसंदों"
+        },
+        "latinApprox": "pasand",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "nasalised-anusvara"
+        ],
+        "ru": "предпочтение и вкус",
+        "stratum": "perso-arabic",
+        "topic": "feelings",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пина",
+        "devanagari": "पीना",
+        "en": "to drink",
+        "example": {
+          "cyrillicApprox": "мэ субах чай пита ху.",
+          "en": "I drink tea in the morning.",
+          "hi": "मैं सुबह चाय पीता हूँ।",
+          "latinApprox": "main subah chaay piitaa huun.",
+          "ru": "Я пью чай по утрам."
+        },
+        "gender": null,
+        "id": "word:peena",
+        "inflection": null,
+        "latinApprox": "piinaa",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe",
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "пить",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "пхал",
+        "devanagari": "फल",
+        "en": "fruit",
+        "example": {
+          "cyrillicApprox": "тазе пхал сехат ке лие аччхе хэ.",
+          "en": "Fresh fruit is good for health.",
+          "hi": "ताज़े फल सेहत के लिए अच्छे हैं।",
+          "latinApprox": "taaze phal sehat ke liye achchhe hain.",
+          "ru": "Свежие фрукты полезны для здоровья."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:phal",
+        "inflection": {
+          "obliqueSingular": "फल",
+          "pluralDirect": "फल",
+          "pluralOblique": "फलों"
+        },
+        "latinApprox": "phal",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "фрукт и плод",
+        "stratum": "tatsama",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пита",
+        "devanagari": "पिता",
+        "en": "father",
+        "example": {
+          "cyrillicApprox": "мере пита скул ме падхате хэ.",
+          "en": "My father teaches at a school.",
+          "hi": "मेरे पिता स्कूल में पढ़ाते हैं।",
+          "latinApprox": "mere pitaa skuul men padhaate hain.",
+          "ru": "Мой отец преподаёт в школе."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:pita",
+        "inflection": {
+          "obliqueSingular": "पिता",
+          "pluralDirect": "पिता",
+          "pluralOblique": "पिताओं"
+        },
+        "latinApprox": "pitaa",
+        "lessonIds": [
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "unaspirated"
+        ],
+        "ru": "отец",
+        "stratum": "tatsama",
+        "topic": "family",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "рат",
+        "devanagari": "रात",
+        "en": "night",
+        "example": {
+          "cyrillicApprox": "мэ рат ко джалди сота ху.",
+          "en": "I sleep early at night.",
+          "hi": "मैं रात को जल्दी सोता हूँ।",
+          "latinApprox": "main raat ko jaldii sotaa huun.",
+          "ru": "Я рано ложусь спать ночью."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:raat",
+        "inflection": {
+          "obliqueSingular": "रात",
+          "pluralDirect": "रातें",
+          "pluralOblique": "रातों"
+        },
+        "latinApprox": "raat",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "ночь",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "роти",
+        "devanagari": "रोटी",
+        "en": "flatbread",
+        "example": {
+          "cyrillicApprox": "до гарам ротия ле айе.",
+          "en": "Bring two warm flatbreads.",
+          "hi": "दो गरम रोटियाँ ले आइए।",
+          "latinApprox": "do garam rotiyaan le aaiye.",
+          "ru": "Принесите две горячие лепёшки."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:roti",
+        "inflection": {
+          "obliqueSingular": "रोटी",
+          "pluralDirect": "रोटियाँ",
+          "pluralOblique": "रोटियों"
+        },
+        "latinApprox": "rotii",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "лепёшка роти",
+        "stratum": "tadbhava",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "роз",
+        "devanagari": "रोज़",
+        "en": "daily and every day",
+        "example": {
+          "cyrillicApprox": "мэ роз савере тахалта ху.",
+          "en": "I walk every morning.",
+          "hi": "मैं रोज़ सवेरे टहलता हूँ।",
+          "latinApprox": "main roz savere tahaltaa huun.",
+          "ru": "Я гуляю каждое утро."
+        },
+        "gender": null,
+        "id": "word:roz",
+        "inflection": null,
+        "latinApprox": "roz",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "ежедневно и каждый день",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "рупая",
+        "devanagari": "रुपया",
+        "en": "rupee",
+        "example": {
+          "cyrillicApprox": "эк кило себ сау рупае ка хэ.",
+          "en": "One kilo of apples costs one hundred rupees.",
+          "hi": "एक किलो सेब सौ रुपये का है।",
+          "latinApprox": "ek kilo seb sau rupaye kaa hai.",
+          "ru": "Один килограмм яблок стоит сто рупий."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:rupaya",
+        "inflection": {
+          "obliqueSingular": "रुपये",
+          "pluralDirect": "रुपये",
+          "pluralOblique": "रुपयों"
+        },
+        "latinApprox": "rupayaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "рупия",
+        "stratum": "tadbhava",
+        "topic": "shopping",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "сабзи",
+        "devanagari": "सब्ज़ी",
+        "en": "vegetable and cooked vegetable dish",
+        "example": {
+          "cyrillicApprox": "адж каун си сабзи тази хэ?",
+          "en": "Which vegetable is fresh today?",
+          "hi": "आज कौन सी सब्ज़ी ताज़ी है?",
+          "latinApprox": "aaj kaun sii sabzii taazii hai?",
+          "ru": "Какие овощи сегодня свежие?"
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:sabzi",
+        "inflection": {
+          "obliqueSingular": "सब्ज़ी",
+          "pluralDirect": "सब्ज़ियाँ",
+          "pluralOblique": "सब्ज़ियों"
+        },
+        "latinApprox": "sabzii",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "овощ и овощное блюдо",
+        "stratum": "perso-arabic",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "садак",
+        "devanagari": "सड़क",
+        "en": "road and street",
+        "example": {
+          "cyrillicApprox": "ис садак пар бахут дукане хэ.",
+          "en": "There are many shops on this street.",
+          "hi": "इस सड़क पर बहुत दुकानें हैं।",
+          "latinApprox": "is sadak par bahut dukaanein hain.",
+          "ru": "На этой улице много магазинов."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:sadak",
+        "inflection": {
+          "obliqueSingular": "सड़क",
+          "pluralDirect": "सड़कें",
+          "pluralOblique": "सड़कों"
+        },
+        "latinApprox": "sadak",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "дорога и улица",
+        "stratum": "tadbhava",
+        "topic": "places",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "самай",
+        "devanagari": "समय",
+        "en": "time",
+        "example": {
+          "cyrillicApprox": "абхи кья самай хуа хэ?",
+          "en": "What time is it right now?",
+          "hi": "अभी क्या समय हुआ है?",
+          "latinApprox": "abhii kyaa samay huaa hai?",
+          "ru": "Который сейчас час?"
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:samay",
+        "inflection": {
+          "obliqueSingular": "समय",
+          "pluralDirect": "समय",
+          "pluralOblique": "समयों"
+        },
+        "latinApprox": "samay",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "время",
+        "stratum": "tatsama",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "саста",
+        "devanagari": "सस्ता",
+        "en": "cheap and inexpensive",
+        "example": {
+          "cyrillicApprox": "ях камиз кафи састи хэ.",
+          "en": "This shirt is quite inexpensive.",
+          "hi": "यह कमीज़ काफ़ी सस्ती है।",
+          "latinApprox": "yah kamiiz kaafii sastii hai.",
+          "ru": "Эта рубашка довольно дешёвая."
+        },
+        "gender": null,
+        "id": "word:sasta",
+        "inflection": null,
+        "latinApprox": "sastaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "дешёвый и недорогой",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "сау",
+        "devanagari": "सौ",
+        "en": "one hundred",
+        "example": {
+          "cyrillicApprox": "ис китаб ки кимат сау рупае хэ.",
+          "en": "The price of this book is one hundred rupees.",
+          "hi": "इस किताब की क़ीमत सौ रुपये है।",
+          "latinApprox": "is kitaab kii qiimat sau rupaye hai.",
+          "ru": "Цена этой книги — сто рупий."
+        },
+        "gender": null,
+        "id": "word:sau",
+        "inflection": null,
+        "latinApprox": "sau",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "сто",
+        "stratum": "tadbhava",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "се",
+        "devanagari": "से",
+        "en": "from, by, and than",
+        "example": {
+          "cyrillicApprox": "мэ моско се ая ху.",
+          "en": "I have come from Moscow.",
+          "hi": "मैं मॉस्को से आया हूँ।",
+          "latinApprox": "main mosko se aayaa huun.",
+          "ru": "Я приехал из Москвы."
+        },
+        "gender": null,
+        "id": "word:se",
+        "inflection": null,
+        "latinApprox": "se",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "из, от и чем",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "сидха",
+        "devanagari": "सीधा",
+        "en": "straight ahead",
+        "example": {
+          "cyrillicApprox": "сидха чалие.",
+          "en": "Go straight ahead.",
+          "hi": "सीधा चलिए।",
+          "latinApprox": "siidhaa chaliye.",
+          "ru": "Идите прямо."
+        },
+        "gender": null,
+        "id": "word:seedha",
+        "inflection": null,
+        "latinApprox": "siidhaa",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "aspirated"
+        ],
+        "ru": "прямо",
+        "stratum": "tadbhava",
+        "topic": "directions",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "шам",
+        "devanagari": "शाम",
+        "en": "evening",
+        "example": {
+          "cyrillicApprox": "шам ко хам тахалне джате хэ.",
+          "en": "In the evening we go for a walk.",
+          "hi": "शाम को हम टहलने जाते हैं।",
+          "latinApprox": "shaam ko ham tahalne jaate hain.",
+          "ru": "Вечером мы ходим гулять."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:shaam",
+        "inflection": {
+          "obliqueSingular": "शाम",
+          "pluralDirect": "शामें",
+          "pluralOblique": "शामों"
+        },
+        "latinApprox": "shaam",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "вечер",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "шахар",
+        "devanagari": "शहर",
+        "en": "city",
+        "example": {
+          "cyrillicApprox": "мера шахар бахут шант хэ.",
+          "en": "My city is very quiet.",
+          "hi": "मेरा शहर बहुत शांत है।",
+          "latinApprox": "meraa shahar bahut shaant hai.",
+          "ru": "Мой город очень спокойный."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:shahar",
+        "inflection": {
+          "obliqueSingular": "शहर",
+          "pluralDirect": "शहर",
+          "pluralOblique": "शहरों"
+        },
+        "latinApprox": "shahar",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "schwa-deletion"
+        ],
+        "ru": "город",
+        "stratum": "perso-arabic",
+        "topic": "places",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "сона",
+        "devanagari": "सोना",
+        "en": "to sleep",
+        "example": {
+          "cyrillicApprox": "бачча дас бадже сота хэ.",
+          "en": "The child sleeps at ten o'clock.",
+          "hi": "बच्चा दस बजे सोता है।",
+          "latinApprox": "bachchaa das baje sotaa hai.",
+          "ru": "Ребёнок ложится спать в десять часов."
+        },
+        "gender": null,
+        "id": "word:sona-to-sleep",
+        "inflection": null,
+        "latinApprox": "sonaa",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "спать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "субах",
+        "devanagari": "सुबह",
+        "en": "morning",
+        "example": {
+          "cyrillicApprox": "мэ субах чхах бадже утхта ху.",
+          "en": "I wake up at six in the morning.",
+          "hi": "मैं सुबह छह बजे उठता हूँ।",
+          "latinApprox": "main subah chhah baje uthtaa huun.",
+          "ru": "Я встаю в шесть часов утра."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:subah",
+        "inflection": {
+          "obliqueSingular": "सुबह",
+          "pluralDirect": "सुबहें",
+          "pluralOblique": "सुबहों"
+        },
+        "latinApprox": "subah",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "утро",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "таза",
+        "devanagari": "ताज़ा",
+        "en": "fresh",
+        "example": {
+          "cyrillicApprox": "ях дудх таза хэ.",
+          "en": "This milk is fresh.",
+          "hi": "यह दूध ताज़ा है।",
+          "latinApprox": "yah duudh taazaa hai.",
+          "ru": "Это молоко свежее."
+        },
+        "gender": null,
+        "id": "word:taaza",
+        "inflection": null,
+        "latinApprox": "taazaa",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "nukta"
+        ],
+        "ru": "свежий",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "тин",
+        "devanagari": "तीन",
+        "en": "three",
+        "example": {
+          "cyrillicApprox": "хам тин бадже миленге.",
+          "en": "We will meet at three o'clock.",
+          "hi": "हम तीन बजे मिलेंगे।",
+          "latinApprox": "ham tiin baje milenge.",
+          "ru": "Мы встретимся в три часа."
+        },
+        "gender": null,
+        "id": "word:teen",
+        "inflection": null,
+        "latinApprox": "tiin",
+        "lessonIds": [
+          "lesson:a1-04-local-market-shop",
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "три",
+        "stratum": "tadbhava",
+        "topic": "numbers",
+        "wordClass": "numeral"
+      },
+      {
+        "cyrillicApprox": "тханда",
+        "devanagari": "ठंडा",
+        "en": "cold and cool",
+        "example": {
+          "cyrillicApprox": "маусам адж тханда хэ.",
+          "en": "The weather is cool today.",
+          "hi": "मौसम आज ठंडा है।",
+          "latinApprox": "mausam aaj thandaa hai.",
+          "ru": "Погода сегодня прохладная."
+        },
+        "gender": null,
+        "id": "word:thanda",
+        "inflection": null,
+        "latinApprox": "thandaa",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "aspirated",
+          "nasalised-anusvara"
+        ],
+        "ru": "холодный и прохладный",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "тхик",
+        "devanagari": "ठीक",
+        "en": "fine and okay",
+        "example": {
+          "cyrillicApprox": "мэ билкул тхик ху.",
+          "en": "I am completely fine.",
+          "hi": "मैं बिल्कुल ठीक हूँ।",
+          "latinApprox": "main bilkul thiik huun.",
+          "ru": "У меня всё в порядке."
+        },
+        "gender": null,
+        "id": "word:theek",
+        "inflection": null,
+        "latinApprox": "thiik",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "aspirated"
+        ],
+        "ru": "хороший и в порядке",
+        "stratum": "tadbhava",
+        "topic": "greetings",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "тум",
+        "devanagari": "तुम",
+        "en": "you (familiar)",
+        "example": {
+          "cyrillicApprox": "тум каха рахте хо?",
+          "en": "Where do you live?",
+          "hi": "तुम कहाँ रहते हो?",
+          "latinApprox": "tum kahaan rahte ho?",
+          "ru": "Где ты живёшь?"
+        },
+        "gender": null,
+        "id": "word:tum",
+        "inflection": null,
+        "latinApprox": "tum",
+        "lessonIds": [
+          "lesson:a1-01-first-connections"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "dental",
+          "unaspirated"
+        ],
+        "ru": "ты (дружеское)",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "утхна",
+        "devanagari": "उठना",
+        "en": "to wake up and rise",
+        "example": {
+          "cyrillicApprox": "вах роз сат бадже утхти хэ.",
+          "en": "She wakes up at seven every day.",
+          "hi": "वह रोज़ सात बजे उठती है।",
+          "latinApprox": "vah roz saat baje uthtii hai.",
+          "ru": "Она встаёт каждый день в семь часов."
+        },
+        "gender": null,
+        "id": "word:uthna",
+        "inflection": null,
+        "latinApprox": "uthnaa",
+        "lessonIds": [
+          "lesson:a1-06-daily-routine"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "retroflex",
+          "aspirated"
+        ],
+        "ru": "вставать и просыпаться",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "вах",
+        "devanagari": "वह",
+        "en": "that and he or she (far)",
+        "example": {
+          "cyrillicApprox": "вах релве стешан хэ.",
+          "en": "That is the railway station.",
+          "hi": "वह रेलवे स्टेशन है।",
+          "latinApprox": "vah relve steshan hai.",
+          "ru": "То железнодорожная станция."
+        },
+        "gender": null,
+        "id": "word:vah",
+        "inflection": null,
+        "latinApprox": "vah",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "то и он или она (далеко)",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "ваха",
+        "devanagari": "वहाँ",
+        "en": "there",
+        "example": {
+          "cyrillicApprox": "дукан ваха хэ.",
+          "en": "The shop is over there.",
+          "hi": "दुकान वहाँ है।",
+          "latinApprox": "dukaan vahaan hai.",
+          "ru": "Магазин вон там."
+        },
+        "gender": null,
+        "id": "word:wahan",
+        "inflection": null,
+        "latinApprox": "vahaan",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "там и туда",
+        "stratum": "tadbhava",
+        "topic": "places",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "я",
+        "devanagari": "या",
+        "en": "or",
+        "example": {
+          "cyrillicApprox": "апко чай чахие я кофи?",
+          "en": "Would you like tea or coffee?",
+          "hi": "आपको चाय चाहिए या कॉफ़ी?",
+          "latinApprox": "aapko chaay chaahiye yaa kofii?",
+          "ru": "Вам нужен чай или кофе?"
+        },
+        "gender": null,
+        "id": "word:yaa",
+        "inflection": null,
+        "latinApprox": "yaa",
+        "lessonIds": [
+          "lesson:a1-02-chai-stall-cafe"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "или",
+        "stratum": "perso-arabic",
+        "topic": "connectors",
+        "wordClass": "conjunction"
+      },
+      {
+        "cyrillicApprox": "ях",
+        "devanagari": "यह",
+        "en": "this and he or she (near)",
+        "example": {
+          "cyrillicApprox": "ях мери китаб хэ.",
+          "en": "This is my book.",
+          "hi": "यह मेरी किताब है।",
+          "latinApprox": "yah meri kitaab hai.",
+          "ru": "Это моя книга."
+        },
+        "gender": null,
+        "id": "word:yah",
+        "inflection": null,
+        "latinApprox": "yah",
+        "lessonIds": [
+          "lesson:a1-01-first-connections",
+          "lesson:a1-05-home-and-family"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "это и он или она (близко)",
+        "stratum": "tadbhava",
+        "topic": "pronouns",
+        "wordClass": "pronoun"
+      },
+      {
+        "cyrillicApprox": "яха",
+        "devanagari": "यहाँ",
+        "en": "here",
+        "example": {
+          "cyrillicApprox": "яха бэтхие.",
+          "en": "Please sit here.",
+          "hi": "यहाँ बैठिए।",
+          "latinApprox": "yahaan baithiye.",
+          "ru": "Присаживайтесь здесь."
+        },
+        "gender": null,
+        "id": "word:yahan",
+        "inflection": null,
+        "latinApprox": "yahaan",
+        "lessonIds": [
+          "lesson:a1-03-city-directions"
+        ],
+        "level": "A1",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "здесь и сюда",
+        "stratum": "tadbhava",
+        "topic": "places",
+        "wordClass": "adverb"
+      }
+    ],
+    "A2": [
+      {
+        "cyrillicApprox": "ам",
+        "devanagari": "आम",
+        "en": "common and ordinary",
+        "example": {
+          "cyrillicApprox": "ях эк ам бат хэ.",
+          "en": "This is an ordinary thing.",
+          "hi": "यह एक आम बात है।",
+          "latinApprox": "yah ek aam baat hai.",
+          "ru": "Это обычное дело."
+        },
+        "gender": null,
+        "id": "word:aam-common",
+        "inflection": null,
+        "latinApprox": "aam",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "обычный и общий",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "ана",
+        "devanagari": "आना",
+        "en": "to come",
+        "example": {
+          "cyrillicApprox": "мера дост шам ко аэга.",
+          "en": "My friend will come in the evening.",
+          "hi": "मेरा दोस्त शाम को आएगा।",
+          "latinApprox": "meraa dost shaam ko aaegaa.",
+          "ru": "Мой друг придёт вечером."
+        },
+        "gender": null,
+        "id": "word:aana",
+        "inflection": null,
+        "latinApprox": "aanaa",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "приходить и приезжать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "акх",
+        "devanagari": "आँख",
+        "en": "eye",
+        "example": {
+          "cyrillicApprox": "дхуп ме акхо ме джалан хоти хэ.",
+          "en": "In strong sun my eyes sting.",
+          "hi": "धूप में आँखों में जलन होती है।",
+          "latinApprox": "dhuup men aankhon men jalan hotii hai.",
+          "ru": "На солнце глаза щиплет."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:aankh",
+        "inflection": {
+          "obliqueSingular": "आँख",
+          "pluralDirect": "आँखें",
+          "pluralOblique": "आँखों"
+        },
+        "latinApprox": "aankh",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nasalised-chandrabindu",
+          "aspirated"
+        ],
+        "ru": "глаз",
+        "stratum": "tadbhava",
+        "topic": "body",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "арам",
+        "devanagari": "आराम",
+        "en": "rest and comfort",
+        "example": {
+          "cyrillicApprox": "доктар не до дин арам карне ко каха.",
+          "en": "The doctor told me to rest for two days.",
+          "hi": "डॉक्टर ने दो दिन आराम करने को कहा।",
+          "latinApprox": "doktar ne do din aaraam karne ko kahaa.",
+          "ru": "Врач сказал отдохнуть два дня."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:aaraam",
+        "inflection": {
+          "obliqueSingular": "आराम",
+          "pluralDirect": "आराम",
+          "pluralOblique": "आरामों"
+        },
+        "latinApprox": "aaraam",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "отдых и покой",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "агла",
+        "devanagari": "अगला",
+        "en": "next and upcoming",
+        "example": {
+          "cyrillicApprox": "агле равивар ко хам санграхалай чаленге.",
+          "en": "Next Sunday we will go to the museum.",
+          "hi": "अगले रविवार को हम संग्रहालय चलेंगे।",
+          "latinApprox": "agle ravivaar ko ham sangrahaalay chalenge.",
+          "ru": "В следующее воскресенье мы пойдём в музей."
+        },
+        "gender": null,
+        "id": "word:agla",
+        "inflection": null,
+        "latinApprox": "aglaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "следующий",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "аспатал",
+        "devanagari": "अस्पताल",
+        "en": "hospital",
+        "example": {
+          "cyrillicApprox": "шахар ка мукхья аспатал пас хи хэ.",
+          "en": "The city's main hospital is right nearby.",
+          "hi": "शहर का मुख्य अस्पताल पास ही है।",
+          "latinApprox": "shahar kaa mukhya aspataal paas hii hai.",
+          "ru": "Главная городская больница совсем рядом."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:aspataal",
+        "inflection": {
+          "obliqueSingular": "अस्पताल",
+          "pluralDirect": "अस्पताल",
+          "pluralOblique": "अस्पतालों"
+        },
+        "latinApprox": "aspataal",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "больница",
+        "stratum": "english-loan",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бариш",
+        "devanagari": "बारिश",
+        "en": "rain",
+        "example": {
+          "cyrillicApprox": "кал шам ко тез бариш хуи.",
+          "en": "Yesterday evening there was heavy rain.",
+          "hi": "कल शाम को तेज़ बारिश हुई।",
+          "latinApprox": "kal shaam ko tez baarish huii.",
+          "ru": "Вчера вечером шёл сильный дождь."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:baarish",
+        "inflection": {
+          "obliqueSingular": "बारिश",
+          "pluralDirect": "बारिशें",
+          "pluralOblique": "बारिशों"
+        },
+        "latinApprox": "baarish",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "дождь",
+        "stratum": "perso-arabic",
+        "topic": "weather",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бат",
+        "devanagari": "बात",
+        "en": "matter, point, and talk",
+        "example": {
+          "cyrillicApprox": "апки бат билкул сахи хэ.",
+          "en": "Your point is completely right.",
+          "hi": "आपकी बात बिल्कुल सही है।",
+          "latinApprox": "aapkii baat bilkul sahii hai.",
+          "ru": "Вы совершенно правы."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:baat",
+        "inflection": {
+          "obliqueSingular": "बात",
+          "pluralDirect": "बातें",
+          "pluralOblique": "बातों"
+        },
+        "latinApprox": "baat",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "дело, речь и разговор",
+        "stratum": "tadbhava",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бадална",
+        "devanagari": "बदलना",
+        "en": "to change and exchange",
+        "example": {
+          "cyrillicApprox": "кья ап хамара камра бадал сакте хэ?",
+          "en": "Can you change our room?",
+          "hi": "क्या आप हमारा कमरा बदल सकते हैं?",
+          "latinApprox": "kyaa aap hamaaraa kamraa badal sakte hain?",
+          "ru": "Вы можете поменять нам номер?"
+        },
+        "gender": null,
+        "id": "word:badalna",
+        "inflection": null,
+        "latinApprox": "badalnaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "менять и заменять",
+        "stratum": "perso-arabic",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "банана",
+        "devanagari": "बनाना",
+        "en": "to make and prepare",
+        "example": {
+          "cyrillicApprox": "хам шанивар ко дал-чавал банаэнге.",
+          "en": "We will make dal and rice on Saturday.",
+          "hi": "हम शनिवार को दाल-चावल बनाएँगे।",
+          "latinApprox": "ham shanivaar ko daal-chaaval banaayenge.",
+          "ru": "В субботу мы приготовим дал и рис."
+        },
+        "gender": null,
+        "id": "word:banaana",
+        "inflection": null,
+        "latinApprox": "banaanaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "готовить и делать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "батана",
+        "devanagari": "बताना",
+        "en": "to tell and explain",
+        "example": {
+          "cyrillicApprox": "крипья иска сахи уччаран батайе.",
+          "en": "Please tell me its correct pronunciation.",
+          "hi": "कृपया इसका सही उच्चारण बताइए।",
+          "latinApprox": "kripyaa iskaa sahii uchchaaran bataaiye.",
+          "ru": "Пожалуйста, подскажите его правильное произношение."
+        },
+        "gender": null,
+        "id": "word:bataana",
+        "inflection": null,
+        "latinApprox": "bataanaa",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "рассказывать и объяснять",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "бхаша",
+        "devanagari": "भाषा",
+        "en": "language",
+        "example": {
+          "cyrillicApprox": "хинди эк бахут мадхур бхаша хэ.",
+          "en": "Hindi is a very sweet-sounding language.",
+          "hi": "हिंदी एक बहुत मधुर भाषा है।",
+          "latinApprox": "hindii ek bahut madhur bhaashaa hai.",
+          "ru": "Хинди — очень мелодичный язык."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:bhasha",
+        "inflection": {
+          "obliqueSingular": "भाषा",
+          "pluralDirect": "भाषाएँ",
+          "pluralOblique": "भाषाओं"
+        },
+        "latinApprox": "bhaashaa",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "retroflex"
+        ],
+        "ru": "язык",
+        "stratum": "tatsama",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бхеджна",
+        "devanagari": "भेजना",
+        "en": "to send",
+        "example": {
+          "cyrillicApprox": "кья ап киси ко абхи упар бхедж сакте хэ?",
+          "en": "Can you send someone upstairs right now?",
+          "hi": "क्या आप किसी को अभी ऊपर भेज सकते हैं?",
+          "latinApprox": "kyaa aap kisii ko abhii uupar bhej sakte hain?",
+          "ru": "Вы можете прислать кого-нибудь наверх прямо сейчас?"
+        },
+        "gender": null,
+        "id": "word:bhejna",
+        "inflection": null,
+        "latinApprox": "bhejnaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "посылать и отправлять",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "биджли",
+        "devanagari": "बिजली",
+        "en": "electricity and light",
+        "example": {
+          "cyrillicApprox": "тисри манзил пар биджли нахи хэ.",
+          "en": "There is no electricity on the third floor.",
+          "hi": "तीसरी मंज़िल पर बिजली नहीं है।",
+          "latinApprox": "tiisrii manzil par bijlii nahiin hai.",
+          "ru": "На третьем этаже нет электричества."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:bijli",
+        "inflection": {
+          "obliqueSingular": "बिजली",
+          "pluralDirect": "बिजलियाँ",
+          "pluralOblique": "बिजलियों"
+        },
+        "latinApprox": "bijlii",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "электричество и свет",
+        "stratum": "tadbhava",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "бистар",
+        "devanagari": "बिस्तर",
+        "en": "bed and bedding",
+        "example": {
+          "cyrillicApprox": "хаме эк саф бистар ор такия чахие.",
+          "en": "We need a clean bedsheet and pillow.",
+          "hi": "हमें एक साफ़ बिस्तर और तकिया चाहिए।",
+          "latinApprox": "hamen ek saaf bistar aur takiyaa chaahiye.",
+          "ru": "Нам нужна чистая постель и подушка."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:bistar",
+        "inflection": {
+          "obliqueSingular": "बिस्तर",
+          "pluralDirect": "बिस्तर",
+          "pluralOblique": "बिस्तरों"
+        },
+        "latinApprox": "bistar",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "постель и кровать",
+        "stratum": "perso-arabic",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "болна",
+        "devanagari": "बोलना",
+        "en": "to speak and to say",
+        "example": {
+          "cyrillicApprox": "вах саф хинди болти хэ.",
+          "en": "She speaks clear Hindi.",
+          "hi": "वह साफ़ हिंदी बोलती है।",
+          "latinApprox": "vah saaf hindii boltii hai.",
+          "ru": "Она говорит на чистом хинди."
+        },
+        "gender": null,
+        "id": "word:bolna",
+        "inflection": null,
+        "latinApprox": "bolnaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories",
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "говорить и произносить",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "букхар",
+        "devanagari": "बुखार",
+        "en": "fever",
+        "example": {
+          "cyrillicApprox": "муджхе кал рат се халка букхар хэ.",
+          "en": "I have had a mild fever since last night.",
+          "hi": "मुझे कल रात से हल्का बुखार है।",
+          "latinApprox": "mujhe kal raat se halkaa bukhaar hai.",
+          "ru": "У меня со вчерашнего вечера небольшой жар."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:bukhaar",
+        "inflection": {
+          "obliqueSingular": "बुखार",
+          "pluralDirect": "बुखार",
+          "pluralOblique": "बुखारों"
+        },
+        "latinApprox": "bukhaar",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "жар и температура",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "булана",
+        "devanagari": "बुलाना",
+        "en": "to invite and call",
+        "example": {
+          "cyrillicApprox": "хамне апне падосийо ко бхи булая хэ.",
+          "en": "We have invited our neighbours as well.",
+          "hi": "हमने अपने पड़ोसियों को भी बुलाया है।",
+          "latinApprox": "hamne apne padosiyon ko bhii bulaayaa hai.",
+          "ru": "Мы также пригласили наших соседей."
+        },
+        "gender": null,
+        "id": "word:bulaana",
+        "inflection": null,
+        "latinApprox": "bulaanaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "приглашать и звать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "чаби",
+        "devanagari": "चाबी",
+        "en": "key",
+        "example": {
+          "cyrillicApprox": "камра намбар барах ки чаби диджие.",
+          "en": "Please give me the key to room number twelve.",
+          "hi": "कमरा नंबर बारह की चाबी दीजिए।",
+          "latinApprox": "kamraa nambar baarah kii chaabii diijiye.",
+          "ru": "Дайте, пожалуйста, ключ от двенадцатого номера."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:chaabi",
+        "inflection": {
+          "obliqueSingular": "चाबी",
+          "pluralDirect": "चाबियाँ",
+          "pluralOblique": "चाबियों"
+        },
+        "latinApprox": "chaabii",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "ключ",
+        "stratum": "mixed",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "чална",
+        "devanagari": "चलना",
+        "en": "to walk, move, and come along",
+        "example": {
+          "cyrillicApprox": "кья хам сатх чале?",
+          "en": "Shall we go together?",
+          "hi": "क्या हम साथ चलें?",
+          "latinApprox": "kyaa ham saath chalen?",
+          "ru": "Пойдёмте вместе?"
+        },
+        "gender": null,
+        "id": "word:chalna",
+        "inflection": null,
+        "latinApprox": "chalnaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans",
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "идти, работать и пойти вместе",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "чхутти",
+        "devanagari": "छुट्टी",
+        "en": "holiday and day off",
+        "example": {
+          "cyrillicApprox": "равивар ко сабки чхутти хоти хэ.",
+          "en": "Everyone has a day off on Sunday.",
+          "hi": "रविवार को सबकी छुट्टी होती है।",
+          "latinApprox": "ravivaar ko sabkii chhuttii hotii hai.",
+          "ru": "В воскресенье у всех выходной."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:chhutti",
+        "inflection": {
+          "obliqueSingular": "छुट्टी",
+          "pluralDirect": "छुट्टियाँ",
+          "pluralOblique": "छुट्टियों"
+        },
+        "latinApprox": "chhuttii",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "retroflex"
+        ],
+        "ru": "выходной и отпуск",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дард",
+        "devanagari": "दर्द",
+        "en": "pain and ache",
+        "example": {
+          "cyrillicApprox": "мере сир ме бахут дард хэ.",
+          "en": "I have a bad headache.",
+          "hi": "मेरे सिर में बहुत दर्द है।",
+          "latinApprox": "mere sir men bahut dard hai.",
+          "ru": "У меня сильно болит голова."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:dard",
+        "inflection": {
+          "obliqueSingular": "दर्द",
+          "pluralDirect": "दर्द",
+          "pluralOblique": "दर्दों"
+        },
+        "latinApprox": "dard",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "боль",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дарваза",
+        "devanagari": "दरवाज़ा",
+        "en": "door",
+        "example": {
+          "cyrillicApprox": "дарвазе ка тала тхик се банд нахи хота.",
+          "en": "The door lock does not close properly.",
+          "hi": "दरवाज़े का ताला ठीक से बंद नहीं होता।",
+          "latinApprox": "darvaaze kaa taalaa thiik se band nahiin hotaa.",
+          "ru": "Дверной замок не закрывается как следует."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:darwaaza",
+        "inflection": {
+          "obliqueSingular": "दरवाज़े",
+          "pluralDirect": "दरवाज़े",
+          "pluralOblique": "दरवाज़ों"
+        },
+        "latinApprox": "darvaazaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental",
+          "nukta"
+        ],
+        "ru": "дверь",
+        "stratum": "perso-arabic",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "даваи",
+        "devanagari": "दवाई",
+        "en": "medicine",
+        "example": {
+          "cyrillicApprox": "ях даваи дин ме до бар лиджие.",
+          "en": "Take this medicine twice a day.",
+          "hi": "यह दवाई दिन में दो बार लीजिए।",
+          "latinApprox": "yah davaaii din men do baar liijiye.",
+          "ru": "Принимайте это лекарство два раза в день."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:davaai",
+        "inflection": {
+          "obliqueSingular": "दवाई",
+          "pluralDirect": "दवाइयाँ",
+          "pluralOblique": "दवाइयों"
+        },
+        "latinApprox": "davaaii",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "лекарство",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "декхна",
+        "devanagari": "देखना",
+        "en": "to see and to watch",
+        "example": {
+          "cyrillicApprox": "мэне таджмахал пахли бар декха.",
+          "en": "I saw the Taj Mahal for the first time.",
+          "hi": "मैंने ताजमहल पहली बार देखा।",
+          "latinApprox": "mainne taajmahal pahlii baar dekhaa.",
+          "ru": "Я впервые увидел Тадж-Махал."
+        },
+        "gender": null,
+        "id": "word:dekhna",
+        "inflection": null,
+        "latinApprox": "dekhnaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental",
+          "aspirated"
+        ],
+        "ru": "видеть и смотреть",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "дена",
+        "devanagari": "देना",
+        "en": "to give",
+        "example": {
+          "cyrillicApprox": "крипья ваи-фаи ка пасвард де диджие.",
+          "en": "Please give me the Wi-Fi password.",
+          "hi": "कृपया वाई-फ़ाई का पासवर्ड दे दीजिए।",
+          "latinApprox": "kripyaa vaaii-faaii kaa paasvard de diijiye.",
+          "ru": "Пожалуйста, дайте пароль от Wi-Fi."
+        },
+        "gender": null,
+        "id": "word:dena",
+        "inflection": null,
+        "latinApprox": "denaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "давать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "дер",
+        "devanagari": "देर",
+        "en": "delay and lateness",
+        "example": {
+          "cyrillicApprox": "маф киджие, муджхе тходи дер хо гаи.",
+          "en": "Excuse me, I got a little late.",
+          "hi": "माफ़ कीजिए, मुझे थोड़ी देर हो गई।",
+          "latinApprox": "maaf kiijiye, mujhe thodii der ho gaii.",
+          "ru": "Извините, я немного задержался."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:der",
+        "inflection": {
+          "obliqueSingular": "देर",
+          "pluralDirect": "देर",
+          "pluralOblique": "देरों"
+        },
+        "latinApprox": "der",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "опоздание и задержка",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "дхире",
+        "devanagari": "धीरे",
+        "en": "slowly",
+        "example": {
+          "cyrillicApprox": "зара дхире болие, мэ сикх раха ху.",
+          "en": "Speak a bit slowly, I am learning.",
+          "hi": "ज़रा धीरे बोलिए, मैं सीख रहा हूँ।",
+          "latinApprox": "zaraa dhiire boliye, main siikh rahaa huun.",
+          "ru": "Говорите чуть медленнее, я учусь."
+        },
+        "gender": null,
+        "id": "word:dheere",
+        "inflection": null,
+        "latinApprox": "dhiire",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "dental"
+        ],
+        "ru": "медленно",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "дохрана",
+        "devanagari": "दोहराना",
+        "en": "to repeat",
+        "example": {
+          "cyrillicApprox": "кья ап ях вакья дохра сакте хэ?",
+          "en": "Could you repeat this sentence?",
+          "hi": "क्या आप यह वाक्य दोहरा सकते हैं?",
+          "latinApprox": "kyaa aap yah vaakya dohraa sakte hain?",
+          "ru": "Не могли бы вы повторить это предложение?"
+        },
+        "gender": null,
+        "id": "word:dohraana",
+        "inflection": null,
+        "latinApprox": "dohraanaa",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "повторять",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "филм",
+        "devanagari": "फ़िल्म",
+        "en": "film and movie",
+        "example": {
+          "cyrillicApprox": "апко вах хинди филм кэси лаги?",
+          "en": "How did you like that Hindi movie?",
+          "hi": "आपको वह हिंदी फ़िल्म कैसी लगी?",
+          "latinApprox": "aapko vah hindii film kaisii lagii?",
+          "ru": "Как вам понравился тот индийский фильм?"
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:film",
+        "inflection": {
+          "obliqueSingular": "फ़िल्म",
+          "pluralDirect": "फ़िल्में",
+          "pluralOblique": "फ़िल्मों"
+        },
+        "latinApprox": "film",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "фильм и кино",
+        "stratum": "english-loan",
+        "topic": "leisure",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "гади",
+        "devanagari": "गाड़ी",
+        "en": "vehicle and train",
+        "example": {
+          "cyrillicApprox": "гади дас минат дер се хэ.",
+          "en": "The train is ten minutes late.",
+          "hi": "गाड़ी दस मिनट देर से है।",
+          "latinApprox": "gaadii das minat der se hai.",
+          "ru": "Поезд опаздывает на десять минут."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:gaadi",
+        "inflection": {
+          "obliqueSingular": "गाड़ी",
+          "pluralDirect": "गाड़ियाँ",
+          "pluralOblique": "गाड़ियों"
+        },
+        "latinApprox": "gaadii",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "машина и поезд",
+        "stratum": "tadbhava",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "хатх",
+        "devanagari": "हाथ",
+        "en": "hand and arm",
+        "example": {
+          "cyrillicApprox": "кхане се пахле хатх дхоие.",
+          "en": "Wash your hands before eating.",
+          "hi": "खाने से पहले हाथ धोइए।",
+          "latinApprox": "khaane se pahle haath dhoiye.",
+          "ru": "Вымойте руки перед едой."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:haath",
+        "inflection": {
+          "obliqueSingular": "हाथ",
+          "pluralDirect": "हाथ",
+          "pluralOblique": "हाथों"
+        },
+        "latinApprox": "haath",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental",
+          "aspirated"
+        ],
+        "ru": "рука и кисть",
+        "stratum": "tadbhava",
+        "topic": "body",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "хафта",
+        "devanagari": "हफ़्ता",
+        "en": "week",
+        "example": {
+          "cyrillicApprox": "пичхле хафте хам пахадо пар гае тхе.",
+          "en": "Last week we went to the mountains.",
+          "hi": "पिछले हफ़्ते हम पहाड़ों पर गए थे।",
+          "latinApprox": "pichhle hafte ham pahaadon par gaye the.",
+          "ru": "На прошлой неделе мы ездили в горы."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:hafta",
+        "inflection": {
+          "obliqueSingular": "हफ़्ते",
+          "pluralDirect": "हफ़्ते",
+          "pluralOblique": "हफ़्तों"
+        },
+        "latinApprox": "haftaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta",
+          "dental"
+        ],
+        "ru": "неделя",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "хотал",
+        "devanagari": "होटल",
+        "en": "hotel",
+        "example": {
+          "cyrillicApprox": "хамне до рато ке лие хотал бук кия хэ.",
+          "en": "We have booked the hotel for two nights.",
+          "hi": "हमने दो रातों के लिए होटल बुक किया है।",
+          "latinApprox": "hamne do raaton ke liye hotal buk kiyaa hai.",
+          "ru": "Мы забронировали отель на две ночи."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:hotel",
+        "inflection": {
+          "obliqueSingular": "होटल",
+          "pluralDirect": "होटल",
+          "pluralOblique": "होटलों"
+        },
+        "latinApprox": "hotal",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "отель и гостиница",
+        "stratum": "english-loan",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ислие",
+        "devanagari": "इसलिए",
+        "en": "therefore and so",
+        "example": {
+          "cyrillicApprox": "бариш хо рахи тхи, ислие хам гхар пар руке.",
+          "en": "It was raining, so we stayed at home.",
+          "hi": "बारिश हो रही थी, इसलिए हम घर पर रुके।",
+          "latinApprox": "baarish ho rahii thii, isliye ham ghar par ruke.",
+          "ru": "Шёл дождь, поэтому мы остались дома."
+        },
+        "gender": null,
+        "id": "word:isliye",
+        "inflection": null,
+        "latinApprox": "isliye",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "поэтому",
+        "stratum": "tadbhava",
+        "topic": "connectors",
+        "wordClass": "conjunction"
+      },
+      {
+        "cyrillicApprox": "джана",
+        "devanagari": "जाना",
+        "en": "to go",
+        "example": {
+          "cyrillicApprox": "муджхе кал агра джана хэ.",
+          "en": "I have to go to Agra tomorrow.",
+          "hi": "मुझे कल आगरा जाना है।",
+          "latinApprox": "mujhe kal aagraa jaanaa hai.",
+          "ru": "Мне нужно поехать в Агру завтра."
+        },
+        "gender": null,
+        "id": "word:jaana",
+        "inflection": null,
+        "latinApprox": "jaanaa",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "идти и ехать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "джалди",
+        "devanagari": "जल्दी",
+        "en": "quickly and early",
+        "example": {
+          "cyrillicApprox": "крипья джалди чалие, трен чхутне вали хэ.",
+          "en": "Please walk quickly, the train is about to leave.",
+          "hi": "कृपया जल्दी चलिए, ट्रेन छूटने वाली है।",
+          "latinApprox": "kripyaa jaldii chaliye, tren chhuutne vaalii hai.",
+          "ru": "Пожалуйста, идите быстрее, поезд вот-вот отправится."
+        },
+        "gender": null,
+        "id": "word:jaldi",
+        "inflection": null,
+        "latinApprox": "jaldii",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "быстро и рано",
+        "stratum": "perso-arabic",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "джаваб",
+        "devanagari": "जवाब",
+        "en": "answer and reply",
+        "example": {
+          "cyrillicApprox": "апке савал ка джаваб асан хэ.",
+          "en": "The answer to your question is simple.",
+          "hi": "आपके सवाल का जवाब आसान है।",
+          "latinApprox": "aapke savaal kaa javaab aasaan hai.",
+          "ru": "Ответ на ваш вопрос простой."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:javaab",
+        "inflection": {
+          "obliqueSingular": "जवाब",
+          "pluralDirect": "जवाब",
+          "pluralOblique": "जवाबों"
+        },
+        "latinApprox": "javaab",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "ответ",
+        "stratum": "perso-arabic",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кахани",
+        "devanagari": "कहानी",
+        "en": "story",
+        "example": {
+          "cyrillicApprox": "дади не баччо ко эк мазедар кахани сунаи.",
+          "en": "Grandmother told the children a fun story.",
+          "hi": "दादी ने बच्चों को एक मज़ेदार कहानी सुनाई।",
+          "latinApprox": "daadii ne bachchon ko ek mazedaar kahaanii sunaaii.",
+          "ru": "Бабушка рассказала детям интересную историю."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:kahaani",
+        "inflection": {
+          "obliqueSingular": "कहानी",
+          "pluralDirect": "कहानियाँ",
+          "pluralOblique": "कहानियों"
+        },
+        "latinApprox": "kahaanii",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "рассказ и история",
+        "stratum": "tadbhava",
+        "topic": "leisure",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кал",
+        "devanagari": "कल",
+        "en": "yesterday",
+        "example": {
+          "cyrillicApprox": "кал хамне эк пурани филм декхи.",
+          "en": "Yesterday we watched an old film.",
+          "hi": "कल हमने एक पुरानी फ़िल्म देखी।",
+          "latinApprox": "kal hamne ek puraanii film dekhii.",
+          "ru": "Вчера мы посмотрели старый фильм."
+        },
+        "gender": null,
+        "id": "word:kal-yesterday",
+        "inflection": null,
+        "latinApprox": "kal",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "вчера",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "карна",
+        "devanagari": "करना",
+        "en": "to do",
+        "example": {
+          "cyrillicApprox": "апне кал шам ко кья кия?",
+          "en": "What did you do yesterday evening?",
+          "hi": "आपने कल शाम को क्या किया?",
+          "latinApprox": "aapne kal shaam ko kyaa kiyaa?",
+          "ru": "Что вы делали вчера вечером?"
+        },
+        "gender": null,
+        "id": "word:karna",
+        "inflection": null,
+        "latinApprox": "karnaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories",
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "делать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "ке бад",
+        "devanagari": "के बाद",
+        "en": "after",
+        "example": {
+          "cyrillicApprox": "клас ке бад хам чай пиенге.",
+          "en": "After class we will drink tea.",
+          "hi": "क्लास के बाद हम चाय पिएँगे।",
+          "latinApprox": "klaas ke baad ham chaay piyenge.",
+          "ru": "После урока мы попьём чай."
+        },
+        "gender": null,
+        "id": "word:ke-baad",
+        "inflection": null,
+        "latinApprox": "ke baad",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "после",
+        "stratum": "mixed",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "ке бина",
+        "devanagari": "के बिना",
+        "en": "without",
+        "example": {
+          "cyrillicApprox": "чини ке бина чай банайе.",
+          "en": "Make the tea without sugar.",
+          "hi": "चीनी के बिना चाय बनाइए।",
+          "latinApprox": "chiinii ke binaa chaay banaaiye.",
+          "ru": "Приготовьте чай без сахара."
+        },
+        "gender": null,
+        "id": "word:ke-bina",
+        "inflection": null,
+        "latinApprox": "ke binaa",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "без",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "ке лие",
+        "devanagari": "के लिए",
+        "en": "for (purpose and recipient)",
+        "example": {
+          "cyrillicApprox": "ях тикат мере бхаи ке лие хэ.",
+          "en": "This ticket is for my brother.",
+          "hi": "यह टिकट मेरे भाई के लिए है।",
+          "latinApprox": "yah tikat mere bhaaii ke liye hai.",
+          "ru": "Этот билет для моего брата."
+        },
+        "gender": null,
+        "id": "word:ke-liye",
+        "inflection": null,
+        "latinApprox": "ke liye",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "для",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "кхали",
+        "devanagari": "ख़ाली",
+        "en": "free and empty",
+        "example": {
+          "cyrillicApprox": "кья кал шам ко ап кхали хэ?",
+          "en": "Are you free tomorrow evening?",
+          "hi": "क्या कल शाम को आप ख़ाली हैं?",
+          "latinApprox": "kyaa kal shaam ko aap khaalii hain?",
+          "ru": "Вы свободны завтра вечером?"
+        },
+        "gender": null,
+        "id": "word:khaali",
+        "inflection": null,
+        "latinApprox": "khaalii",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "свободный и пустой",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "кхаси",
+        "devanagari": "खाँसी",
+        "en": "cough",
+        "example": {
+          "cyrillicApprox": "гарм пани пине се кхаси кам хоти хэ.",
+          "en": "Drinking warm water eases a cough.",
+          "hi": "गर्म पानी पीने से खाँसी कम होती है।",
+          "latinApprox": "garm paanii piine se khaansii kam hotii hai.",
+          "ru": "От тёплой воды кашель уменьшается."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:khaansi",
+        "inflection": {
+          "obliqueSingular": "खाँसी",
+          "pluralDirect": "खाँसी",
+          "pluralOblique": "खाँसियों"
+        },
+        "latinApprox": "khaansii",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "nasalised-chandrabindu"
+        ],
+        "ru": "кашель",
+        "stratum": "tadbhava",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кхидки",
+        "devanagari": "खिड़की",
+        "en": "window",
+        "example": {
+          "cyrillicApprox": "крипья камре ки кхидки кхол диджие.",
+          "en": "Please open the window of the room.",
+          "hi": "कृपया कमरे की खिड़की खोल दीजिए।",
+          "latinApprox": "kripyaa kamre kii khidkii khol diijiye.",
+          "ru": "Пожалуйста, откройте окно в комнате."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:khidki",
+        "inflection": {
+          "obliqueSingular": "खिड़की",
+          "pluralDirect": "खिड़कियाँ",
+          "pluralOblique": "खिड़कियों"
+        },
+        "latinApprox": "khidkii",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "окно",
+        "stratum": "tadbhava",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "кои бат нахи",
+        "devanagari": "कोई बात नहीं",
+        "en": "no problem and never mind",
+        "example": {
+          "cyrillicApprox": "кои бат нахи, хам арам се бат каренге.",
+          "en": "No problem, we will talk comfortably.",
+          "hi": "कोई बात नहीं, हम आराम से बात करेंगे।",
+          "latinApprox": "koii baat nahiin, ham aaraam se baat karenge.",
+          "ru": "Ничего страшного, мы поговорим спокойно."
+        },
+        "gender": null,
+        "id": "word:koi-baat-nahiin",
+        "inflection": null,
+        "latinApprox": "koii baat nahiin",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental",
+          "nasalised-anusvara"
+        ],
+        "ru": "ничего страшного и не за что",
+        "stratum": "tadbhava",
+        "topic": "communication",
+        "wordClass": "expression"
+      },
+      {
+        "cyrillicApprox": "кьонки",
+        "devanagari": "क्योंकि",
+        "en": "because",
+        "example": {
+          "cyrillicApprox": "мэ адж джалди джа раха ху кьонки муджхе кам хэ.",
+          "en": "I am leaving early today because I have work.",
+          "hi": "मैं आज जल्दी जा रहा हूँ क्योंकि मुझे काम है।",
+          "latinApprox": "main aaj jaldii jaa rahaa huun kyonkii mujhe kaam hai.",
+          "ru": "Я сегодня ухожу рано, потому что у меня дела."
+        },
+        "gender": null,
+        "id": "word:kyonki",
+        "inflection": null,
+        "latinApprox": "kyonkii",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nasalised-anusvara"
+        ],
+        "ru": "потому что",
+        "stratum": "tadbhava",
+        "topic": "connectors",
+        "wordClass": "conjunction"
+      },
+      {
+        "cyrillicApprox": "лена",
+        "devanagari": "लेना",
+        "en": "to take",
+        "example": {
+          "cyrillicApprox": "бходжан ке бад ях голи лена.",
+          "en": "Take this tablet after meals.",
+          "hi": "भोजन के बाद यह गोली लेना।",
+          "latinApprox": "bhojan ke baad yah golii lenaa.",
+          "ru": "Примите эту таблетку после еды."
+        },
+        "gender": null,
+        "id": "word:lena",
+        "inflection": null,
+        "latinApprox": "lenaa",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs",
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "брать и принимать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "маф киджие",
+        "devanagari": "माफ़ कीजिए",
+        "en": "excuse me and I am sorry",
+        "example": {
+          "cyrillicApprox": "маф киджие, кья ап ях пхир се ках сакте хэ?",
+          "en": "Excuse me, could you say that again?",
+          "hi": "माफ़ कीजिए, क्या आप यह फिर से कह सकते हैं?",
+          "latinApprox": "maaf kiijiye, kyaa aap yah phir se kah sakte hain?",
+          "ru": "Извините, не могли бы вы повторить это?"
+        },
+        "gender": null,
+        "id": "word:maaf-kiijiye",
+        "inflection": null,
+        "latinApprox": "maaf kiijiye",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "извините и простите",
+        "stratum": "perso-arabic",
+        "topic": "communication",
+        "wordClass": "expression"
+      },
+      {
+        "cyrillicApprox": "мадад",
+        "devanagari": "मदद",
+        "en": "help and assistance",
+        "example": {
+          "cyrillicApprox": "кья мэ апки мадад кар сакта ху?",
+          "en": "May I help you?",
+          "hi": "क्या मैं आपकी मदद कर सकता हूँ?",
+          "latinApprox": "kyaa main aapkii madad kar saktaa huun?",
+          "ru": "Могу ли я вам помочь?"
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:madad",
+        "inflection": {
+          "obliqueSingular": "मदद",
+          "pluralDirect": "मदद",
+          "pluralOblique": "मददों"
+        },
+        "latinApprox": "madad",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "помощь",
+        "stratum": "perso-arabic",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "матлаб",
+        "devanagari": "मतलब",
+        "en": "meaning and intention",
+        "example": {
+          "cyrillicApprox": "ис шабд ка матлаб кья хэ?",
+          "en": "What is the meaning of this word?",
+          "hi": "इस शब्द का मतलब क्या है?",
+          "latinApprox": "is shabd kaa matlab kyaa hai?",
+          "ru": "Что означает это слово?"
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:matlab",
+        "inflection": {
+          "obliqueSingular": "मतलब",
+          "pluralDirect": "मतलब",
+          "pluralOblique": "मतलबों"
+        },
+        "latinApprox": "matlab",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "смысл и значение",
+        "stratum": "perso-arabic",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "маусам",
+        "devanagari": "मौसम",
+        "en": "weather and season",
+        "example": {
+          "cyrillicApprox": "адж бахар ка маусам бахут сухавна хэ.",
+          "en": "Today the weather outside is very pleasant.",
+          "hi": "आज बाहर का मौसम बहुत सुहावना है।",
+          "latinApprox": "aaj baahar kaa mausam bahut suhaavanaa hai.",
+          "ru": "Сегодня на улице очень приятная погода."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:mausam",
+        "inflection": {
+          "obliqueSingular": "मौसम",
+          "pluralDirect": "मौसम",
+          "pluralOblique": "मौसमों"
+        },
+        "latinApprox": "mausam",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "погода и сезон",
+        "stratum": "perso-arabic",
+        "topic": "weather",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "милна",
+        "devanagari": "मिलना",
+        "en": "to meet and to be available",
+        "example": {
+          "cyrillicApprox": "кал мэ апне пуране митра се мила.",
+          "en": "Yesterday I met my old friend.",
+          "hi": "कल मैं अपने पुराने मित्र से मिला।",
+          "latinApprox": "kal main apne puraane mitra se milaa.",
+          "ru": "Вчера я встретился со своим старым другом."
+        },
+        "gender": null,
+        "id": "word:milna",
+        "inflection": null,
+        "latinApprox": "milnaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories",
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "встречаться и попадаться",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "нашта",
+        "devanagari": "नाश्ता",
+        "en": "breakfast",
+        "example": {
+          "cyrillicApprox": "нашта субах сат се нау бадже так милта хэ.",
+          "en": "Breakfast is served from seven to nine in the morning.",
+          "hi": "नाश्ता सुबह सात से नौ बजे तक मिलता है।",
+          "latinApprox": "naashtaa subah saat se nau baje tak miltaa hai.",
+          "ru": "Завтрак подают с семи до девяти утра."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:naashta",
+        "inflection": {
+          "obliqueSingular": "नाश्ते",
+          "pluralDirect": "नाश्ते",
+          "pluralOblique": "नाश्तों"
+        },
+        "latinApprox": "naashtaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "завтрак",
+        "stratum": "perso-arabic",
+        "topic": "food-drink",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ная",
+        "devanagari": "नया",
+        "en": "new",
+        "example": {
+          "cyrillicApprox": "мохалле ме эк ная кэфэ кхула хэ.",
+          "en": "A new café has opened in the neighbourhood.",
+          "hi": "मोहल्ले में एक नया कैफ़े खुला है।",
+          "latinApprox": "mohalle men ek nayaa kaife khulaa hai.",
+          "ru": "В районе открылось новое кафе."
+        },
+        "gender": null,
+        "id": "word:naya",
+        "inflection": null,
+        "latinApprox": "nayaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "новый",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "падна",
+        "devanagari": "पड़ना",
+        "en": "to have to (obligation)",
+        "example": {
+          "cyrillicApprox": "хаме дусри трен пакадни пади.",
+          "en": "We had to catch another train.",
+          "hi": "हमें दूसरी ट्रेन पकड़नी पड़ी।",
+          "latinApprox": "hamen duusrii tren pakadnii padii.",
+          "ru": "Нам пришлось сесть на другой поезд."
+        },
+        "gender": null,
+        "id": "word:padna",
+        "inflection": null,
+        "latinApprox": "padnaa",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "приходиться (долженствование)",
+        "stratum": "tadbhava",
+        "topic": "modals",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "пахунчна",
+        "devanagari": "पहुँचना",
+        "en": "to arrive and reach",
+        "example": {
+          "cyrillicApprox": "хам допахар так варанаси пахунченге.",
+          "en": "We will reach Varanasi by afternoon.",
+          "hi": "हम दोपहर तक वाराणसी पहुँचेंगे।",
+          "latinApprox": "ham dopahar tak vaaraanasii pahunchenge.",
+          "ru": "Мы доберёмся до Варанаси к полудню."
+        },
+        "gender": null,
+        "id": "word:pahunchna",
+        "inflection": null,
+        "latinApprox": "pahunchnaa",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nasalised-chandrabindu"
+        ],
+        "ru": "прибывать и добираться",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "пэр",
+        "devanagari": "पैर",
+        "en": "foot and leg",
+        "example": {
+          "cyrillicApprox": "зьяда чалне се пэр тхак гае.",
+          "en": "My feet got tired from walking a lot.",
+          "hi": "ज़्यादा चलने से पैर थक गए।",
+          "latinApprox": "zyaadaa chalne se pair thak gaye.",
+          "ru": "Ноги устали от долгой ходьбы."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:pair",
+        "inflection": {
+          "obliqueSingular": "पैर",
+          "pluralDirect": "पैर",
+          "pluralOblique": "पैरों"
+        },
+        "latinApprox": "pair",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "нога и стопа",
+        "stratum": "tadbhava",
+        "topic": "body",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "панкха",
+        "devanagari": "पंखा",
+        "en": "fan",
+        "example": {
+          "cyrillicApprox": "камре ка панкха нахи чал раха хэ.",
+          "en": "The room fan is not working.",
+          "hi": "कमरे का पंखा नहीं चल रहा है।",
+          "latinApprox": "kamre kaa pankhaa nahiin chal rahaa hai.",
+          "ru": "Вентилятор в комнате не работает."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:pankha",
+        "inflection": {
+          "obliqueSingular": "पंखे",
+          "pluralDirect": "पंखे",
+          "pluralOblique": "पंखों"
+        },
+        "latinApprox": "pankhaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated",
+          "nasalised-anusvara"
+        ],
+        "ru": "вентилятор",
+        "stratum": "tadbhava",
+        "topic": "accommodation",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пар",
+        "devanagari": "पर",
+        "en": "but and however",
+        "example": {
+          "cyrillicApprox": "мэ джана чахата тха, пар бариш а гаи.",
+          "en": "I wanted to go, but it started raining.",
+          "hi": "मैं जाना चाहता था, पर बारिश आ गई।",
+          "latinApprox": "main jaanaa chaahtaa thaa, par baarish aa gaii.",
+          "ru": "Я хотел пойти, но пошёл дождь."
+        },
+        "gender": null,
+        "id": "word:par-but",
+        "inflection": null,
+        "latinApprox": "par",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "но и однако",
+        "stratum": "tadbhava",
+        "topic": "connectors",
+        "wordClass": "conjunction"
+      },
+      {
+        "cyrillicApprox": "пар",
+        "devanagari": "पर",
+        "en": "wing and feather",
+        "example": {
+          "cyrillicApprox": "мор ке рангин пар бахут сундар хоте хэ.",
+          "en": "A peacock's colourful feathers are very beautiful.",
+          "hi": "मोर के रंगीन पर बहुत सुंदर होते हैं।",
+          "latinApprox": "mor ke rangiin par bahut sundar hote hain.",
+          "ru": "Разноцветные перья павлина очень красивы."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:par-wing",
+        "inflection": {
+          "obliqueSingular": "पर",
+          "pluralDirect": "पर",
+          "pluralOblique": "परों"
+        },
+        "latinApprox": "par",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "крыло и перо",
+        "stratum": "perso-arabic",
+        "topic": "nature",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пет",
+        "devanagari": "पेट",
+        "en": "stomach",
+        "example": {
+          "cyrillicApprox": "бахар ка кхана кхакар пет ме дард хуа.",
+          "en": "My stomach hurt after eating outside food.",
+          "hi": "बाहर का खाना खाकर पेट में दर्द हुआ।",
+          "latinApprox": "baahar kaa khaanaa khaakar pet men dard huaa.",
+          "ru": "Живот заболел после еды вне дома."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:pet",
+        "inflection": {
+          "obliqueSingular": "पेट",
+          "pluralDirect": "पेट",
+          "pluralOblique": "पेटों"
+        },
+        "latinApprox": "pet",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "живот и желудок",
+        "stratum": "tadbhava",
+        "topic": "body",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пхир се",
+        "devanagari": "फिर से",
+        "en": "again",
+        "example": {
+          "cyrillicApprox": "крипья пхир се болие.",
+          "en": "Please say that again.",
+          "hi": "कृपया फिर से बोलिए।",
+          "latinApprox": "kripyaa phir se boliye.",
+          "ru": "Пожалуйста, повторите ещё раз."
+        },
+        "gender": null,
+        "id": "word:phir-se",
+        "inflection": null,
+        "latinApprox": "phir se",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "снова и ещё раз",
+        "stratum": "tadbhava",
+        "topic": "communication",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "пичхла",
+        "devanagari": "पिछला",
+        "en": "last and previous",
+        "example": {
+          "cyrillicApprox": "пичхле махине мэ мумбаи ме тха.",
+          "en": "Last month I was in Mumbai.",
+          "hi": "पिछले महीने मैं मुंबई में था।",
+          "latinApprox": "pichhle mahiine main mumbaii men thaa.",
+          "ru": "В прошлом месяце я был в Мумбаи."
+        },
+        "gender": null,
+        "id": "word:pichhla",
+        "inflection": null,
+        "latinApprox": "pichhlaa",
+        "lessonIds": [
+          "lesson:a2-03-weekend-stories"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "прошлый и предыдущий",
+        "stratum": "tadbhava",
+        "topic": "time",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "плетформ",
+        "devanagari": "प्लेटफ़ॉर्म",
+        "en": "railway platform",
+        "example": {
+          "cyrillicApprox": "гади плетформ намбар чар пар аэги.",
+          "en": "The train will arrive at platform number four.",
+          "hi": "गाड़ी प्लेटफ़ॉर्म नंबर चार पर आएगी।",
+          "latinApprox": "gaadii pletform nambar chaar par aaegii.",
+          "ru": "Поезд прибудет на платформу номер четыре."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:platform",
+        "inflection": {
+          "obliqueSingular": "प्लेटफ़ॉर्म",
+          "pluralDirect": "प्लेटफ़ॉर्म",
+          "pluralOblique": "प्लेटफ़ॉर्मों"
+        },
+        "latinApprox": "pletform",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex",
+          "nukta"
+        ],
+        "ru": "железнодорожная платформа",
+        "stratum": "english-loan",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "пурана",
+        "devanagari": "पुराना",
+        "en": "old (things and long-standing)",
+        "example": {
+          "cyrillicApprox": "ях шахар ка сабсе пурана базар хэ.",
+          "en": "This is the oldest market in the city.",
+          "hi": "यह शहर का सबसे पुराना बाज़ार है।",
+          "latinApprox": "yah shahar kaa sabse puraanaa baazaar hai.",
+          "ru": "Это самый старый рынок в городе."
+        },
+        "gender": null,
+        "id": "word:puraana",
+        "inflection": null,
+        "latinApprox": "puraanaa",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "старый и давний",
+        "stratum": "tadbhava",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "саф",
+        "devanagari": "साफ़",
+        "en": "clean and clear",
+        "example": {
+          "cyrillicApprox": "крипья ях таулия бадал диджие, ях саф нахи хэ.",
+          "en": "Please change this towel, it is not clean.",
+          "hi": "कृपया यह तौलिया बदल दीजिए, यह साफ़ नहीं है।",
+          "latinApprox": "kripyaa yah tauliyaa badal diijiye, yah saaf nahiin hai.",
+          "ru": "Пожалуйста, замените это полотенце, оно не чистое."
+        },
+        "gender": null,
+        "id": "word:saaf",
+        "inflection": null,
+        "latinApprox": "saaf",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "чистый и ясный",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "сатх",
+        "devanagari": "साथ",
+        "en": "together and with",
+        "example": {
+          "cyrillicApprox": "айе, хам сатх бэтхте хэ.",
+          "en": "Come, let us sit together.",
+          "hi": "आइए, हम साथ बैठते हैं।",
+          "latinApprox": "aaiye, ham saath baithte hain.",
+          "ru": "Давайте сядем вместе."
+        },
+        "gender": null,
+        "id": "word:saath",
+        "inflection": null,
+        "latinApprox": "saath",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental",
+          "aspirated"
+        ],
+        "ru": "вместе",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "сафар",
+        "devanagari": "सफ़र",
+        "en": "journey and trip",
+        "example": {
+          "cyrillicApprox": "рат ка сафар арамдаяк тха.",
+          "en": "The night journey was comfortable.",
+          "hi": "रात का सफ़र आरामदायक था।",
+          "latinApprox": "raat kaa safar aaraamdaayak thaa.",
+          "ru": "Ночная поездка была комфортной."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:safar",
+        "inflection": {
+          "obliqueSingular": "सफ़र",
+          "pluralDirect": "सफ़र",
+          "pluralOblique": "सफ़रों"
+        },
+        "latinApprox": "safar",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "поездка и путешествие",
+        "stratum": "perso-arabic",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "сахи",
+        "devanagari": "सही",
+        "en": "correct and true",
+        "example": {
+          "cyrillicApprox": "кья мера вакья сахи хэ?",
+          "en": "Is my sentence correct?",
+          "hi": "क्या मेरा वाक्य सही है?",
+          "latinApprox": "kyaa meraa vaakya sahii hai?",
+          "ru": "Правильно ли моё предложение?"
+        },
+        "gender": null,
+        "id": "word:sahi",
+        "inflection": null,
+        "latinApprox": "sahii",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "правильный и верный",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "самаджхна",
+        "devanagari": "समझना",
+        "en": "to understand",
+        "example": {
+          "cyrillicApprox": "маф киджие, мэ пури бат нахи самджха.",
+          "en": "Excuse me, I did not understand everything.",
+          "hi": "माफ़ कीजिए, मैं पूरी बात नहीं समझा।",
+          "latinApprox": "maaf kiijiye, main puurii baat nahiin samjhaa.",
+          "ru": "Извините, я не всё понял."
+        },
+        "gender": null,
+        "id": "word:samajhna",
+        "inflection": null,
+        "latinApprox": "samajhnaa",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "aspirated"
+        ],
+        "ru": "понимать",
+        "stratum": "tadbhava",
+        "topic": "verbs",
+        "wordClass": "verb"
+      },
+      {
+        "cyrillicApprox": "сарди",
+        "devanagari": "सर्दी",
+        "en": "cold (illness) and winter",
+        "example": {
+          "cyrillicApprox": "муджхе халки сарди лаг гаи хэ.",
+          "en": "I have caught a mild cold.",
+          "hi": "मुझे हल्की सर्दी लग गई है।",
+          "latinApprox": "mujhe halkii sardii lag gaii hai.",
+          "ru": "Я немного простудился."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:sardi",
+        "inflection": {
+          "obliqueSingular": "सर्दी",
+          "pluralDirect": "सर्दियाँ",
+          "pluralOblique": "सर्दियों"
+        },
+        "latinApprox": "sardii",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "простуда и холод",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "савал",
+        "devanagari": "सवाल",
+        "en": "question",
+        "example": {
+          "cyrillicApprox": "мера эк чхота са савал хэ.",
+          "en": "I have one small question.",
+          "hi": "मेरा एक छोटा सा सवाल है।",
+          "latinApprox": "meraa ek chhotaa saa savaal hai.",
+          "ru": "У меня есть один небольшой вопрос."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:savaal",
+        "inflection": {
+          "obliqueSingular": "सवाल",
+          "pluralDirect": "सवाल",
+          "pluralOblique": "सवालों"
+        },
+        "latinApprox": "savaal",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "вопрос",
+        "stratum": "perso-arabic",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "шаяд",
+        "devanagari": "शायद",
+        "en": "maybe and perhaps",
+        "example": {
+          "cyrillicApprox": "шаяд шам так бариш рук джаэ.",
+          "en": "Maybe the rain will stop by evening.",
+          "hi": "शायद शाम तक बारिश रुक जाए।",
+          "latinApprox": "shaayad shaam tak baarish ruk jaaye.",
+          "ru": "Возможно, к вечеру дождь прекратится."
+        },
+        "gender": null,
+        "id": "word:shaayad",
+        "inflection": null,
+        "latinApprox": "shaayad",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "возможно и может быть",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "шабд",
+        "devanagari": "शब्द",
+        "en": "word",
+        "example": {
+          "cyrillicApprox": "ях ная шабд апни копи ме ликх лиджие.",
+          "en": "Write this new word in your notebook.",
+          "hi": "यह नया शब्द अपनी कॉपी में लिख लीजिए।",
+          "latinApprox": "yah nayaa shabd apnii kopii men likh liijiye.",
+          "ru": "Запишите это новое слово в свою тетрадь."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:shabd",
+        "inflection": {
+          "obliqueSingular": "शब्द",
+          "pluralDirect": "शब्द",
+          "pluralOblique": "शब्दों"
+        },
+        "latinApprox": "shabd",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "слово",
+        "stratum": "tatsama",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "сир",
+        "devanagari": "सिर",
+        "en": "head",
+        "example": {
+          "cyrillicApprox": "сир ме чаккар а раха хэ.",
+          "en": "My head feels dizzy.",
+          "hi": "सिर में चक्कर आ रहा है।",
+          "latinApprox": "sir men chakkar aa rahaa hai.",
+          "ru": "У меня кружится голова."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:sir",
+        "inflection": {
+          "obliqueSingular": "सिर",
+          "pluralDirect": "सिर",
+          "pluralOblique": "सिरों"
+        },
+        "latinApprox": "sir",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "голова",
+        "stratum": "tadbhava",
+        "topic": "body",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "сона",
+        "devanagari": "सोना",
+        "en": "gold",
+        "example": {
+          "cyrillicApprox": "кимати саман джэсе сона локар ме ракхие.",
+          "en": "Keep valuables such as gold in the locker.",
+          "hi": "कीमती सामान जैसे सोना लॉकर में रखिए।",
+          "latinApprox": "kiimatii saamaan jaise sonaa lokar men rakhiye.",
+          "ru": "Храните ценные вещи, такие как золото, в сейфе."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:sona-gold",
+        "inflection": {
+          "obliqueSingular": "सोने",
+          "pluralDirect": "सोने",
+          "pluralOblique": "सोनों"
+        },
+        "latinApprox": "sonaa",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "золото",
+        "stratum": "tadbhava",
+        "topic": "valuables",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "стешан",
+        "devanagari": "स्टेशन",
+        "en": "station",
+        "example": {
+          "cyrillicApprox": "хам самай пар стешан пахунч гае.",
+          "en": "We reached the station on time.",
+          "hi": "हम समय पर स्टेशन पहुँच गए।",
+          "latinApprox": "ham samay par steshan pahunch gaye.",
+          "ru": "Мы прибыли на станцию вовремя."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:station",
+        "inflection": {
+          "obliqueSingular": "स्टेशन",
+          "pluralDirect": "स्टेशन",
+          "pluralOblique": "स्टेशनों"
+        },
+        "latinApprox": "steshan",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "станция и вокзал",
+        "stratum": "english-loan",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "табият",
+        "devanagari": "तबीयत",
+        "en": "health condition and well-being",
+        "example": {
+          "cyrillicApprox": "адж апки табият кэси хэ?",
+          "en": "How are you feeling today?",
+          "hi": "आज आपकी तबीयत कैसी है?",
+          "latinApprox": "aaj aapkii tabiyat kaisii hai?",
+          "ru": "Как ваше самочувствие сегодня?"
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:tabiyat",
+        "inflection": {
+          "obliqueSingular": "तबीयत",
+          "pluralDirect": "तबीयत",
+          "pluralOblique": "तबीयतों"
+        },
+        "latinApprox": "tabiyat",
+        "lessonIds": [
+          "lesson:a2-02-practical-health-needs"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "самочувствие",
+        "stratum": "perso-arabic",
+        "topic": "health",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "тэяр",
+        "devanagari": "तैयार",
+        "en": "ready",
+        "example": {
+          "cyrillicApprox": "кья ап никалне ке лие тэяр хэ?",
+          "en": "Are you ready to leave?",
+          "hi": "क्या आप निकलने के लिए तैयार हैं?",
+          "latinApprox": "kyaa aap nikalne ke liye taiyaar hain?",
+          "ru": "Вы готовы выходить?"
+        },
+        "gender": null,
+        "id": "word:taiyaar",
+        "inflection": null,
+        "latinApprox": "taiyaar",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "готовый",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adjective"
+      },
+      {
+        "cyrillicApprox": "так",
+        "devanagari": "तक",
+        "en": "until and up to",
+        "example": {
+          "cyrillicApprox": "ях бас шахар ке кендра так джати хэ.",
+          "en": "This bus goes up to the city center.",
+          "hi": "यह बस शहर के केंद्र तक जाती है।",
+          "latinApprox": "yah bas shahar ke kendra tak jaatii hai.",
+          "ru": "Этот автобус идёт до центра города."
+        },
+        "gender": null,
+        "id": "word:tak",
+        "inflection": null,
+        "latinApprox": "tak",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "до",
+        "stratum": "tadbhava",
+        "topic": "postpositions",
+        "wordClass": "postposition"
+      },
+      {
+        "cyrillicApprox": "тикат",
+        "devanagari": "टिकट",
+        "en": "ticket",
+        "example": {
+          "cyrillicApprox": "крипья апна тикат дикхайе.",
+          "en": "Please show your ticket.",
+          "hi": "कृपया अपना टिकट दिखाइए।",
+          "latinApprox": "kripyaa apnaa tikat dikhaaiye.",
+          "ru": "Пожалуйста, покажите ваш билет."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:ticket",
+        "inflection": {
+          "obliqueSingular": "टिकट",
+          "pluralDirect": "टिकट",
+          "pluralOblique": "टिकटों"
+        },
+        "latinApprox": "tikat",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "билет",
+        "stratum": "english-loan",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "трен",
+        "devanagari": "ट्रेन",
+        "en": "train",
+        "example": {
+          "cyrillicApprox": "джайпур ки трен атх бадже чхутеги.",
+          "en": "The train for Jaipur will depart at eight o'clock.",
+          "hi": "जयपुर की ट्रेन आठ बजे छूटेगी।",
+          "latinApprox": "jaypur kii tren aath baje chhuutegii.",
+          "ru": "Поезд в Джайпур отправится в восемь часов."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:train",
+        "inflection": {
+          "obliqueSingular": "ट्रेन",
+          "pluralDirect": "ट्रेनें",
+          "pluralOblique": "ट्रेनों"
+        },
+        "latinApprox": "tren",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "retroflex"
+        ],
+        "ru": "поезд",
+        "stratum": "english-loan",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "вичар",
+        "devanagari": "विचार",
+        "en": "thought and opinion",
+        "example": {
+          "cyrillicApprox": "мере вичар се хаме абхьяс карна чахие.",
+          "en": "In my opinion, we should practise.",
+          "hi": "मेरे विचार से हमें अभ्यास करना चाहिए।",
+          "latinApprox": "mere vichaar se hamen abhyaas karnaa chaahiye.",
+          "ru": "По моему мнению, нам стоит практиковаться."
+        },
+        "gender": "पुल्लिंग",
+        "id": "word:vichaar",
+        "inflection": {
+          "obliqueSingular": "विचार",
+          "pluralDirect": "विचार",
+          "pluralOblique": "विचारों"
+        },
+        "latinApprox": "vichaar",
+        "lessonIds": [
+          "lesson:a2-06-conversation-repair"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "unaspirated"
+        ],
+        "ru": "мнение и мысль",
+        "stratum": "tatsama",
+        "topic": "communication",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "ятра",
+        "devanagari": "यात्रा",
+        "en": "travel and tour",
+        "example": {
+          "cyrillicApprox": "апки ятра шубх хо.",
+          "en": "May your journey be pleasant.",
+          "hi": "आपकी यात्रा शुभ हो।",
+          "latinApprox": "aapkii yaatraa shubh ho.",
+          "ru": "Счастливого пути."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:yatra",
+        "inflection": {
+          "obliqueSingular": "यात्रा",
+          "pluralDirect": "यात्राएँ",
+          "pluralOblique": "यात्राओं"
+        },
+        "latinApprox": "yaatraa",
+        "lessonIds": [
+          "lesson:a2-01-travel-train-tickets"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "dental"
+        ],
+        "ru": "путешествие",
+        "stratum": "tatsama",
+        "topic": "travel",
+        "wordClass": "noun"
+      },
+      {
+        "cyrillicApprox": "зарур",
+        "devanagari": "ज़रूर",
+        "en": "definitely and certainly",
+        "example": {
+          "cyrillicApprox": "мэ шанивар ко зарур ауга.",
+          "en": "I will definitely come on Saturday.",
+          "hi": "मैं शनिवार को ज़रूर आऊँगा।",
+          "latinApprox": "main shanivaar ko zaruur aauungaa.",
+          "ru": "Я обязательно приду в субботу."
+        },
+        "gender": null,
+        "id": "word:zaroor",
+        "inflection": null,
+        "latinApprox": "zaruur",
+        "lessonIds": [
+          "lesson:a2-04-invitations-and-plans"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta"
+        ],
+        "ru": "обязательно и непременно",
+        "stratum": "perso-arabic",
+        "topic": "qualities",
+        "wordClass": "adverb"
+      },
+      {
+        "cyrillicApprox": "зарурат",
+        "devanagari": "ज़रूरत",
+        "en": "need and requirement",
+        "example": {
+          "cyrillicApprox": "киси бхи мадад ки зарурат хо то батайе.",
+          "en": "Let us know if you need any help.",
+          "hi": "किसी भी मदद की ज़रूरत हो तो बताइए।",
+          "latinApprox": "kisii bhii madad kii zaruurat ho to bataaiye.",
+          "ru": "Если понадобится какая-либо помощь, сообщите."
+        },
+        "gender": "स्त्रीलिंग",
+        "id": "word:zaruurat",
+        "inflection": {
+          "obliqueSingular": "ज़रूरत",
+          "pluralDirect": "ज़रूरतें",
+          "pluralOblique": "ज़रूरतों"
+        },
+        "latinApprox": "zaruurat",
+        "lessonIds": [
+          "lesson:a2-05-hotel-stay"
+        ],
+        "level": "A2",
+        "phonologyTags": [
+          "nukta",
+          "dental"
+        ],
+        "ru": "необходимость и нужда",
+        "stratum": "perso-arabic",
+        "topic": "needs",
+        "wordClass": "noun"
+      }
+    ]
+  },
+  "version": 1
+}

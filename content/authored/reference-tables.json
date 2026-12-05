@@ -1,0 +1,881 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "id": "table:devanagari-script",
+      "level": "A1",
+      "title": {
+        "hi": "देवनागरी लिपि और उच्चारण तालिका",
+        "en": "Devanagari vowels, matras, consonants, and conjuncts",
+        "ru": "Таблица деванагари: гласные, матра, согласные и лигатуры"
+      },
+      "summary": {
+        "en": "Devanagari is an abugida: each consonant carries an inherent short 'a' unless replaced by a vowel matra or cancelled by a virama (्).",
+        "ru": "Деванагари — слоговое письмо: каждый согласный содержит краткий гласный «а», если его не заменяет знак гласного (матра) или не снимает вирама (्)."
+      },
+      "sections": [
+        {
+          "id": "vowels-and-matras",
+          "heading": {
+            "en": "Vowels and dependent matras",
+            "ru": "Гласные и зависимые знаки (матра)"
+          },
+          "columns": [
+            {
+              "en": "Independent",
+              "ru": "Отдельная"
+            },
+            {
+              "en": "Matra on क",
+              "ru": "Матра на क"
+            },
+            {
+              "en": "Latin approx.",
+              "ru": "Лат. прибл."
+            },
+            {
+              "en": "Cyrillic approx.",
+              "ru": "Кир. прибл."
+            },
+            {
+              "en": "Example",
+              "ru": "Пример"
+            }
+          ],
+          "rows": [
+            [
+              "अ",
+              "क (inherent a)",
+              "a",
+              "а",
+              "अब (ab) — now / сейчас"
+            ],
+            [
+              "आ",
+              "का",
+              "aa",
+              "а (долгое)",
+              "आम (aam) — mango / манго"
+            ],
+            [
+              "इ",
+              "कि",
+              "i",
+              "и (краткое)",
+              "किताब (kitaab) — book / книга"
+            ],
+            [
+              "ई",
+              "की",
+              "ii",
+              "и (долгое)",
+              "चीनी (chiinii) — sugar / сахар"
+            ],
+            [
+              "उ",
+              "कु",
+              "u",
+              "у (краткое)",
+              "सुबह (subah) — morning / утро"
+            ],
+            [
+              "ऊ",
+              "कू",
+              "uu",
+              "у (долгое)",
+              "दूध (duudh) — milk / молоко"
+            ],
+            [
+              "ऋ",
+              "कृ",
+              "ri",
+              "ри",
+              "कृपया (kripyaa) — please / пожалуйста"
+            ],
+            [
+              "ए",
+              "के",
+              "e",
+              "э",
+              "एक (ek) — one / один"
+            ],
+            [
+              "ऐ",
+              "कै",
+              "ai",
+              "э (открытое)",
+              "मैं (main) — I / я"
+            ],
+            [
+              "ओ",
+              "को",
+              "o",
+              "о",
+              "रोटी (rotii) — flatbread / лепёшка"
+            ],
+            [
+              "औ",
+              "कौ",
+              "au",
+              "о / ау",
+              "और (aur) — and / и"
+            ]
+          ]
+        },
+        {
+          "id": "consonant-contrasts",
+          "heading": {
+            "en": "Core stop contrasts (unaspirated vs aspirated, dental vs retroflex)",
+            "ru": "Ключевые контрасты согласных (придыхание и зубные против ретрофлексных)"
+          },
+          "columns": [
+            {
+              "en": "Articulation",
+              "ru": "Ряд"
+            },
+            {
+              "en": "Voiceless unasp.",
+              "ru": "Глухой непридых."
+            },
+            {
+              "en": "Voiceless asp.",
+              "ru": "Глухой придых."
+            },
+            {
+              "en": "Voiced unasp.",
+              "ru": "Звонкий непридых."
+            },
+            {
+              "en": "Voiced asp.",
+              "ru": "Звонкий придых."
+            },
+            {
+              "en": "Nasal",
+              "ru": "Носовой"
+            }
+          ],
+          "rows": [
+            [
+              "Velar (गले से)",
+              "क (ka)",
+              "ख (kha)",
+              "ग (ga)",
+              "घ (gha)",
+              "ङ (nga)"
+            ],
+            [
+              "Palatal (तालु से)",
+              "च (cha)",
+              "छ (chha)",
+              "ज (ja)",
+              "झ (jha)",
+              "ञ (nya)"
+            ],
+            [
+              "Retroflex (मूर्धन्य)",
+              "ट (ta)",
+              "ठ (tha)",
+              "ड / ड़ (da / ra)",
+              "ढ / ढ़ (dha / rha)",
+              "ण (na)"
+            ],
+            [
+              "Dental (दंत्य)",
+              "त (ta)",
+              "थ (tha)",
+              "द (da)",
+              "ध (dha)",
+              "न (na)"
+            ],
+            [
+              "Labial (ओष्ठ्य)",
+              "प (pa)",
+              "फ (pha)",
+              "ब (ba)",
+              "भ (bha)",
+              "म (ma)"
+            ]
+          ]
+        },
+        {
+          "id": "nukta-nasal-conjuncts",
+          "heading": {
+            "en": "Nasalisation, nukta consonants, and common conjuncts",
+            "ru": "Назализация, согласные с нуктой и частые лигатуры"
+          },
+          "columns": [
+            {
+              "en": "Form",
+              "ru": "Знак"
+            },
+            {
+              "en": "Role",
+              "ru": "Роль"
+            },
+            {
+              "en": "Example",
+              "ru": "Пример"
+            }
+          ],
+          "rows": [
+            [
+              "ँ (चंद्रबिंदु)",
+              "True vowel nasalisation / назализация гласного",
+              "हाँ (haan), आँख (aankh), दाएँ (daayen)"
+            ],
+            [
+              "ं (अनुस्वार)",
+              "Nasal vowel or homorganic nasal / носовой призвук",
+              "मैं (main), हिंदी (hindii), ठंडा (thandaa)"
+            ],
+            [
+              "क़ ख़ ग़ ज़ फ़ ड़ ढ़",
+              "Nukta letters (loan and flapped sounds) / звуки с нуктой",
+              "साफ़ (saaf), बाज़ार (baazaar), सड़क (sadak), पढ़ना (padhnaa)"
+            ],
+            [
+              "क्ष त्र ज्ञ श्र",
+              "Common conjuncts / частые лигатуры",
+              "कक्षा (kakshaa), यात्रा (yaatraa), विज्ञान (vigyaan), श्री (shrii)"
+            ],
+            [
+              "स्त श्व द्ध क्य प्य",
+              "Half-consonant clusters / полусогласные сочетания",
+              "नमस्ते (namaste), क्या (kyaa), कृपया (kripyaa)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table:noun-inflection",
+      "level": "A1",
+      "title": {
+        "hi": "संज्ञा: लिंग, वचन और तिर्यक रूप",
+        "en": "Noun gender, direct, and oblique singular/plural endings",
+        "ru": "Существительные: род, число и прямая или косвенная форма"
+      },
+      "summary": {
+        "en": "Nouns inflect for direct (subject or unmarked object) vs oblique (before a postposition like में, पर, से, को, का).",
+        "ru": "Существительные имеют прямой падеж (подлежащее или дополнение без послелога) и косвенный падеж (перед любым послелогом)."
+      },
+      "sections": [
+        {
+          "id": "noun-paradigms",
+          "heading": {
+            "en": "Four foundational declension classes",
+            "ru": "Четыре базовых типа склонения"
+          },
+          "columns": [
+            {
+              "en": "Class",
+              "ru": "Тип"
+            },
+            {
+              "en": "Direct sg.",
+              "ru": "Прям. ед. ч."
+            },
+            {
+              "en": "Oblique sg.",
+              "ru": "Косв. ед. ч."
+            },
+            {
+              "en": "Direct pl.",
+              "ru": "Прям. мн. ч."
+            },
+            {
+              "en": "Oblique pl.",
+              "ru": "Косв. мн. ч."
+            }
+          ],
+          "rows": [
+            [
+              "Marked masc. (-आ)",
+              "कमरा (room)",
+              "कमरे (में)",
+              "कमरे",
+              "कमरों (में)"
+            ],
+            [
+              "Unmarked masc. (incl. पिता)",
+              "घर / पिता",
+              "घर / पिता (में)",
+              "घर / पिता",
+              "घरों / पिताओं (में)"
+            ],
+            [
+              "Marked fem. (-ई)",
+              "रोटी / बेटी",
+              "रोटी / बेटी (में)",
+              "रोटियाँ / बेटियाँ",
+              "रोटियों / बेटियों (में)"
+            ],
+            [
+              "Unmarked fem. (cons. or -आ)",
+              "किताब / भाषा",
+              "किताब / भाषा (में)",
+              "किताबें / भाषाएँ",
+              "किताबों / भाषाओं (में)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table:postpositions",
+      "level": "A1",
+      "title": {
+        "hi": "प्रमुख सरल और संयुक्त परसर्ग",
+        "en": "Core simple and compound postpositions",
+        "ru": "Основные простые и сложные послелоги"
+      },
+      "summary": {
+        "en": "Every postposition triggers the oblique case on the preceding noun phrase.",
+        "ru": "Любой послелог требует постановки предшествующей именной группы в косвенный падеж."
+      },
+      "sections": [
+        {
+          "id": "simple-postpositions",
+          "heading": {
+            "en": "Simple postpositions",
+            "ru": "Простые послелоги"
+          },
+          "columns": [
+            {
+              "en": "Postposition",
+              "ru": "Послелог"
+            },
+            {
+              "en": "Meaning (EN)",
+              "ru": "Значение (EN)"
+            },
+            {
+              "en": "Meaning (RU)",
+              "ru": "Значение (RU)"
+            },
+            {
+              "en": "Example",
+              "ru": "Пример"
+            }
+          ],
+          "rows": [
+            [
+              "में",
+              "in, inside",
+              "в, внутри",
+              "कमरे में (in the room)"
+            ],
+            [
+              "पर",
+              "on, at",
+              "на, у",
+              "मेज़ पर (on the table)"
+            ],
+            [
+              "से",
+              "from, by, with, than, since",
+              "из, от, с, чем",
+              "दिल्ली से (from Delhi)"
+            ],
+            [
+              "को",
+              "to, for, dative/specific object",
+              "к, для, кому-чему",
+              "दोस्त को (to a friend)"
+            ],
+            [
+              "तक",
+              "until, up to, by",
+              "до, вплоть до",
+              "शाम तक (by evening)"
+            ],
+            [
+              "ने",
+              "ergative subject (perfective transitive)",
+              "показатель деятеля при ने",
+              "मैंने देखा (I saw)"
+            ],
+            [
+              "का / के / की",
+              "of (possessive, agrees with possessed)",
+              "притяжательный (чьё)",
+              "रोहन की किताब (Rohan's book)"
+            ]
+          ]
+        },
+        {
+          "id": "compound-postpositions",
+          "heading": {
+            "en": "Compound postpositions",
+            "ru": "Сложные послелоги"
+          },
+          "columns": [
+            {
+              "en": "Postposition",
+              "ru": "Послелог"
+            },
+            {
+              "en": "Meaning (EN)",
+              "ru": "Значение (EN)"
+            },
+            {
+              "en": "Meaning (RU)",
+              "ru": "Значение (RU)"
+            },
+            {
+              "en": "Example",
+              "ru": "Пример"
+            }
+          ],
+          "rows": [
+            [
+              "के पास",
+              "near, in possession of",
+              "рядом с, у (обладание)",
+              "स्टेशन के पास / मेरे पास"
+            ],
+            [
+              "के सामने",
+              "in front of, across from",
+              "напротив, перед",
+              "पार्क के सामने"
+            ],
+            [
+              "के लिए",
+              "for",
+              "для",
+              "भाई के लिए"
+            ],
+            [
+              "के बाद",
+              "after",
+              "после",
+              "क्लास के बाद"
+            ],
+            [
+              "के बिना",
+              "without",
+              "без",
+              "चीनी के बिना"
+            ],
+            [
+              "के साथ",
+              "with, together with",
+              "вместе с",
+              "दोस्त के साथ"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table:pronouns-and-honourifics",
+      "level": "A1",
+      "title": {
+        "hi": "सर्वनाम और आदर-स्तर (तू / तुम / आप)",
+        "en": "Personal, demonstrative, interrogative pronouns, and तू / तुम / आप endings",
+        "ru": "Местоимения и уровни вежливости (तू / तुम / आप)"
+      },
+      "summary": {
+        "en": "Learn how pronouns merge with को, ने, and possessives, and how verb endings align with तू, तुम, and आप.",
+        "ru": "Слияния местоимений с को, ने и притяжательными формами, а также глагольные окончания при तू, तुम и आप."
+      },
+      "sections": [
+        {
+          "id": "pronoun-matrix",
+          "heading": {
+            "en": "Pronoun case forms",
+            "ru": "Падежные формы местоимений"
+          },
+          "columns": [
+            {
+              "en": "Direct",
+              "ru": "Прямой"
+            },
+            {
+              "en": "Oblique (+में/से)",
+              "ru": "Косвенный (+में/से)"
+            },
+            {
+              "en": "+ को (Dative)",
+              "ru": "+ को (Дательный)"
+            },
+            {
+              "en": "+ ने (Ergative)",
+              "ru": "+ ने (Эргатив)"
+            },
+            {
+              "en": "Possessive",
+              "ru": "Притяжательный"
+            }
+          ],
+          "rows": [
+            [
+              "मैं (I / я)",
+              "मुझ",
+              "मुझे / मुझको",
+              "मैंने",
+              "मेरा / मेरे / मेरी"
+            ],
+            [
+              "तू (you intimate / ты инт.)",
+              "तुझ",
+              "तुझे / तुझको",
+              "तूने",
+              "तेरा / तेरे / तेरी"
+            ],
+            [
+              "तुम (you familiar / ты)",
+              "तुम",
+              "तुम्हें / तुमको",
+              "तुमने",
+              "तुम्हारा / तुम्हारे / तुम्हारी"
+            ],
+            [
+              "आप (you polite / вы)",
+              "आप",
+              "आपको",
+              "आपने",
+              "आपका / आपके / आपकी"
+            ],
+            [
+              "हम (we / мы)",
+              "हम",
+              "हमें / हमको",
+              "हमने",
+              "हमारा / हमारे / हमारी"
+            ],
+            [
+              "यह (this, he/she / это, он/она)",
+              "इस (sg.) / इन (pl.)",
+              "इसे / इनको",
+              "इसने / इन्होंने",
+              "इसका / इनका"
+            ],
+            [
+              "वह (that, he/she / то, он/она)",
+              "उस (sg.) / उन (pl.)",
+              "उसे / उनको",
+              "उसने / उन्होंने",
+              "उसका / उनका"
+            ],
+            [
+              "कौन / क्या (who/what)",
+              "किस (sg.) / किन (pl.)",
+              "किसे / किनको",
+              "किसने / किन्होंने",
+              "किसका / किनका"
+            ]
+          ]
+        },
+        {
+          "id": "register-verbs",
+          "heading": {
+            "en": "Verb endings across तू / तुम / आप",
+            "ru": "Глагольные формы для तू / तुम / आप"
+          },
+          "columns": [
+            {
+              "en": "Pronoun",
+              "ru": "Местоимение"
+            },
+            {
+              "en": "Present copula",
+              "ru": "Связка наст. вр."
+            },
+            {
+              "en": "Imperative",
+              "ru": "Повеление"
+            },
+            {
+              "en": "Subjunctive / Future",
+              "ru": "Сосл. / Будущее"
+            }
+          ],
+          "rows": [
+            [
+              "तू (intimate)",
+              "है",
+              "बोल / जा / कर",
+              "बोले / बोलेगा-गी"
+            ],
+            [
+              "तुम (familiar)",
+              "हो",
+              "बोलो / जाओ / करो",
+              "बोलो / बोलोगे-गी"
+            ],
+            [
+              "आप (polite)",
+              "हैं",
+              "बोलिए / जाइए / कीजिए",
+              "बोलें / बोलेंगे-गी"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table:verb-tenses-and-alignment",
+      "level": "A2",
+      "title": {
+        "hi": "काल, पक्ष और ने-प्रयोग तालिका",
+        "en": "Habitual, progressive, past, ergative ने, future, subjunctive, and polite imperatives",
+        "ru": "Времена глагола, вид, эргатив с ने, будущее и императив"
+      },
+      "summary": {
+        "en": "Core A1 and A2 verb paradigms using पढ़ना (to study/read, transitive) and जाना (to go, intransitive).",
+        "ru": "Базовые парадигмы A1 и A2 на примере переходного पढ़ना (читать) и непереходного जाना (идти)."
+      },
+      "sections": [
+        {
+          "id": "tense-aspect-overview",
+          "heading": {
+            "en": "Core tense and aspect matrix",
+            "ru": "Матрица времён и видов"
+          },
+          "columns": [
+            {
+              "en": "Frame",
+              "ru": "Форма"
+            },
+            {
+              "en": "Pattern",
+              "ru": "Схема"
+            },
+            {
+              "en": "Example",
+              "ru": "Пример"
+            }
+          ],
+          "rows": [
+            [
+              "Present copula होना",
+              "हूँ / है / हो / हैं",
+              "मैं ठीक हूँ। आप कैसे हैं?"
+            ],
+            [
+              "Past copula होना",
+              "था / थी / थे / थीं",
+              "कल छुट्टी थी। हम घर पर थे।"
+            ],
+            [
+              "Imperfective habitual",
+              "stem + ता/ती/ते + होना",
+              "वह रोज़ सुबह चाय पीती है।"
+            ],
+            [
+              "Progressive",
+              "stem + रहा/रही/रहे + होना",
+              "ट्रेन अभी आ रही है।"
+            ],
+            [
+              "Intransitive simple past",
+              "subject + past stem (no ने)",
+              "मैं बाज़ार गया / गई।"
+            ],
+            [
+              "Transitive ergative past",
+              "subject+ने + object + past stem",
+              "मैंने किताब पढ़ी। (agrees with किताब)"
+            ],
+            [
+              "Future",
+              "subjunctive + गा/गी/गे",
+              "हम कल सात बजे मिलेंगे।"
+            ],
+            [
+              "Subjunctive",
+              "stem + ऊँ / ए / ओ / एँ",
+              "क्या हम साथ चलें?"
+            ],
+            [
+              "Polite imperative",
+              "stem + इए (irregular -जिए)",
+              "कृपया यहाँ बैठिए और पानी पीजिए।"
+            ]
+          ]
+        },
+        {
+          "id": "irregular-verbs",
+          "heading": {
+            "en": "Essential irregular past and imperative forms",
+            "ru": "Основные нерегулярные формы прошедшего времени и императива"
+          },
+          "columns": [
+            {
+              "en": "Infinitive",
+              "ru": "Инфинитив"
+            },
+            {
+              "en": "Past (m.sg / f.sg / m.pl)",
+              "ru": "Прош. вр."
+            },
+            {
+              "en": "Polite imperative (आप)",
+              "ru": "Вежл. императив"
+            }
+          ],
+          "rows": [
+            [
+              "जाना (to go)",
+              "गया / गई / गए",
+              "जाइए"
+            ],
+            [
+              "करना (to do)",
+              "किया / की / किए",
+              "कीजिए / करिए"
+            ],
+            [
+              "देना (to give)",
+              "दिया / दी / दिए",
+              "दीजिए"
+            ],
+            [
+              "लेना (to take)",
+              "लिया / ली / लिए",
+              "लीजिए"
+            ],
+            [
+              "पीना (to drink)",
+              "पिया / पी / पिए",
+              "पीजिए"
+            ],
+            [
+              "होना (to be/happen)",
+              "हुआ / हुई / हुए",
+              "होइए"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "table:numbers-and-time",
+      "level": "A1",
+      "title": {
+        "hi": "संख्याएँ और समय तालिका",
+        "en": "Numbers 0 to 100 basics and Hindi clock time",
+        "ru": "Числительные от 0 до 100 и время на часах"
+      },
+      "summary": {
+        "en": "Essential numbers for prices, dates, and platforms alongside clock-time fractions.",
+        "ru": "Ключевые числа для цен, дат и платформ, а также дробные обозначения времени на часах."
+      },
+      "sections": [
+        {
+          "id": "core-numbers",
+          "heading": {
+            "en": "Numbers 0–20 and tens 30–100",
+            "ru": "Числа 0–20 и десятки 30–100"
+          },
+          "columns": [
+            {
+              "en": "Digit",
+              "ru": "Цифра"
+            },
+            {
+              "en": "Devanagari",
+              "ru": "Деванагари"
+            },
+            {
+              "en": "Approx.",
+              "ru": "Произношение"
+            }
+          ],
+          "rows": [
+            [
+              "0 / 1 / 2 / 3",
+              "शून्य / एक / दो / तीन",
+              "shuunya / ek / do / tiin"
+            ],
+            [
+              "4 / 5 / 6 / 7",
+              "चार / पाँच / छह / सात",
+              "chaar / paanch / chhah / saat"
+            ],
+            [
+              "8 / 9 / 10",
+              "आठ / नौ / दस",
+              "aath / nau / das"
+            ],
+            [
+              "11 / 12 / 15 / 20",
+              "ग्यारह / बारह / पंद्रह / बीस",
+              "gyaarah / baarah / pandrah / biis"
+            ],
+            [
+              "30 / 40 / 50",
+              "तीस / चालीस / पचास",
+              "tiis / chaaliis / pachaas"
+            ],
+            [
+              "60 / 70 / 80 / 90 / 100",
+              "साठ / सत्तर / अस्सी / नब्बे / सौ",
+              "saath / sattar / assii / nabbe / sau"
+            ]
+          ]
+        },
+        {
+          "id": "clock-time",
+          "heading": {
+            "en": "Clock time patterns",
+            "ru": "Модели времени на часах"
+          },
+          "columns": [
+            {
+              "en": "Time",
+              "ru": "Время"
+            },
+            {
+              "en": "Hindi",
+              "ru": "Хинди"
+            },
+            {
+              "en": "Literal cue",
+              "ru": "Подсказка"
+            }
+          ],
+          "rows": [
+            [
+              "1:00",
+              "एक बजा है",
+              "singular बजा है"
+            ],
+            [
+              "2:00",
+              "दो बजे हैं",
+              "plural बजे हैं"
+            ],
+            [
+              "1:30",
+              "डेढ़ बजे",
+              "special form डेढ़ (1.5)"
+            ],
+            [
+              "2:30",
+              "ढाई बजे",
+              "special form ढाई (2.5)"
+            ],
+            [
+              "3:30",
+              "साढ़े तीन बजे",
+              "साढ़े + hour (3.5+)"
+            ],
+            [
+              "2:15",
+              "सवा दो बजे",
+              "सवा = +15 minutes"
+            ],
+            [
+              "2:45",
+              "पौने तीन बजे",
+              "पौने = 15 min before next hour"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": ".test-build",
+    "rootDir": "src",
+    "allowImportingTsExtensions": false
+  },
+  "include": [
+    "src/levels.ts",
+    "src/text.ts",
+    "src/preferences.ts",
+    "src/speech.ts",
+    "src/data.ts",
+    "src/curriculum.ts",
+    "src/grammarAtlas.ts",
+    "src/relations.ts",
+    "src/skills.ts",
+    "src/notebook.ts",
+    "src/flashcards.ts",
+    "src/academy.ts",
+    "src/progress.ts",
+    "src/dictionary.ts"
+  ]
+}

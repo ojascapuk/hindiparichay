@@ -1,0 +1,1815 @@
+{
+  "version": 1,
+  "rootId": "grammar:system-hindi",
+  "nodes": [
+    {
+      "id": "grammar:system-hindi",
+      "layer": "system",
+      "level": "cross-level",
+      "parentId": null,
+      "title": {
+        "hi": "हिंदी व्याकरण मानचित्र",
+        "en": "Modern Standard Hindi grammar system",
+        "ru": "Система грамматики современного стандартного хинди"
+      },
+      "summary": {
+        "en": "Maps eight core areas of Hindi structure from script and phonology through syntax and lexical strata. Course units currently cover foundational A1 and A2; higher-level nodes preview system structure without claiming complete B1 to C2 course mastery.",
+        "ru": "Охватывает восемь ключевых областей грамматики хинди от письма и фонетики до синтаксиса и лексических пластов. Курсовые уроки сейчас охватывают базовые уровни A1 и A2; более сложные узлы лишь показывают устройство системы и не означают полного освоения B1–C2."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-script-phonology",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Script and phonology",
+        "ru": "Письмо и фонетика",
+        "hi": "लिपि और ध्वनि-विज्ञान"
+      },
+      "summary": {
+        "en": "Devanagari abugida, vowel matras, conjuncts, schwa rules, aspiration, retroflexes, nasalisation, and nukta.",
+        "ru": "Слоговое письмо деванагари, знаки гласных, лигатуры, редукция шва, придыхание, ретрофлексные, назализация и нукта."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-nouns-postpositions",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Nouns, gender, and postpositions",
+        "ru": "Существительные, род и послелоги",
+        "hi": "संज्ञा, लिंग और परसर्ग"
+      },
+      "summary": {
+        "en": "Grammatical gender, marked vs unmarked declension, direct vs oblique cases, and simple or compound postpositions.",
+        "ru": "Грамматический род, маркированное и немаркированное склонение, прямой и косвенный падежи, простые и сложные послелоги."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-verbs-aspect-alignment",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Verbs, aspect, and alignment",
+        "ru": "Глаголы, вид и эргативность",
+        "hi": "क्रिया, पक्ष और कारक-व्यवस्था"
+      },
+      "summary": {
+        "en": "Copula होना, habitual and progressive aspects, perfective split-ergative ने, dative experiencers, future, subjunctive, imperatives, and compound verbs.",
+        "ru": "Связка होना, обычный и длительный виды, эргативная конструкция с ने, дативные конструкции состояния, будущее и сослагательное наклонения, императив и составные глаголы."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-modifiers",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Modifiers",
+        "ru": "Прилагательные и наречия",
+        "hi": "विशेषण और क्रिया-विशेषण"
+      },
+      "summary": {
+        "en": "Agreeing -आ/-ए/-ई adjectives versus invariant adjectives, adverbs, and comparatives.",
+        "ru": "Согласуемые прилагательные на -आ/-ए/-ई, неизменяемые прилагательные, наречия и сравнение."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-pronouns-honourifics-numerals",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Pronouns, honourifics, and numerals",
+        "ru": "Местоимения, вежливость и числительные",
+        "hi": "सर्वनाम, आदर और संख्याएँ"
+      },
+      "summary": {
+        "en": "Personal pronouns across तू, तुम, आप registers, demonstratives, interrogatives, and numerals with clock time.",
+        "ru": "Личные местоимения и уровни вежливости तू, तुम, आप, указательные и вопросительные слова, числительные и время."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-function-words",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Function words and discourse particles",
+        "ru": "Служебные слова и частицы",
+        "hi": "निपात और योजक"
+      },
+      "summary": {
+        "en": "Emphatic particles ही, भी, तो, limit particle तक, and clause-linking conjunctions.",
+        "ru": "Выделительные частицы ही, भी, तो, ограничительная तक и союзы."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-syntax",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Syntax",
+        "ru": "Синтаксис",
+        "hi": "वाक्य-विन्यास"
+      },
+      "summary": {
+        "en": "SOV clause structure, negation, polar and content questions, complement कि-clauses, and opinion frames.",
+        "ru": "Порядок слов SOV, отрицание, общие и специальные вопросы, придаточные с कि и вводные конструкции мнения."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:area-word-formation-strata",
+      "layer": "area",
+      "level": "cross-level",
+      "parentId": "grammar:system-hindi",
+      "title": {
+        "en": "Word formation and lexical strata",
+        "ru": "Словообразование и пласты лексики",
+        "hi": "शब्द-निर्माण और शब्द-भंडार"
+      },
+      "summary": {
+        "en": "Root families, causative triads, inherited tadbhava, learned tatsama, Perso-Arabic, and English loanword layers.",
+        "ru": "Словообразовательные гнёзда, каузативные тройки, исконная (тадбхава), санскритская (татсама), персо-арабская и английская лексика."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-devanagari-contrasts",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-script-phonology",
+      "title": {
+        "en": "Devanagari contrasts and nasalisation",
+        "ru": "Фонетические контрасты и назализация",
+        "hi": "देवनागरी ध्वनि-भेद"
+      },
+      "summary": {
+        "en": "Devanagari contrasts and nasalisation",
+        "ru": "Фонетические контрасты и назализация"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-aspiration-retroflex",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-devanagari-contrasts",
+      "title": {
+        "en": "Aspiration and dental vs retroflex contrasts",
+        "ru": "Придыхание и противопоставление зубных и ретрофлексных"
+      },
+      "summary": {
+        "en": "Distinguish unaspirated vs aspirated stops (क/ख, त/थ, ट/ठ) and dental (त द न) vs retroflex (ट ड ण, flapped ड़ ढ़).",
+        "ru": "Различайте непридыхательные и придыхательные смычные (क/ख, त/थ, ट/ठ), а также зубные (त द न) и ретрофлексные (ट ड ण, одноударные ड़ ढ़)."
+      },
+      "lessonIds": [
+        "lesson:a1-01-first-connections",
+        "lesson:a1-03-city-directions"
+      ]
+    },
+    {
+      "id": "grammar:ex-aspiration-retroflex",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-aspiration-retroflex",
+      "title": {
+        "hi": "खाना, काना; सड़क, साथ",
+        "en": "Aspiration and tongue placement change word meaning.",
+        "ru": "Придыхание и положение языка меняют значение слова."
+      },
+      "summary": {
+        "en": "Feel a burst of air on ख and थ; curl the tongue tip back for ड़.",
+        "ru": "При ख и थ ощущается выдох; для ड़ кончик языка загибается назад."
+      },
+      "example": {
+        "hi": "खाना, काना; सड़क, साथ",
+        "latinApprox": "khaanaa, kaanaa; sadak, saath",
+        "cyrillicApprox": "кхана, кана; садак, сатх",
+        "en": "Aspiration and tongue placement change word meaning.",
+        "ru": "Придыхание и положение языка меняют значение слова."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-nasal-nukta-schwa",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-devanagari-contrasts",
+      "title": {
+        "en": "Nasalisation (ँ vs ं), nukta, and schwa deletion",
+        "ru": "Назализация (ँ и ं), нукта и редукция шва"
+      },
+      "summary": {
+        "en": "Chandrabindu ँ nasalises vowels directly (हाँ, आँख); anusvara ं often marks nasal vowels before/with consonants or homorganic nasals; nukta (क़ ख़ ग़ ज़ फ़ ड़ ढ़) marks loan/flapped consonants; word-final and medial schwas often drop in speech (शहर, कितना).",
+        "ru": "Чандрабинду ँ назализует гласный (हाँ, आँख); анусвара ं обозначает носовой призвук; нукта (क़ ख़ ग़ ज़ फ़ ड़ ढ़) уточняет согласные; конечный и серединный краткий «а» (шва) часто не читается (शहर, कितना)."
+      },
+      "lessonIds": [
+        "lesson:a1-02-chai-stall-cafe",
+        "lesson:a1-04-local-market-shop"
+      ]
+    },
+    {
+      "id": "grammar:ex-nasal-nukta-schwa",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-nasal-nukta-schwa",
+      "title": {
+        "hi": "हाँ, महँगा, साफ़, नज़दीक, शहर",
+        "en": "Written Devanagari preserves etymology while NFC keeps nukta composed cleanly.",
+        "ru": "Письмо деванагари сохраняет точную структуру слогов, а NFC хранит знаки нукта единообразно."
+      },
+      "summary": {
+        "en": "Note कॉफ़ी uses फ़ (/f/) whereas फल uses aspirated फ (/ph/).",
+        "ru": "В कॉफ़ी звук «ф» (फ़), а в फल — придыхательный «пх» (फ)."
+      },
+      "example": {
+        "hi": "हाँ, महँगा, साफ़, नज़दीक, शहर",
+        "latinApprox": "haan, mahangaa, saaf, nazdiik, shahar",
+        "cyrillicApprox": "ха, маханга, саф, наздик, шахар",
+        "en": "Written Devanagari preserves etymology while NFC keeps nukta composed cleanly.",
+        "ru": "Письмо деванагари сохраняет точную структуру слогов, а NFC хранит знаки нукта единообразно."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-gender-number",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-nouns-postpositions",
+      "title": {
+        "en": "Noun gender and plural formation",
+        "ru": "Род существительных и множественное число",
+        "hi": "लिंग और वचन"
+      },
+      "summary": {
+        "en": "Noun gender and plural formation",
+        "ru": "Род существительных и множественное число"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-noun-gender-basics",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-gender-number",
+      "title": {
+        "en": "Masculine vs feminine cues and key exceptions",
+        "ru": "Признаки мужского и женского рода и исключения"
+      },
+      "summary": {
+        "en": "Nouns ending in -आ are usually masculine (कमरा, केला), though पिता, माता, दवाई, यात्रा vary by meaning/history. Nouns ending in -ई are usually feminine (रोटी, चाबी), EXCEPT common masculine nouns पानी (water), दही (yogurt), घी (ghee), आदमी (man).",
+        "ru": "Слова на -आ обычно мужского рода (कमरा, केला), а на -ई — женского (रोटी, चाबी), НО запомните частые слова мужского рода на -ई: पानी (вода), दही (йогурт), घी (топлёное масло), आदमी (человек)."
+      },
+      "lessonIds": [
+        "lesson:a1-02-chai-stall-cafe"
+      ]
+    },
+    {
+      "id": "grammar:ex-noun-gender",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-noun-gender-basics",
+      "title": {
+        "hi": "ठंडा पानी और गरम चाय",
+        "en": "Cold water (masculine) versus hot tea (feminine).",
+        "ru": "Холодная вода (м. р.) и горячий чай (ж. р.)."
+      },
+      "summary": {
+        "en": "Gender controls adjectives, possessives, and verbs.",
+        "ru": "Род управляет прилагательными, притяжательными словами и глаголами."
+      },
+      "example": {
+        "hi": "ठंडा पानी और गरम चाय",
+        "latinApprox": "thandaa paanii aur garam chaay",
+        "cyrillicApprox": "тханда пани ор гарам чай",
+        "en": "Cold water (masculine) versus hot tea (feminine).",
+        "ru": "Холодная вода (м. р.) и горячий чай (ж. р.)."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-marked-masc-nouns",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-gender-number",
+      "title": {
+        "en": "Marked masculine -आ nouns vs unmarked nouns",
+        "ru": "Маркированные существительные мужского рода на -आ"
+      },
+      "summary": {
+        "en": "Marked masculine nouns ending in -आ change to -ए in direct plural and oblique singular (केला -> केले, कमरा -> कमरे, रुपया -> रुपये). Unmarked masculine nouns like पिता (father), राजा (king), घर (house) do NOT change to -ए.",
+        "ru": "Маркированные существительные мужского рода на -आ меняются на -ए в прямом множественном и косвенном единственном числе (केला -> केले, कमरा -> कमरे). Немаркированные (पिता, घर) не меняются на -ए."
+      },
+      "lessonIds": [
+        "lesson:a1-04-local-market-shop",
+        "lesson:a1-05-home-and-family"
+      ]
+    },
+    {
+      "id": "grammar:ex-marked-masc",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-marked-masc-nouns",
+      "title": {
+        "hi": "एक केला / छह केले; मेरे पिता के कमरे में",
+        "en": "One banana / six bananas; in my father's room.",
+        "ru": "Один банан / шесть бананов; в комнате моего отца."
+      },
+      "summary": {
+        "en": "Notice पिता stays पिता before के, while कमरा shifts to कमरे before में.",
+        "ru": "पिता не меняется перед के, а कमरा перед में переходит в कमरे."
+      },
+      "example": {
+        "hi": "एक केला / छह केले; मेरे पिता के कमरे में",
+        "latinApprox": "ek kelaa / chhah kele; mere pitaa ke kamre men",
+        "cyrillicApprox": "эк кела / чхах келе; мере пита ке камре ме",
+        "en": "One banana / six bananas; in my father's room.",
+        "ru": "Один банан / шесть бананов; в комнате моего отца."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-noun-plurals",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-gender-number",
+      "title": {
+        "en": "Feminine direct plurals (-एँ and -इयाँ)",
+        "ru": "Множественное число женского рода (-एँ и -इयाँ)"
+      },
+      "summary": {
+        "en": "Consonant-ending feminine nouns add -एँ (किताब -> किताबें, दुकान -> दुकानें, रात -> रातें). Feminine nouns in -ई/-इ shorten to -इयाँ (रोटी -> रोटियाँ, बेटी -> बेटियाँ, खिड़की -> खिड़कियाँ). All oblique plurals end in -ओं.",
+        "ru": "Слова женского рода на согласный получают -एँ (किताब -> किताबें, दुकान -> दुकानें). Слова на -ई переходят в -इयाँ (रोटी -> रोटियाँ, बेटी -> बेटियाँ). Косвенное множественное число для всех существительных оканчивается на -ओं."
+      },
+      "lessonIds": [
+        "lesson:a1-05-home-and-family"
+      ]
+    },
+    {
+      "id": "grammar:ex-noun-plurals",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-noun-plurals",
+      "title": {
+        "hi": "दो किताबें, तीन रोटियाँ, किताबों में",
+        "en": "Two books, three flatbreads, in the books.",
+        "ru": "Две книги, три лепёшки, в книгах."
+      },
+      "summary": {
+        "en": "Oblique -ओं appears whenever a plural noun precedes a postposition.",
+        "ru": "Окончание -ओं появляется перед любым послелогом во множественном числе."
+      },
+      "example": {
+        "hi": "दो किताबें, तीन रोटियाँ, किताबों में",
+        "latinApprox": "do kitaabein, tiin rotiyaan, kitaabon men",
+        "cyrillicApprox": "до китабе, тин ротия, китабо ме",
+        "en": "Two books, three flatbreads, in the books.",
+        "ru": "Две книги, три лепёшки, в книгах."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-case-postpositions",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-nouns-postpositions",
+      "title": {
+        "en": "Oblique case and postpositions",
+        "ru": "Косвенный падеж и послелоги",
+        "hi": "तिर्यक कारक और परसर्ग"
+      },
+      "summary": {
+        "en": "Oblique case and postpositions",
+        "ru": "Косвенный падеж и послелоги"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-simple-postpositions",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "Simple postpositions (में, पर, से, को, तक)",
+        "ru": "Простые послелоги (में, पर, से, को, तक)"
+      },
+      "summary": {
+        "en": "Simple one-word postpositions follow the noun phrase: में (in), पर (on/at), से (from/by/with/since), को (to/for/at), तक (until/up to).",
+        "ru": "Простые послелоги ставятся после именной группы: में (в), पर (на), से (из/от/с), को (к/для), तक (до)."
+      },
+      "lessonIds": [
+        "lesson:a1-03-city-directions",
+        "lesson:a2-01-travel-train-tickets"
+      ]
+    },
+    {
+      "id": "grammar:ex-simple-postpositions",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-simple-postpositions",
+      "title": {
+        "hi": "मेज़ पर, घर में, दिल्ली से, शाम तक",
+        "en": "On the table, in the house, from Delhi, until evening.",
+        "ru": "На столе, в доме, из Дели, до вечера."
+      },
+      "summary": {
+        "en": "Postpositions always sit after the noun.",
+        "ru": "Послелоги всегда идут после слова."
+      },
+      "example": {
+        "hi": "मेज़ पर, घर में, दिल्ली से, शाम तक",
+        "latinApprox": "mez par, ghar men, dillii se, shaam tak",
+        "cyrillicApprox": "мез пар, гхар ме, дилли се, шам так",
+        "en": "On the table, in the house, from Delhi, until evening.",
+        "ru": "На столе, в доме, из Дели, до вечера."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-compound-postpositions",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "Compound postpositions (के पास, के सामने, के लिए, के बाद, के बिना)",
+        "ru": "Сложные послелоги (के पास, के सामने, के लिए, के बाद, के बिना)"
+      },
+      "summary": {
+        "en": "Most compound postpositions begin with fixed के (ke): के पास (near), के सामने (in front of), के लिए (for), के बाद (after), के बिना (without). With मैं/हम they attach as मेरे/हमारे: मेरे पास, हमारे लिए.",
+        "ru": "Большинство сложных послелогов начинаются с неизменяемого के: के पास (рядом/у), के सामने (напротив), के लिए (для), के बाद (после), के बिना (без). С मैं/हम они дают मेरे/हमारे."
+      },
+      "lessonIds": [
+        "lesson:a1-03-city-directions",
+        "lesson:a2-01-travel-train-tickets",
+        "lesson:a2-02-practical-health-needs"
+      ]
+    },
+    {
+      "id": "grammar:ex-compound-postpositions",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-compound-postpositions",
+      "title": {
+        "hi": "पार्क के सामने, भाई के लिए, चीनी के बिना",
+        "en": "In front of the park, for brother, without sugar.",
+        "ru": "Напротив парка, для брата, без сахара."
+      },
+      "summary": {
+        "en": "Compound के does not change for gender.",
+        "ru": "Частица के в сложных послелогах не меняется по роду."
+      },
+      "example": {
+        "hi": "पार्क के सामने, भाई के लिए, चीनी के बिना",
+        "latinApprox": "paark ke saamne, bhaaii ke liye, chiinii ke binaa",
+        "cyrillicApprox": "парк ке самне, бхаи ке лие, чини ке бина",
+        "en": "In front of the park, for brother, without sugar.",
+        "ru": "Напротив парка, для брата, без сахара."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-oblique-singular",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "Oblique singular shift before postpositions",
+        "ru": "Переход в косвенный падеж перед послелогом"
+      },
+      "summary": {
+        "en": "Before any postposition, marked masculine -आ nouns/adjectives/possessives shift to -ए (कमरा -> कमरे में, बड़ा -> बड़े पार्क में, मेरा -> मेरे घर में). Demonstratives यह/वह become इस/उस.",
+        "ru": "Перед любым послелогом маркированные слова на -आ меняются на -ए (कमरा -> कमरे में, बड़ा -> बड़े पार्क में, मेरा -> मेरे घर में), а यह/वह переходят в इस/उस."
+      },
+      "lessonIds": [
+        "lesson:a1-03-city-directions"
+      ]
+    },
+    {
+      "id": "grammar:ex-oblique-singular",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-oblique-singular",
+      "title": {
+        "hi": "इस छोटे कमरे में",
+        "en": "In this small room.",
+        "ru": "В этой маленькой комнате."
+      },
+      "summary": {
+        "en": "Notice all three modifiers/nouns shift together before में.",
+        "ru": "Все три слова согласованно стоят в косвенном падеже перед में."
+      },
+      "example": {
+        "hi": "इस छोटे कमरे में",
+        "latinApprox": "is chhote kamre men",
+        "cyrillicApprox": "ис чхоте камре ме",
+        "en": "In this small room.",
+        "ru": "В этой маленькой комнате."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-possessive-ka-ke-ki",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "Possessive का / के / की agreement",
+        "ru": "Согласование притяжательного का / के / की"
+      },
+      "summary": {
+        "en": "का (m. sg. direct), के (m. pl. or any oblique), and की (any feminine) agree with the possessed noun, never the possessor.",
+        "ru": "का (м. р. ед. ч.), के (м. р. мн. ч. и любой косвенный падеж) и की (женский род) всегда согласуются с обладаемым предметом."
+      },
+      "lessonIds": [
+        "lesson:a1-05-home-and-family"
+      ]
+    },
+    {
+      "id": "grammar:ex-possessive-ka-ke-ki",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-possessive-ka-ke-ki",
+      "title": {
+        "hi": "रोहन का घर, रोहन के कमरे, रोहन की बहन",
+        "en": "Rohan's house, Rohan's rooms, Rohan's sister.",
+        "ru": "Дом Рохана, комнаты Рохана, сестра Рохана."
+      },
+      "summary": {
+        "en": "Same owner रोहन, three different markers based on possessed noun.",
+        "ru": "Владелец один, а послелоги меняются по роду и числу предмета."
+      },
+      "example": {
+        "hi": "रोहन का घर, रोहन के कमरे, रोहन की बहन",
+        "latinApprox": "rohan kaa ghar, rohan ke kamre, rohan kii bahan",
+        "cyrillicApprox": "рохан ка гхар, рохан ке камре, рохан ки бахан",
+        "en": "Rohan's house, Rohan's rooms, Rohan's sister.",
+        "ru": "Дом Рохана, комнаты Рохана, сестра Рохана."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-possession-ke-paas",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "के पास vs का/के/की vs को for possession",
+        "ru": "Различие के पास, का/के/की и को в значении обладания"
+      },
+      "summary": {
+        "en": "Use के पास for portable items (मेरे पास टिकट है), का/के/की for family ties or body parts (मेरे दो भाई हैं), and को for feelings, health symptoms, or time/abstract states (मुझे बुखार है, मुझे समय नहीं है).",
+        "ru": "के पास употребляется для вещей (मेरे पास टिकट है), का/के/की — для родства и частей тела (मेरे दो भाई हैं), а को — для ощущений, симптомов и состояний (मुझे बुखार है)."
+      },
+      "lessonIds": [
+        "lesson:a1-05-home-and-family",
+        "lesson:a2-02-practical-health-needs"
+      ]
+    },
+    {
+      "id": "grammar:ex-possession-split",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-possession-ke-paas",
+      "title": {
+        "hi": "मेरे पास चाबी है / मेरी एक बहन है / मुझे बुखार है",
+        "en": "I have a key / I have one sister / I have a fever.",
+        "ru": "У меня есть ключ / У меня одна сестра / У меня жар."
+      },
+      "summary": {
+        "en": "Keeping these three possession frames distinct prevents common learner errors.",
+        "ru": "Разделение этих трёх моделей убирает самые частые ошибки."
+      },
+      "example": {
+        "hi": "मेरे पास चाबी है / मेरी एक बहन है / मुझे बुखार है",
+        "latinApprox": "mere paas chaabii hai / merii ek bahan hai / mujhe bukhaar hai",
+        "cyrillicApprox": "мере пас чаби хэ / мери эк бахан хэ / муджхе букхар хэ",
+        "en": "I have a key / I have one sister / I have a fever.",
+        "ru": "У меня есть ключ / У меня одна сестра / У меня жар."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-time-postpositions",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-case-postpositions",
+      "title": {
+        "en": "Time phrases with को, में, से, तक",
+        "ru": "Выражения времени с को, में, से, तक"
+      },
+      "summary": {
+        "en": "Use को for parts of day and weekdays (शाम को, रात को, रविवार को), में for morning/afternoon/months (सुबह, दोपहर में), से for starting time ('since'), and तक for deadline ('by/until').",
+        "ru": "Используйте को со временем суток и днями недели (शाम को, रविवार को), में для периодов (दोपहर में), से для начала («с») и तक для предела («к / до»)."
+      },
+      "lessonIds": [
+        "lesson:a1-06-daily-routine"
+      ]
+    },
+    {
+      "id": "grammar:ex-time-postpositions",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-time-postpositions",
+      "title": {
+        "hi": "सुबह से शाम तक, रात को दस बजे",
+        "en": "From morning until evening, at ten o'clock at night.",
+        "ru": "С утра до вечера, в десять часов ночи."
+      },
+      "summary": {
+        "en": "Clock times with बजे do not take को.",
+        "ru": "Со словом बजे послелог को обычно не ставится."
+      },
+      "example": {
+        "hi": "सुबह से शाम तक, रात को दस बजे",
+        "latinApprox": "subah se shaam tak, raat ko das baje",
+        "cyrillicApprox": "субах се шам так, рат ко дас бадже",
+        "en": "From morning until evening, at ten o'clock at night.",
+        "ru": "С утра до вечера, в десять часов ночи."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-copula-present-past",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-verbs-aspect-alignment",
+      "title": {
+        "en": "Copula होना (present and past)",
+        "ru": "Связка होना в настоящем и прошедшем времени",
+        "hi": "होना (वर्तमान और भूतकाल)"
+      },
+      "summary": {
+        "en": "Copula होना (present and past)",
+        "ru": "Связка होना в настоящем и прошедшем времени"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-copula-present",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-copula-present-past",
+      "title": {
+        "en": "Present copula हूँ, है, हो, हैं",
+        "ru": "Настоящее время связки हूँ, है, हो, हैं"
+      },
+      "summary": {
+        "en": "मैं हूँ (I am), यह/वह/singular है (is), तुम हो (you familiar are), हम/आप/plural हैं (are).",
+        "ru": "मैं हूँ (я есть), यह/वह/ед. ч. है (есть), तुम हो (ты есть), हम/आप/мн. ч. हैं (мы/вы/они есть)."
+      },
+      "lessonIds": [
+        "lesson:a1-01-first-connections"
+      ]
+    },
+    {
+      "id": "grammar:ex-copula-present",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-copula-present",
+      "title": {
+        "hi": "मैं ठीक हूँ, वह घर पर है, आप कहाँ हैं?",
+        "en": "I am fine, he is at home, where are you?",
+        "ru": "Я в порядке, он дома, где вы?"
+      },
+      "summary": {
+        "en": "Never drop the present copula in standard affirmative Hindi.",
+        "ru": "Не опускайте связку в настоящем времени."
+      },
+      "example": {
+        "hi": "मैं ठीक हूँ, वह घर पर है, आप कहाँ हैं?",
+        "latinApprox": "main thiik huun, vah ghar par hai, aap kahaan hain?",
+        "cyrillicApprox": "мэ тхик ху, вах гхар пар хэ, ап каха хэ?",
+        "en": "I am fine, he is at home, where are you?",
+        "ru": "Я в порядке, он дома, где вы?"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-past-copula",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-copula-present-past",
+      "title": {
+        "en": "Past copula था, थी, थे, थीं",
+        "ru": "Прошедшее время связки था, थी, थे, थीं"
+      },
+      "summary": {
+        "en": "था (m. sg.), थी (f. sg.), थे (m. pl. or polite आप/हम), थीं (f. pl.). Used both for past states (मौसम ठंडा था) and past auxiliaries (हम गए थे).",
+        "ru": "था (м. р. ед. ч.), थी (ж. р. ед. ч.), थे (м. р. мн. ч., हम, आप), थीं (ж. р. мн. ч.). Используется для состояний и в сложных прошедших временах."
+      },
+      "lessonIds": [
+        "lesson:a2-03-weekend-stories"
+      ]
+    },
+    {
+      "id": "grammar:ex-past-copula",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-past-copula",
+      "title": {
+        "hi": "कल छुट्टी थी। हम मुंबई में थे।",
+        "en": "Yesterday was a holiday. We were in Mumbai.",
+        "ru": "Вчера был выходной. Мы были в Мумбаи."
+      },
+      "summary": {
+        "en": "छुट्टी is feminine so थी; हम takes थे.",
+        "ru": "छुट्टी женского рода (थी), а हम требует थे."
+      },
+      "example": {
+        "hi": "कल छुट्टी थी। हम मुंबई में थे।",
+        "latinApprox": "kal chhuttii thii. ham mumbaii men the.",
+        "cyrillicApprox": "кал чхутти тхи. хам мумбаи ме тхе.",
+        "en": "Yesterday was a holiday. We were in Mumbai.",
+        "ru": "Вчера был выходной. Мы были в Мумбаи."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-aspect-tense",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-verbs-aspect-alignment",
+      "title": {
+        "en": "Aspectual tenses, future, and subjunctive",
+        "ru": "Видовые времена, будущее и сослагательное наклонение",
+        "hi": "काल, पक्ष और वृत्ति"
+      },
+      "summary": {
+        "en": "Aspectual tenses, future, and subjunctive",
+        "ru": "Видовые времена, будущее и сослагательное наклонение"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-habitual-aspect",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-aspect-tense",
+      "title": {
+        "en": "Imperfective habitual (-ता / -ती / -ते + होना)",
+        "ru": "Обычный вид (-ता / -ती / -ते + होना)"
+      },
+      "summary": {
+        "en": "Stem + -ता/-ती/-ते + copula expresses regular habits and general facts: वह रोज़ चाय पीती है.",
+        "ru": "Основа + -ता/-ती/-ते + связка выражает регулярные привычки и общие факты: वह रोज़ चाय पीती है."
+      },
+      "lessonIds": [
+        "lesson:a1-06-daily-routine"
+      ]
+    },
+    {
+      "id": "grammar:ex-habitual-aspect",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-habitual-aspect",
+      "title": {
+        "hi": "मैं रोज़ सुबह सात बजे उठता हूँ।",
+        "en": "I wake up at seven every morning.",
+        "ru": "Я встаю в семь каждое утро."
+      },
+      "summary": {
+        "en": "Speaker gender sets -ता (m.) vs -ती (f.) for मैं.",
+        "ru": "Род говорящего определяет выбор -ता или -ती для मैं."
+      },
+      "example": {
+        "hi": "मैं रोज़ सुबह सात बजे उठता हूँ।",
+        "latinApprox": "main roz subah saat baje uthtaa huun.",
+        "cyrillicApprox": "мэ роз субах сат бадже утхта ху.",
+        "en": "I wake up at seven every morning.",
+        "ru": "Я встаю в семь каждое утро."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-progressive-aspect",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-aspect-tense",
+      "title": {
+        "en": "Progressive aspect (रहा / रही / रहे + होना)",
+        "ru": "Длительный вид (रहा / रही / रहे + होना)"
+      },
+      "summary": {
+        "en": "Stem + रहा (m. sg.) / रही (f.) / रहे (m. pl., हम, आप) + copula expresses actions in progress right now.",
+        "ru": "Основа + रहा (м. р.) / रही (ж. р.) / रहे (мн. ч., हम, आप) + связка описывает действие в момент речи."
+      },
+      "lessonIds": [
+        "lesson:a2-01-travel-train-tickets",
+        "lesson:a2-05-hotel-stay"
+      ]
+    },
+    {
+      "id": "grammar:ex-progressive-aspect",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-progressive-aspect",
+      "title": {
+        "hi": "गाड़ी आ रही है। पंखा नहीं चल रहा है।",
+        "en": "The train is arriving. The fan is not running.",
+        "ru": "Поезд прибывает. Вентилятор не работает."
+      },
+      "summary": {
+        "en": "Note रहा/रही/रहे is written as a separate word after the verb stem.",
+        "ru": "Слова रहा/रही/रहे пишутся отдельно после основы глагола."
+      },
+      "example": {
+        "hi": "गाड़ी आ रही है। पंखा नहीं चल रहा है।",
+        "latinApprox": "gaadii aa rahii hai. pankhaa nahiin chal rahaa hai.",
+        "cyrillicApprox": "гади а рахи хэ. панкха нахи чал раха хэ.",
+        "en": "The train is arriving. The fan is not running.",
+        "ru": "Поезд прибывает. Вентилятор не работает."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-future-tense",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-aspect-tense",
+      "title": {
+        "en": "Future tense (-गा / -गी / -गे)",
+        "ru": "Будущее время (-गा / -गी / -गे)"
+      },
+      "summary": {
+        "en": "Combine subjunctive endings (-ऊँ, -ए, -ओ, -एँ) with gender/number suffix -गा (m. sg.), -गी (f.), -गे (m. pl. or आप/हम): मैं जाऊँगा/जाऊँगी, वह आएगा/आएगी, हम चलेंगे.",
+        "ru": "К окончаниям сослагательного наклонения (-ऊँ, -ए, -ओ, -एँ) добавляется суффикс рода/числа -गा (м. р.), -गी (ж. р.), -गे (мн. ч., हम, आप)."
+      },
+      "lessonIds": [
+        "lesson:a2-01-travel-train-tickets",
+        "lesson:a2-04-invitations-and-plans"
+      ]
+    },
+    {
+      "id": "grammar:ex-future-tense",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-future-tense",
+      "title": {
+        "hi": "हम कल आठ बजे मिलेंगे।",
+        "en": "We will meet tomorrow at eight o'clock.",
+        "ru": "Мы встретимся завтра в восемь часов."
+      },
+      "summary": {
+        "en": "हम always takes -एँगे (or -एँगी for an all-female group).",
+        "ru": "С हम используется форма на -एँगे (или -एँगी в женской группе)."
+      },
+      "example": {
+        "hi": "हम कल आठ बजे मिलेंगे।",
+        "latinApprox": "ham kal aath baje milenge.",
+        "cyrillicApprox": "хам кал атх бадже миленге.",
+        "en": "We will meet tomorrow at eight o'clock.",
+        "ru": "Мы встретимся завтра в восемь часов."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-subjunctive-suggestions",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-aspect-tense",
+      "title": {
+        "en": "Subjunctive mood for suggestions and uncertainty",
+        "ru": "Сослагательное наклонение для предложений и предположений"
+      },
+      "summary": {
+        "en": "Drop -गा/-गी/-गे from the future to get the subjunctive: क्या हम साथ चलें? (Shall we go together?), शायद बारिश रुक जाए (Maybe the rain will stop).",
+        "ru": "Уберите -गा/-गी/-गे от формы будущего времени: क्या हम साथ चलें? (Пойдёмте вместе?), शायद बारिश रुक जाए (Может быть, дождь прекратится)."
+      },
+      "lessonIds": [
+        "lesson:a2-04-invitations-and-plans"
+      ]
+    },
+    {
+      "id": "grammar:ex-subjunctive",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-subjunctive-suggestions",
+      "title": {
+        "hi": "क्या मैं सात बजे आऊँ?",
+        "en": "Should I come at seven o'clock?",
+        "ru": "Мне прийти в семь часов?"
+      },
+      "summary": {
+        "en": "Ideal for polite offers and asking permission.",
+        "ru": "Удобно для вежливых предложений и вопросов о разрешении."
+      },
+      "example": {
+        "hi": "क्या मैं सात बजे आऊँ?",
+        "latinApprox": "kyaa main saat baje aauun?",
+        "cyrillicApprox": "кья мэ сат бадже ау?",
+        "en": "Should I come at seven o'clock?",
+        "ru": "Мне прийти в семь часов?"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-alignment-modality",
+      "layer": "topic",
+      "level": "A2",
+      "parentId": "grammar:area-verbs-aspect-alignment",
+      "title": {
+        "en": "Ergativity, dative experiencers, obligation, and imperatives",
+        "ru": "Эргативность, датив состояния, долженствование и императив",
+        "hi": "ने-प्रयोग, को-कर्ता और आज्ञार्थक"
+      },
+      "summary": {
+        "en": "Ergativity, dative experiencers, obligation, and imperatives",
+        "ru": "Эргативность, датив состояния, долженствование и императив"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-ergative-ne",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Split-ergative ने with transitive perfective verbs",
+        "ru": "Эргативный послелог ने с переходными глаголами"
+      },
+      "summary": {
+        "en": "In perfective past tenses of transitive verbs, the subject takes ने (मैं+ने=मैंने, वह+ने=उसने, यह+ने=इसने, हम+ने=हमने, आप+ने=आपने) and the verb agrees with the unmarked direct object (मैंने चाय पी), or defaults to m. sg. -आ when the object takes को (मैंने दोस्त को देखा). Intransitives (जाना, आना, रहना, सोना, मिलना, बोलना, समझना) never take ने.",
+        "ru": "В простом прошедшем времени переходных глаголов подлежащее принимает ने (मैंने, उसने, हमने, आपने), а глагол согласуется с прямым дополнением без को (मैंने चाय पी), либо стоит в м. р. ед. ч. при наличии को (मैंने दोस्त को देखा). Непереходные глаголы (जाना, आना, सोना, मिलना, समझना) ने не берут."
+      },
+      "lessonIds": [
+        "lesson:a2-03-weekend-stories"
+      ]
+    },
+    {
+      "id": "grammar:ex-ergative-ne",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-ergative-ne",
+      "title": {
+        "hi": "मैंने किताब पढ़ी। / मैं घर गया।",
+        "en": "I read the book. / I went home.",
+        "ru": "Я прочитал(а) книгу. / Я пошёл домой."
+      },
+      "summary": {
+        "en": "Transitive पढ़ना uses मैंने + feminine पढ़ी; intransitive जाना uses मैं + गया.",
+        "ru": "Переходный पढ़ना требует मैंने + पढ़ी; непереходный जाना — मैं + गया."
+      },
+      "example": {
+        "hi": "मैंने किताब पढ़ी। / मैं घर गया।",
+        "latinApprox": "mainne kitaab padhii. / main ghar gayaa.",
+        "cyrillicApprox": "мэне китаб падхи. / мэ гхар гая.",
+        "en": "I read the book. / I went home.",
+        "ru": "Я прочитал(а) книгу. / Я пошёл домой."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-irregular-past-participles",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "High-frequency irregular past participles",
+        "ru": "Частые нерегулярные причастия прошедшего времени"
+      },
+      "summary": {
+        "en": "जाना -> गया/गई/गए; करना -> किया/की/किए; देना -> दिया/दी/दिए; लेना -> लिया/ली/लिए; पीना -> पिया/पी/पिए; होना -> हुआ/हुई/हुए.",
+        "ru": "जाना -> गया/गई/गए; करना -> किया/की/किए; देना -> दिया/दी/दिए; लेना -> लिया/ली/लिए; पीना -> पिया/पी/पिए; होना -> हुआ/हुई/हुए."
+      },
+      "lessonIds": [
+        "lesson:a2-03-weekend-stories"
+      ]
+    },
+    {
+      "id": "grammar:ex-irregular-past",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-irregular-past-participles",
+      "title": {
+        "hi": "उसने बहुत अच्छा काम किया।",
+        "en": "He or she did very good work.",
+        "ru": "Он или она проделал(а) отличную работу."
+      },
+      "summary": {
+        "en": "करना uses किया/की/किए, never करा.",
+        "ru": "От करना образуется किया/की/किए."
+      },
+      "example": {
+        "hi": "उसने बहुत अच्छा काम किया।",
+        "latinApprox": "usne bahut achchhaa kaam kiyaa.",
+        "cyrillicApprox": "усне бахут аччха кам кия.",
+        "en": "He or she did very good work.",
+        "ru": "Он или она проделал(а) отличную работу."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-chahiye-dative",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Requests and needs with को + चाहिए",
+        "ru": "Просьбы и потребность с को + चाहिए"
+      },
+      "summary": {
+        "en": "Use dative (मुझे, आपको, हमें) + desired noun + चाहिए: मुझे एक कप चाय चाहिए. For plural nouns, चाहिएँ is optional in formal style; चाहिए works smoothly across everyday speech.",
+        "ru": "Дательный падеж (मुझे, आपको, हमें) + существительное + चाहिए: मुझे एक कप चाय चाहिए (Мне нужна чашка чая)."
+      },
+      "lessonIds": [
+        "lesson:a1-02-chai-stall-cafe"
+      ]
+    },
+    {
+      "id": "grammar:ex-chahiye",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-chahiye-dative",
+      "title": {
+        "hi": "मुझे एक गिलास पानी चाहिए।",
+        "en": "I would like a glass of water.",
+        "ru": "Мне нужен стакан воды."
+      },
+      "summary": {
+        "en": "चाहिए sits at the end without है in simple present.",
+        "ru": "चाहिए стоит в конце без связки है."
+      },
+      "example": {
+        "hi": "मुझे एक गिलास पानी चाहिए।",
+        "latinApprox": "mujhe ek gilaas paanii chaahiye.",
+        "cyrillicApprox": "муджхе эк гилас пани чахие.",
+        "en": "I would like a glass of water.",
+        "ru": "Мне нужен стакан воды."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-dative-experiencer",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Dative experiencers (को) for sensations, health, and liking",
+        "ru": "Дативный субъект (को) для ощущений, здоровья и вкусов"
+      },
+      "summary": {
+        "en": "Physical symptoms, likes, and impressions mark the experiencer with को: मुझे बुखार है, मुझे सर्दी है, मुझे लगता है, मुझे चाय पसंद है.",
+        "ru": "Физические ощущения, болезни и впечатления оформляют субъект с помощью को: मुझे बुखार है, मुझे लगता है, मुझे चाय पसंद है."
+      },
+      "lessonIds": [
+        "lesson:a2-02-practical-health-needs"
+      ]
+    },
+    {
+      "id": "grammar:ex-dative-experiencer",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-dative-experiencer",
+      "title": {
+        "hi": "मुझे हल्का बुखार है।",
+        "en": "I have a mild fever.",
+        "ru": "У меня небольшой жар."
+      },
+      "summary": {
+        "en": "Matches Russian 'мне / у меня' experiencer syntax.",
+        "ru": "Близко к русскому дательному субъекта и «у меня»."
+      },
+      "example": {
+        "hi": "मुझे हल्का बुखार है।",
+        "latinApprox": "mujhe halkaa bukhaar hai.",
+        "cyrillicApprox": "муджхе халка букхар хэ.",
+        "en": "I have a mild fever.",
+        "ru": "У меня небольшой жар."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-obligative-constructions",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Obligative constructions (infinitive + होना / पड़ना)",
+        "ru": "Конструкции долженствования (инфинитив + होना / पड़ना)"
+      },
+      "summary": {
+        "en": "Dative subject + infinitive + होना (planned duty: मुझे जाना है) or पड़ना (forced necessity: मुझे दवाई लेनी पड़ी). Infinitive and auxiliary agree with any unmarked object.",
+        "ru": "Дательный субъект + инфинитив + होना (план: मुझे जाना है) или पड़ना (вынужденность: मुझे दवाई लेनी पड़ी). При прямом дополнении без को инфинитив и глагол согласуются с ним."
+      },
+      "lessonIds": [
+        "lesson:a2-01-travel-train-tickets"
+      ]
+    },
+    {
+      "id": "grammar:ex-obligative",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-obligative-constructions",
+      "title": {
+        "hi": "हमें ट्रेन पकड़नी है।",
+        "en": "We have to catch the train.",
+        "ru": "Нам нужно успеть на поезд."
+      },
+      "summary": {
+        "en": "Feminine ट्रेन triggers पकड़नी.",
+        "ru": "Женский род ट्रेन требует формы पकड़नी."
+      },
+      "example": {
+        "hi": "हमें ट्रेन पकड़नी है।",
+        "latinApprox": "hamen tren pakadnii hai.",
+        "cyrillicApprox": "хаме трен пакадни хэ.",
+        "en": "We have to catch the train.",
+        "ru": "Нам нужно успеть на поезд."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-polite-requests",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Polite requests with कृपया and -इए",
+        "ru": "Вежливые просьбы с कृपया и формой на -इए"
+      },
+      "summary": {
+        "en": "Add -इए to the verb stem (बोलिए, बैठिए, चलिए) and optionally pair with कृपया (please) for courteous everyday requests.",
+        "ru": "Добавьте -इए к основе глагола (बोलिए, बैठिए, चलिए) и при желании добавьте कृपया (пожалуйста)."
+      },
+      "lessonIds": [
+        "lesson:a1-02-chai-stall-cafe"
+      ]
+    },
+    {
+      "id": "grammar:ex-polite-requests",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-polite-requests",
+      "title": {
+        "hi": "कृपया धीरे बोलिए।",
+        "en": "Please speak slowly.",
+        "ru": "Пожалуйста, говорите медленно."
+      },
+      "summary": {
+        "en": "Safe polite form for all adult conversations.",
+        "ru": "Надёжная вежливая форма для общения со взрослыми."
+      },
+      "example": {
+        "hi": "कृपया धीरे बोलिए।",
+        "latinApprox": "kripyaa dhiire boliye.",
+        "cyrillicApprox": "крипья дхире болие.",
+        "en": "Please speak slowly.",
+        "ru": "Пожалуйста, говорите медленно."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-polite-imperatives",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Irregular polite imperatives (कीजिए, दीजिए, लीजिए, पीजिए)",
+        "ru": "Особые вежливые императивы (कीजिए, दीजिए, लीजिए, पीजिए)"
+      },
+      "summary": {
+        "en": "करना -> कीजिए / करिए, देना -> दीजिए, लेना -> लीजिए, पीना -> पीजिए, होना -> होइए.",
+        "ru": "करना -> कीजिए / करिए, देना -> दीजिए, लेना -> लीजिए, पीना -> पीजिए, होना -> होइए."
+      },
+      "lessonIds": [
+        "lesson:a2-02-practical-health-needs",
+        "lesson:a2-05-hotel-stay"
+      ]
+    },
+    {
+      "id": "grammar:ex-polite-imperatives",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-polite-imperatives",
+      "title": {
+        "hi": "कृपया अपनी चाबी लीजिए और आराम कीजिए।",
+        "en": "Please take your key and rest.",
+        "ru": "Пожалуйста, возьмите ключ и отдохните."
+      },
+      "summary": {
+        "en": "Essential for hotels, clinics, and shops.",
+        "ru": "Незаменимы в отелях, клиниках и магазинах."
+      },
+      "example": {
+        "hi": "कृपया अपनी चाबी लीजिए और आराम कीजिए।",
+        "latinApprox": "kripyaa apnii chaabii liijiye aur aaraam kiijiye.",
+        "cyrillicApprox": "крипья апни чаби лиджие ор арам киджие.",
+        "en": "Please take your key and rest.",
+        "ru": "Пожалуйста, возьмите ключ и отдохните."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-compound-verbs",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-alignment-modality",
+      "title": {
+        "en": "Introductory compound verbs (दे देना, लिख लेना, बदल देना)",
+        "ru": "Начальные составные глаголы (दे देना, लिख लेना, बदल देना)"
+      },
+      "summary": {
+        "en": "Pairing a bare stem with a light vector verb adds aspectual nuance: दे दीजिए (give cleanly/helpfully for someone else), लिख लीजिए (jot down for yourself), बदल देंगे (will switch/resolve).",
+        "ru": "Сочетание основы со служебным глаголом уточняет оттенок действия: दे दीजिए (дайте для другого), लिख लीजिए (запишите для себя), बदल देंगे (поменяем)."
+      },
+      "lessonIds": [
+        "lesson:a2-05-hotel-stay"
+      ]
+    },
+    {
+      "id": "grammar:ex-compound-verbs",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-compound-verbs",
+      "title": {
+        "hi": "यह शब्द कॉपी में लिख लीजिए।",
+        "en": "Write this word down in your notebook.",
+        "ru": "Запишите это слово к себе в тетрадь."
+      },
+      "summary": {
+        "en": "लेना vector signals action done for the doer's own benefit.",
+        "ru": "Глагол लेना показывает действие для себя."
+      },
+      "example": {
+        "hi": "यह शब्द कॉपी में लिख लीजिए।",
+        "latinApprox": "yah shabd kopii men likh liijiye.",
+        "cyrillicApprox": "ях шабд копи ме ликх лиджие.",
+        "en": "Write this word down in your notebook.",
+        "ru": "Запишите это слово к себе в тетрадь."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-adjectives-adverbs",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-modifiers",
+      "title": {
+        "en": "Adjective agreement and invariant modifiers",
+        "ru": "Согласование прилагательных и неизменяемые определения",
+        "hi": "विशेषण-समझौता"
+      },
+      "summary": {
+        "en": "Adjective agreement and invariant modifiers",
+        "ru": "Согласование прилагательных и неизменяемые определения"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-adjective-agreement",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-adjectives-adverbs",
+      "title": {
+        "en": "Agreeing -आ/-ए/-ई adjectives vs invariant adjectives",
+        "ru": "Изменяемые (-आ/-ए/-ई) и неизменяемые прилагательные"
+      },
+      "summary": {
+        "en": "Marked adjectives in -आ agree with the noun: अच्छा/अच्छे/अच्छी, बड़ा/बड़े/बड़ी, नया/नए/नई. Consonant-ending or -ई/-ऊ adjectives like गरम, साफ़, ताज़ा (often invariant in speech, though ताज़ी appears), खाली, सुंदर stay unchanged across genders.",
+        "ru": "Прилагательные на -आ меняются по роду, числу и падежу: अच्छा/अच्छे/अच्छी, बड़ा/बड़े/बड़ी. Прилагательные на согласный и -ई (गरम, साफ़, सुंदर, ख़ाली) не изменяются."
+      },
+      "lessonIds": [
+        "lesson:a1-04-local-market-shop"
+      ]
+    },
+    {
+      "id": "grammar:ex-adjective-agreement",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-adjective-agreement",
+      "title": {
+        "hi": "बड़ा कमरा / बड़े कमरे / बड़ी किताब / साफ़ कमरा / साफ़ किताब",
+        "en": "Big room / big rooms / big book / clean room / clean book.",
+        "ru": "Большая комната / большие комнаты / большая книга / чистая комната / чистая книга."
+      },
+      "summary": {
+        "en": "Notice साफ़ stays unchanged while बड़ा shifts to बड़ी.",
+        "ru": "साफ़ остаётся неизменным, а बड़ा меняется на बड़ी."
+      },
+      "example": {
+        "hi": "बड़ा कमरा / बड़े कमरे / बड़ी किताब / साफ़ कमरा / साफ़ किताब",
+        "latinApprox": "badaa kamraa / bade kamre / badii kitaab / saaf kamraa / saaf kitaab",
+        "cyrillicApprox": "бада камра / баде камре / бади китаб / саф камра / саф китаб",
+        "en": "Big room / big rooms / big book / clean room / clean book.",
+        "ru": "Большая комната / большие комнаты / большая книга / чистая комната / чистая книга."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-pronouns-time",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-pronouns-honourifics-numerals",
+      "title": {
+        "en": "Honourific registers, possessives, and clock time",
+        "ru": "Вежливость, местоимения и время на часах",
+        "hi": "सर्वनाम, आदर और समय"
+      },
+      "summary": {
+        "en": "Honourific registers, possessives, and clock time",
+        "ru": "Вежливость, местоимения и время на часах"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-honourific-aap-tum",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-pronouns-time",
+      "title": {
+        "en": "Three register tiers: आप, तुम, तू",
+        "ru": "Три уровня обращения: आप, तुम, तू"
+      },
+      "summary": {
+        "en": "आप (polite/formal, plural verb), तुम (familiar peers/friends, -ओ verb), तू (intimate family/prayer/poetry — avoid with acquaintances).",
+        "ru": "आप (вежливое, глагол мн. ч.), तुम (дружеское, окончание -ओ), तू (интимное в семье/поэзии — не употребляйте с незнакомыми)."
+      },
+      "lessonIds": [
+        "lesson:a1-01-first-connections"
+      ]
+    },
+    {
+      "id": "grammar:ex-honourifics",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-honourific-aap-tum",
+      "title": {
+        "hi": "आप आइए। / तुम आओ।",
+        "en": "Please come (polite). / Come (familiar).",
+        "ru": "Пожалуйста, приходите (вежливо). / Приходи (на ты)."
+      },
+      "summary": {
+        "en": "Always default to आप with new people and service staff.",
+        "ru": "Всегда начинайте с आप при общении с новыми людьми."
+      },
+      "example": {
+        "hi": "आप आइए। / तुम आओ।",
+        "latinApprox": "aap aaiye. / tum aao.",
+        "cyrillicApprox": "ап айе. / тум ао.",
+        "en": "Please come (polite). / Come (familiar).",
+        "ru": "Пожалуйста, приходите (вежливо). / Приходи (на ты)."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-possessive-body-parts",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-pronouns-time",
+      "title": {
+        "en": "Pronoun oblique forms before postpositions",
+        "ru": "Косвенные формы местоимений перед послелогами"
+      },
+      "summary": {
+        "en": "मैं + में/पर -> मुझ में/पर, मैं + का/के/की -> मेरा/मेरे/मेरी; यह + में -> इसमें; वह + में -> उसमें; कौन + में -> किस में; आप + को -> आपको; हम + को -> हमें (or हमको).",
+        "ru": "मैं + का -> मेरा/मेरे/मेरी; यह -> इस; वह -> उस; कौन/क्या -> किस; आप + को -> आपको; हम + को -> हमें."
+      },
+      "lessonIds": [
+        "lesson:a2-02-practical-health-needs"
+      ]
+    },
+    {
+      "id": "grammar:ex-pronoun-oblique",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-possessive-body-parts",
+      "title": {
+        "hi": "इस कमरे में, मेरे सिर में, आपको क्या चाहिए?",
+        "en": "In this room, in my head, what do you need?",
+        "ru": "В этой комнате, у меня в голове, что вам нужно?"
+      },
+      "summary": {
+        "en": "Memorising इस/उस/किस/मेरे unlocks accurate postpositional phrases.",
+        "ru": "Формы इस/उस/किस/मेरे лежат в основе всех послеложных сочетаний."
+      },
+      "example": {
+        "hi": "इस कमरे में, मेरे सिर में, आपको क्या चाहिए?",
+        "latinApprox": "is kamre men, mere sir men, aapko kyaa chaahiye?",
+        "cyrillicApprox": "ис камре ме, мере сир ме, апко кья чахие?",
+        "en": "In this room, in my head, what do you need?",
+        "ru": "В этой комнате, у меня в голове, что вам нужно?"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-basic-numerals",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-pronouns-time",
+      "title": {
+        "en": "Hindi numerals 1 to 100 basics",
+        "ru": "Числительные от 1 до 100"
+      },
+      "summary": {
+        "en": "Hindi numbers 1–100 have distinct historical forms (एक, दो, तीन, चार, पाँच, छह, सात, आठ, नौ, दस, बीस, पचास, सौ) that behave invariantly before nouns.",
+        "ru": "Числительные 1–100 (एक, दो, तीन ... दस, बीस, पचास, सौ) имеют индивидуальные корни и не склоняются перед существительными."
+      },
+      "lessonIds": [
+        "lesson:a1-04-local-market-shop"
+      ]
+    },
+    {
+      "id": "grammar:ex-numerals",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-basic-numerals",
+      "title": {
+        "hi": "छह केले, सौ रुपये",
+        "en": "Six bananas, one hundred rupees.",
+        "ru": "Шесть бананов, сто рупий."
+      },
+      "summary": {
+        "en": "Learn 1–20 and tens 30–100 first for everyday market prices and times.",
+        "ru": "Для цен и времени в первую очередь освойте 1–20 и десятки."
+      },
+      "example": {
+        "hi": "छह केले, सौ रुपये",
+        "latinApprox": "chhah kele, sau rupaye",
+        "cyrillicApprox": "чхах келе, сау рупае",
+        "en": "Six bananas, one hundred rupees.",
+        "ru": "Шесть бананов, сто рупий."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-clock-time",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-pronouns-time",
+      "title": {
+        "en": "Telling clock time (बजा/बजे, सवा, साढ़े, पौने, डेढ़, ढाई)",
+        "ru": "Обозначение времени на часах"
+      },
+      "summary": {
+        "en": "1:00 = एक बजा है; 2:00–12:00 = दो बजे हैं; 1:30 = डेढ़ बजे; 2:30 = ढाई बजे; 3:30+ = साढ़े तीन बजे; :15 = सवा; :45 = पौने (next hour).",
+        "ru": "1:00 = एक बजा है; 2:00–12:00 = दो बजे हैं; 1:30 = डेढ़ बजे; 2:30 = ढाई बजे; 3:30+ = साढ़े तीन बजे; :15 = सवा; :45 = पौने (к следующему часу)."
+      },
+      "lessonIds": [
+        "lesson:a1-06-daily-routine"
+      ]
+    },
+    {
+      "id": "grammar:ex-clock-time",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-clock-time",
+      "title": {
+        "hi": "सवा दो बजे (2:15), ढाई बजे (2:30), पौने तीन बजे (2:45)",
+        "en": "Quarter past two, half past two, quarter to three.",
+        "ru": "Четверть третьего, половина третьего, без четверти три."
+      },
+      "summary": {
+        "en": "Note पौने तीन (quarter less than 3) equals 2:45.",
+        "ru": "पौने तीन («без четверти три») означает 2:45."
+      },
+      "example": {
+        "hi": "सवा दो बजे (2:15), ढाई बजे (2:30), पौने तीन बजे (2:45)",
+        "latinApprox": "savaa do baje, dhaaii baje, paune tiin baje",
+        "cyrillicApprox": "сава до бадже, дхаи бадже, паунэ тин бадже",
+        "en": "Quarter past two, half past two, quarter to three.",
+        "ru": "Четверть третьего, половина третьего, без четверти три."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-particles-conjunctions",
+      "layer": "topic",
+      "level": "A2",
+      "parentId": "grammar:area-function-words",
+      "title": {
+        "en": "Discourse particles and clause connectors",
+        "ru": "Дискурсивные частицы и союзы",
+        "hi": "निपात और समुच्चयबोधक"
+      },
+      "summary": {
+        "en": "Discourse particles and clause connectors",
+        "ru": "Дискурсивные частицы и союзы"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-discourse-particles",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-particles-conjunctions",
+      "title": {
+        "en": "ही (only/precisely), भी (also/even), तो (contrast/topic)",
+        "ru": "Частицы ही (именно/только), भी (тоже/даже), तो (же/вот)"
+      },
+      "summary": {
+        "en": "Particles follow the focused word: आज ही (today itself), मैं भी (me too), चाय तो अच्छी है (the tea, at least, is good).",
+        "ru": "Частицы ставятся сразу после выделяемого слова: आज ही (именно сегодня), मैं भी (я тоже), चाय तो अच्छी है (чай-то хорош)."
+      },
+      "lessonIds": [
+        "lesson:a2-06-conversation-repair"
+      ]
+    },
+    {
+      "id": "grammar:ex-particles",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-discourse-particles",
+      "title": {
+        "hi": "मैं भी हिंदी सीख रहा हूँ। आज ही आना है।",
+        "en": "I too am learning Hindi. We must come today itself.",
+        "ru": "Я тоже учу хинди. Приехать нужно именно сегодня."
+      },
+      "summary": {
+        "en": "Changing which word precedes ही or भी shifts sentence emphasis.",
+        "ru": "Перестановка ही или भी к другому слову меняет логическое ударение."
+      },
+      "example": {
+        "hi": "मैं भी हिंदी सीख रहा हूँ। आज ही आना है।",
+        "latinApprox": "main bhii hindii siikh rahaa huun. aaj hii aanaa hai.",
+        "cyrillicApprox": "мэ бхи хинди сикх раха ху. адж хи ана хэ.",
+        "en": "I too am learning Hindi. We must come today itself.",
+        "ru": "Я тоже учу хинди. Приехать нужно именно сегодня."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-reason-conjunctions",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-particles-conjunctions",
+      "title": {
+        "en": "Cause and result with क्योंकि and इसलिए",
+        "ru": "Причина и следствие: क्योंकि и इसलिए"
+      },
+      "summary": {
+        "en": "क्योंकि ('because') introduces the reason after the main clause; इसलिए ('therefore / so') introduces the consequence.",
+        "ru": "क्योंकि («потому что») вводит причину, а इसलिए («поэтому») — следствие."
+      },
+      "lessonIds": [
+        "lesson:a2-04-invitations-and-plans"
+      ]
+    },
+    {
+      "id": "grammar:ex-reason-conjunctions",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-reason-conjunctions",
+      "title": {
+        "hi": "बारिश थी, इसलिए हम रुके। / हम रुके क्योंकि बारिश थी।",
+        "en": "It rained, so we stayed. / We stayed because it rained.",
+        "ru": "Шёл дождь, поэтому мы остались. / Мы остались, потому что шёл дождь."
+      },
+      "summary": {
+        "en": "Swap clause order cleanly using इसलिए vs क्योंकि.",
+        "ru": "Выбирайте इसलिए или क्योंकि в зависимости от порядка частей."
+      },
+      "example": {
+        "hi": "बारिश थी, इसलिए हम रुके। / हम रुके क्योंकि बारिश थी।",
+        "latinApprox": "baarish thii, isliye ham ruke. / ham ruke kyonkii baarish thii.",
+        "cyrillicApprox": "бариш тхи, ислие хам руке. / хам руке кьонки бариш тхи.",
+        "en": "It rained, so we stayed. / We stayed because it rained.",
+        "ru": "Шёл дождь, поэтому мы остались. / Мы остались, потому что шёл дождь."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-clause-structure",
+      "layer": "topic",
+      "level": "A1",
+      "parentId": "grammar:area-syntax",
+      "title": {
+        "en": "Word order, negation, and complex clauses",
+        "ru": "Порядок слов, отрицание и сложные предложения",
+        "hi": "पदक्रम और उपवाक्य"
+      },
+      "summary": {
+        "en": "Word order, negation, and complex clauses",
+        "ru": "Порядок слов, отрицание и сложные предложения"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-sov-order",
+      "layer": "rule",
+      "level": "A1",
+      "parentId": "grammar:topic-clause-structure",
+      "title": {
+        "en": "SOV word order, negation (नहीं/न/मत), and क्या questions",
+        "ru": "Порядок SOV, отрицание (नहीं/न/मत) и общие вопросы с क्या"
+      },
+      "summary": {
+        "en": "Standard Hindi order is Subject–Time–Place–Object–Verb. Place नहीं immediately before the verb (मैं नहीं खाता), मत with imperatives (मत बोलिए), and initial क्या for yes/no questions.",
+        "ru": "Обычный порядок: Подлежащее–Время–Место–Дополнение–Глагол. नहीं ставится прямо перед глаголом, मत — с повелением, а начальное क्या задаёт общий вопрос."
+      },
+      "lessonIds": [
+        "lesson:a1-01-first-connections"
+      ]
+    },
+    {
+      "id": "grammar:ex-sov-order",
+      "layer": "example",
+      "level": "A1",
+      "parentId": "grammar:rule-sov-order",
+      "title": {
+        "hi": "क्या आप सुबह कॉफ़ी नहीं पीते?",
+        "en": "Do you not drink coffee in the morning?",
+        "ru": "Вы не пьёте кофе по утрам?"
+      },
+      "summary": {
+        "en": "Notice question word order matches statement order with initial क्या.",
+        "ru": "Порядок слов в вопросе сохраняется, добавляется только क्या в начале."
+      },
+      "example": {
+        "hi": "क्या आप सुबह कॉफ़ी नहीं पीते?",
+        "latinApprox": "kyaa aap subah kofii nahiin piite?",
+        "cyrillicApprox": "кья ап субах кофи нахи пите?",
+        "en": "Do you not drink coffee in the morning?",
+        "ru": "Вы не пьёте кофе по утрам?"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-ki-complement-clauses",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-clause-structure",
+      "title": {
+        "en": "कि complement clauses",
+        "ru": "Придаточные изъяснительные с союзом कि"
+      },
+      "summary": {
+        "en": "Unlike postpositions, the complementiser कि ('that') stands at the start of a subordinate clause after verbs of saying, thinking, or feeling: उन्होंने कहा कि..., मुझे लगता है कि...",
+        "ru": "Союз कि («что») открывает придаточное предложение после глаголов речи, мысли и ощущения: उन्होंने कहा कि..., मुझे लगता है कि..."
+      },
+      "lessonIds": [
+        "lesson:a2-06-conversation-repair"
+      ]
+    },
+    {
+      "id": "grammar:ex-ki-clause",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-ki-complement-clauses",
+      "title": {
+        "hi": "मुझे लगता है कि यह सही है।",
+        "en": "I think that this is correct.",
+        "ru": "Мне кажется, что это правильно."
+      },
+      "summary": {
+        "en": "Note short vowel ि on कि (complementiser) vs long ी on की (possessive/past of करना).",
+        "ru": "Различайте краткое कि («что») и долгое की (притяжательный послелог или глагол)."
+      },
+      "example": {
+        "hi": "मुझे लगता है कि यह सही है।",
+        "latinApprox": "mujhe lagtaa hai ki yah sahii hai.",
+        "cyrillicApprox": "муджхе лагта хэ ки ях сахи хэ.",
+        "en": "I think that this is correct.",
+        "ru": "Мне кажется, что это правильно."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-opinion-frames",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-clause-structure",
+      "title": {
+        "en": "Opinion frames (मेरे विचार से, मुझे लगता है कि)",
+        "ru": "Выражение мнения (मेरे विचार से, मुझे लगता है कि)"
+      },
+      "summary": {
+        "en": "Introduce personal views politely with मेरे विचार से ('in my opinion'), मेरी राय में ('in my view'), or मुझे लगता है कि ('it seems to me that').",
+        "ru": "Вежливо вводите мнение с помощью मेरे विचार से («по моему мнению») или मुझे लगता है कि («мне кажется, что»)."
+      },
+      "lessonIds": [
+        "lesson:a2-06-conversation-repair"
+      ]
+    },
+    {
+      "id": "grammar:ex-opinion-frames",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-opinion-frames",
+      "title": {
+        "hi": "मेरे विचार से अभ्यास बहुत ज़रूरी है।",
+        "en": "In my opinion, practice is very important.",
+        "ru": "По моему мнению, практика очень важна."
+      },
+      "summary": {
+        "en": "Keep विचार masculine oblique with मेरे.",
+        "ru": "Слово विचार мужского рода, поэтому मेरे विचार से."
+      },
+      "example": {
+        "hi": "मेरे विचार से अभ्यास बहुत ज़रूरी है।",
+        "latinApprox": "mere vichaar se abhyaas bahut zaruurii hai.",
+        "cyrillicApprox": "мере вичар се абхьяс бахут зарури хэ.",
+        "en": "In my opinion, practice is very important.",
+        "ru": "По моему мнению, практика очень важна."
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:topic-strata-roots",
+      "layer": "topic",
+      "level": "A2",
+      "parentId": "grammar:area-word-formation-strata",
+      "title": {
+        "en": "Lexical strata and derivational morphology",
+        "ru": "Пласты лексики и словообразование",
+        "hi": "शब्द-भंडार और व्युत्पत्ति"
+      },
+      "summary": {
+        "en": "Lexical strata and derivational morphology",
+        "ru": "Пласты лексики и словообразование"
+      },
+      "lessonIds": []
+    },
+    {
+      "id": "grammar:rule-lexical-strata",
+      "layer": "rule",
+      "level": "A2",
+      "parentId": "grammar:topic-strata-roots",
+      "title": {
+        "en": "Tadbhava, tatsama, Perso-Arabic, and English strata",
+        "ru": "Исконная (тадбхава), санскритская (татсама), персо-арабская и английская лексика"
+      },
+      "summary": {
+        "en": "Modern Standard Hindi blends inherited tadbhava everyday verbs/nouns (घर, दूध, पढ़ना), learned tatsama Sanskrit words (भाषा, विचार, यात्रा), Perso-Arabic everyday vocabulary with nukta sounds (शहर, किताब, सफ़र, साफ़, वक़्त), and modern English loans (ट्रेन, स्टेशन, होटल).",
+        "ru": "Лексика хинди объединяет исконные слова тадбхава (घर, दूध, पढ़ना), санскритизмы татсама (भाषा, विचार, यात्रा), персо-арабские заимствования (शहर, किताब, सफ़र, साफ़) и современные англицизмы (ट्रेन, स्टेशन, होटल)."
+      },
+      "lessonIds": [
+        "lesson:a2-01-travel-train-tickets",
+        "lesson:a2-06-conversation-repair"
+      ]
+    },
+    {
+      "id": "grammar:ex-lexical-strata",
+      "layer": "example",
+      "level": "A2",
+      "parentId": "grammar:rule-lexical-strata",
+      "title": {
+        "hi": "दवा, दवाई और औषधि",
+        "en": "Everyday Perso-Arabic vs formal Sanskrit register.",
+        "ru": "Повседневное персо-арабское слово и книжный санскритский синоним."
+      },
+      "summary": {
+        "en": "A1 and A2 learners focus first on natural everyday words across all four strata.",
+        "ru": "На уровнях A1–A2 в центре внимания естественная разговорная лексика."
+      },
+      "example": {
+        "hi": "दवा, दवाई और औषधि",
+        "latinApprox": "davaa, davaaii aur aushadhi",
+        "cyrillicApprox": "дава, даваи ор аушадхи",
+        "en": "Everyday Perso-Arabic vs formal Sanskrit register.",
+        "ru": "Повседневное персо-арабское слово и книжный санскритский синоним."
+      },
+      "lessonIds": []
+    }
+  ],
+  "crossLinks": [
+    {
+      "from": "grammar:rule-oblique-singular",
+      "to": "grammar:rule-adjective-agreement",
+      "en": "Oblique case triggers -आ -> -ए changes on both agreeing adjectives and marked masculine nouns together.",
+      "ru": "Косвенный падеж одновременно переводит -आ в -ए и у согласуемых прилагательных, и у маркированных существительных мужского рода."
+    },
+    {
+      "from": "grammar:rule-possessive-ka-ke-ki",
+      "to": "grammar:rule-possession-ke-paas",
+      "en": "Choosing between का/के/की, के पास, and को depends on whether the possessed item is a relative, an object, or an internal state.",
+      "ru": "Выбор между का/के/की, के पास и को зависит от того, идёт ли речь о родстве, вещи или внутреннем состоянии."
+    },
+    {
+      "from": "grammar:rule-ergative-ne",
+      "to": "grammar:rule-irregular-past-participles",
+      "en": "Ergative sentences frequently combine ने with irregular transitive participles (किया, दिया, लिया, पी).",
+      "ru": "Эргативные предложения часто сочетают ने с нерегулярными формами переходных глаголов (किया, दिया, लिया, पी)."
+    },
+    {
+      "from": "grammar:rule-future-tense",
+      "to": "grammar:rule-subjunctive-suggestions",
+      "en": "The future tense directly builds on the subjunctive stem by adding -गा, -गी, or -गे.",
+      "ru": "Будущее время образуется прямо от основы сослагательного наклонения с помощью суффиксов -गा, -गी, -गे."
+    },
+    {
+      "from": "grammar:rule-dative-experiencer",
+      "to": "grammar:rule-chahiye-dative",
+      "en": "Both health symptoms (मुझे बुखार है) and requests (मुझे चाय चाहिए) place the person in the dative case with को/मुझे.",
+      "ru": "И симптомы (मुझे बुखार है), и желания (मुझे चाय चाहिए) ставят лицо в дательный падеж с को/मुझे."
+    },
+    {
+      "from": "grammar:rule-nasal-nukta-schwa",
+      "to": "grammar:rule-lexical-strata",
+      "en": "Nukta letters (क़ ख़ ग़ ज़ फ़) mostly appear in Perso-Arabic and English lexical strata, whereas ड़/ढ़ appear in inherited tadbhava words.",
+      "ru": "Буквы с нуктой (क़ ख़ ग़ ज़ फ़) характерны для персо-арабского и английского пластов, а ड़/ढ़ — для исконной лексики."
+    }
+  ]
+}

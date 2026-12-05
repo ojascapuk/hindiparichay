@@ -1,0 +1,704 @@
+{
+  "bridgeCards": [
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "нам",
+      "en": "name",
+      "hi": "नाम",
+      "id": "bridge:pie-name",
+      "latinApprox": "naam",
+      "note": {
+        "en": "Inherited Proto-Indo-European sister cognate (*h₁nómn̥). Hindi and Russian are distant sister branches; Russian did not descend from Sanskrit or Hindi.",
+        "ru": "Общее индоевропейское наследие (*h₁nómn̥). Хинди и русский — далёкие родственные ветви; русский язык не происходит от санскрита или хинди."
+      },
+      "ru": "имя"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "мата",
+      "en": "mother",
+      "hi": "माता",
+      "id": "bridge:pie-mother",
+      "latinApprox": "maataa",
+      "note": {
+        "en": "Shared Proto-Indo-European root (*méh₂tēr) preserved independently in Indo-Aryan, Slavic, and Germanic.",
+        "ru": "Общий праиндоевропейский корень (*méh₂tēr), независимо сохранившийся в индоарийской, славянской и германской ветвях."
+      },
+      "ru": "мать"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "бхаи",
+      "en": "brother",
+      "hi": "भाई",
+      "id": "bridge:pie-brother",
+      "latinApprox": "bhaaii",
+      "note": {
+        "en": "Inherited cognate from Proto-Indo-European *bʰréh₂tēr (Sanskrit भ्रातृ -> Hindi भाई; Slavic брат).",
+        "ru": "Родственное слово из праиндоевропейского *bʰréh₂tēr (санскрит भ्रातृ -> хинди भाई; славянское «брат»)."
+      },
+      "ru": "брат"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "ная",
+      "en": "new",
+      "hi": "नया",
+      "id": "bridge:pie-new",
+      "latinApprox": "nayaa",
+      "note": {
+        "en": "Inherited Proto-Indo-European cognate (*néwos) linking Sanskrit नव / Hindi नया with Russian новый and English new.",
+        "ru": "Индоевропейский когнат (*néwos), связывающий санскрит नव / хинди नया с русским «новый» и английским new."
+      },
+      "ru": "новый"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "до",
+      "en": "two",
+      "hi": "दो",
+      "id": "bridge:pie-two",
+      "latinApprox": "do",
+      "note": {
+        "en": "Inherited numeral cognate (*dwóh₁) shared across Indo-Aryan, Slavic, and Germanic sister branches.",
+        "ru": "Унаследованное индоевропейское числительное (*dwóh₁), общее для родственных индоевропейских ветвей."
+      },
+      "ru": "два"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "джанна",
+      "en": "to know",
+      "hi": "जानना",
+      "id": "bridge:pie-know",
+      "latinApprox": "jaannaa",
+      "note": {
+        "en": "Inherited cognate from Proto-Indo-European *ǵneh₃- ('to know'). Note the regular historical sound correspondence j / z / kn.",
+        "ru": "Общий индоевропейский корень *ǵneh₃- («знать»); различия начальных согласных объясняются регулярными историческими законами."
+      },
+      "ru": "знать"
+    },
+    {
+      "category": "pie-cognate",
+      "cyrillicApprox": "рат",
+      "en": "night",
+      "hi": "रात",
+      "id": "bridge:pie-night",
+      "latinApprox": "raat",
+      "note": {
+        "en": "While everyday Hindi रात comes from Sanskrit रात्रि (another root), formal Hindi नक्त / रात्रि sits beside PIE *nókʷts (Russian ночь, English night) — a good reminder to verify roots rather than guessing from sound.",
+        "ru": "Повседневное रात восходит к санскр. रात्रि, тогда как родство с «ночь» и night относится к другому индоевропейскому корню *nókʷts (санскр. नक्त) — важный пример точности этимологии."
+      },
+      "ru": "ночь"
+    },
+    {
+      "category": "cultural-areal-loanword",
+      "cyrillicApprox": "йог",
+      "en": "yoga",
+      "hi": "योग",
+      "id": "bridge:loan-yoga",
+      "latinApprox": "yog",
+      "note": {
+        "en": "Cultural loanword borrowed internationally from Sanskrit योग ('union or discipline'); note final schwa drops in Hindi pronunciation (yog).",
+        "ru": "Международное культурное заимствование из санскрита योग («единение, практика»); в хинди конечный краткий «а» редуцируется (йог)."
+      },
+      "ru": "йога"
+    },
+    {
+      "category": "cultural-areal-loanword",
+      "cyrillicApprox": "базар",
+      "en": "bazaar and market",
+      "hi": "बाज़ार",
+      "id": "bridge:loan-bazaar",
+      "latinApprox": "baazaar",
+      "note": {
+        "en": "Areal Persian loanword (bāzār) adopted independently into both Hindi (with nukta ज़) and Russian/English trade vocabulary.",
+        "ru": "Ареальное персидское заимствование (bāzār), вошедшее и в хинди (बाज़ार), и в русский язык («базар»)."
+      },
+      "ru": "базар"
+    },
+    {
+      "category": "cultural-areal-loanword",
+      "cyrillicApprox": "чай",
+      "en": "tea",
+      "hi": "चाय",
+      "id": "bridge:loan-chai",
+      "latinApprox": "chaay",
+      "note": {
+        "en": "Overland trade loanword from Chinese chá via Persian into both Hindi (चाय) and Russian (чай), unlike English 'tea' from coastal Min Nan.",
+        "ru": "Торговое заимствование по сухопутному пути из китайского chá через персидский в хинди (चाय) и русский (чай)."
+      },
+      "ru": "чай"
+    },
+    {
+      "category": "false-friend",
+      "cyrillicApprox": "мама",
+      "en": "maternal uncle (false friend with Russian мама)",
+      "hi": "मामा",
+      "id": "bridge:trap-maamaa",
+      "latinApprox": "maamaa",
+      "note": {
+        "en": "False friend alert: Hindi मामा means 'mother's brother' (maternal uncle), whereas 'mother' is माँ or माता.",
+        "ru": "Ложный друг переводчика: в хинди मामा — это брат матери (дядя), а «мама» по-хинди — माँ или माता."
+      },
+      "ru": "дядя по матери (НЕ мама)"
+    },
+    {
+      "category": "false-friend",
+      "cyrillicApprox": "дам",
+      "en": "price or cost (false friend with Russian дама)",
+      "hi": "दाम",
+      "id": "bridge:trap-daam",
+      "latinApprox": "daam",
+      "note": {
+        "en": "False friend alert: Hindi दाम means 'price' (from drachma/dramma), unrelated to Russian 'дама' or French 'dame'. Surface similarity alone never proves shared origin.",
+        "ru": "Ложный друг переводчика: दाम в хинди означает «цена» и не имеет ничего общего с русским словом «дама». Внешнее созвучие само по себе не доказывает родство."
+      },
+      "ru": "цена (НЕ дама)"
+    }
+  ],
+  "connections": [
+    {
+      "edges": [
+        {
+          "explanation": {
+            "en": "Adding -आ- turns an action done by the subject into one directed by the subject.",
+            "ru": "Суффикс -आ- превращает собственное действие в действие, направляемое субъектом."
+          },
+          "from": "n-karna",
+          "label": {
+            "en": "+ आ (causative 1)",
+            "ru": "+ आ (каузатив 1)"
+          },
+          "to": "n-karaana"
+        },
+        {
+          "explanation": {
+            "en": "Adding -वा- delegates the task through an intermediary.",
+            "ru": "Суффикс -वा- передаёт выполнение через посредника."
+          },
+          "from": "n-karaana",
+          "label": {
+            "en": "+ वा (causative 2)",
+            "ru": "+ वा (каузатив 2)"
+          },
+          "to": "n-karvaana"
+        },
+        {
+          "explanation": {
+            "en": "पढ़ाना means 'to teach' (literally to cause someone to read/study).",
+            "ru": "पढ़ाना означает «преподавать» (буквально «побуждать читать/учиться»)."
+          },
+          "from": "n-padhna",
+          "label": {
+            "en": "+ आ (teach)",
+            "ru": "+ आ (обучать)"
+          },
+          "to": "n-padhaana"
+        },
+        {
+          "explanation": {
+            "en": "पढ़वाना means 'to arrange for someone to teach or read'.",
+            "ru": "पढ़वाना означает «организовать чьё-то обучение через преподавателя»."
+          },
+          "from": "n-padhaana",
+          "label": {
+            "en": "+ वा (arrange teaching)",
+            "ru": "+ वा (нанимать учителя)"
+          },
+          "to": "n-padhvaana"
+        }
+      ],
+      "id": "connection:causative-triads",
+      "nodes": [
+        {
+          "en": "to do (basic)",
+          "hi": "करना",
+          "id": "n-karna",
+          "ru": "делать (базовый)"
+        },
+        {
+          "en": "to get done (direct causative)",
+          "hi": "कराना",
+          "id": "n-karaana",
+          "ru": "заставлять сделать / организовывать"
+        },
+        {
+          "en": "to have done via someone (indirect)",
+          "hi": "करवाना",
+          "id": "n-karvaana",
+          "ru": "сделать через третье лицо"
+        },
+        {
+          "en": "to read or study",
+          "hi": "पढ़ना",
+          "id": "n-padhna",
+          "ru": "читать или учиться"
+        },
+        {
+          "en": "to teach (cause to read)",
+          "hi": "पढ़ाना",
+          "id": "n-padhaana",
+          "ru": "учить или преподавать"
+        },
+        {
+          "en": "to have someone teach or read",
+          "hi": "पढ़वाना",
+          "id": "n-padhvaana",
+          "ru": "организовать обучение через кого-то"
+        }
+      ],
+      "summary": {
+        "en": "Hindi systematically derives direct causative (-आ-) and double causative (-वा-) stems from basic verbs.",
+        "ru": "Хинди регулярно образует понудительные основы первой (-आ-) и второй (-वा-) ступени от базовых глаголов."
+      },
+      "title": {
+        "en": "Causative verb triads",
+        "hi": "प्रेरणार्थक क्रिया शृंखला",
+        "ru": "Каузативные тройки глаголов"
+      }
+    },
+    {
+      "edges": [
+        {
+          "explanation": {
+            "en": "Marked masculine लड़का shifts to लड़के before postposition को.",
+            "ru": "लड़का переходит в लड़के перед послелогом को."
+          },
+          "from": "n-ladka",
+          "label": {
+            "en": "+ को (-आ -> -ए)",
+            "ru": "+ को (-आ -> -ए)"
+          },
+          "to": "n-ladke-ko"
+        },
+        {
+          "explanation": {
+            "en": "कमरा shifts to oblique कमरे before locative में.",
+            "ru": "कमरा переходит в कमरे перед में."
+          },
+          "from": "n-kamra",
+          "label": {
+            "en": "+ में (-आ -> -ए)",
+            "ru": "+ में (-आ -> -ए)"
+          },
+          "to": "n-kamre-men"
+        },
+        {
+          "explanation": {
+            "en": "All plural nouns take -ओं before any postposition.",
+            "ru": "Во множественном числе перед любым послелогом ставится -ओं."
+          },
+          "from": "n-kitaaben",
+          "label": {
+            "en": "+ में (-एँ -> -ओं)",
+            "ru": "+ में (-एँ -> -ओं)"
+          },
+          "to": "n-kitaabon-men"
+        }
+      ],
+      "id": "connection:oblique-postpositions",
+      "nodes": [
+        {
+          "en": "boy (direct sg.)",
+          "hi": "लड़का",
+          "id": "n-ladka",
+          "ru": "мальчик (прям. ед. ч.)"
+        },
+        {
+          "en": "to the boy (oblique + को)",
+          "hi": "लड़के को",
+          "id": "n-ladke-ko",
+          "ru": "мальчику (косв. + को)"
+        },
+        {
+          "en": "room (direct sg.)",
+          "hi": "कमरा",
+          "id": "n-kamra",
+          "ru": "комната (прям. ед. ч.)"
+        },
+        {
+          "en": "in the room (oblique + में)",
+          "hi": "कमरे में",
+          "id": "n-kamre-men",
+          "ru": "в комнате (косв. + में)"
+        },
+        {
+          "en": "books (direct pl.)",
+          "hi": "किताबें",
+          "id": "n-kitaaben",
+          "ru": "книги (прям. мн. ч.)"
+        },
+        {
+          "en": "in the books (oblique pl. + में)",
+          "hi": "किताबों में",
+          "id": "n-kitaabon-men",
+          "ru": "в книгах (косв. мн. ч. + में)"
+        }
+      ],
+      "summary": {
+        "en": "Adding a postposition shifts marked masculine -आ nouns to -ए and all plural nouns to -ओं.",
+        "ru": "Присоединение послелога переводит существительные мужского рода на -आ в -ए, а все существительные множественного числа — в -ओं."
+      },
+      "title": {
+        "en": "Postposition-triggered oblique inflection",
+        "hi": "परसर्ग और तिर्यक कारक",
+        "ru": "Косвенный падеж перед послелогами"
+      }
+    },
+    {
+      "edges": [
+        {
+          "explanation": {
+            "en": "Pluralising कमरा changes बड़ा -> बड़े, कमरा -> कमरे, अच्छा -> अच्छे, and है -> हैं.",
+            "ru": "Множественное число меняет всю цепочку: बड़ा -> बड़े, कमरा -> कमरे, अच्छा -> अच्छे, है -> हैं."
+          },
+          "from": "n-msg",
+          "label": {
+            "en": "plural shift (-आ -> -ए, है -> हैं)",
+            "ru": "сдвиг во мн. ч. (-आ -> -ए, है -> हैं)"
+          },
+          "to": "n-mpl"
+        },
+        {
+          "explanation": {
+            "en": "Feminine किताब pulls both बड़ा and अच्छा to -ई (बड़ी, अच्छी).",
+            "ru": "Женский род किताब переводит बड़ा и अच्छा в बड़ी и अच्छी."
+          },
+          "from": "n-msg",
+          "label": {
+            "en": "gender shift (-आ -> -ई)",
+            "ru": "смена рода (-आ -> -ई)"
+          },
+          "to": "n-fsg"
+        }
+      ],
+      "id": "connection:agreement-chain",
+      "nodes": [
+        {
+          "en": "The big room is good (m. sg.)",
+          "hi": "बड़ा कमरा अच्छा है",
+          "id": "n-msg",
+          "ru": "Большая комната хороша (м. р. ед. ч.)"
+        },
+        {
+          "en": "The big rooms are good (m. pl.)",
+          "hi": "बड़े कमरे अच्छे हैं",
+          "id": "n-mpl",
+          "ru": "Большие комнаты хороши (м. р. мн. ч.)"
+        },
+        {
+          "en": "The big book is good (f. sg.)",
+          "hi": "बड़ी किताब अच्छी है",
+          "id": "n-fsg",
+          "ru": "Большая книга хороша (ж. р. ед. ч.)"
+        }
+      ],
+      "summary": {
+        "en": "Grammatical gender and number ripple across adjectives, nouns, and finite verbs together.",
+        "ru": "Грамматический род и число последовательно отражаются в прилагательных, существительных и глаголах."
+      },
+      "title": {
+        "en": "Adjective, noun, and verb agreement",
+        "hi": "विशेषण, संज्ञा और क्रिया का समन्वय",
+        "ru": "Согласование прилагательного, существительного и глагола"
+      }
+    },
+    {
+      "edges": [
+        {
+          "explanation": {
+            "en": "Base verb stem + -ना forms the dictionary infinitive.",
+            "ru": "Основа + -ना образует словарный инфинитив."
+          },
+          "from": "n-padh-root",
+          "label": {
+            "en": "+ ना (infinitive)",
+            "ru": "+ ना (инфинитив)"
+          },
+          "to": "n-padhna-w"
+        },
+        {
+          "explanation": {
+            "en": "-आई derives a feminine activity noun: पढ़ाई (studies).",
+            "ru": "Суффикс -आई образует существительное женского рода: पढ़ाई (учёба)."
+          },
+          "from": "n-padh-root",
+          "label": {
+            "en": "+ आई (abstract f.)",
+            "ru": "+ आई (отвлеч. ж. р.)"
+          },
+          "to": "n-padhaai"
+        },
+        {
+          "explanation": {
+            "en": "लिख- + -ना forms लिखना (to write).",
+            "ru": "लिख- + -ना даёт लिखना (писать)."
+          },
+          "from": "n-likh-root",
+          "label": {
+            "en": "+ ना (infinitive)",
+            "ru": "+ ना (инфинитив)"
+          },
+          "to": "n-likhna-w"
+        },
+        {
+          "explanation": {
+            "en": "लिख- + -आई forms लिखाई (handwriting / writing task).",
+            "ru": "लिख- + -आई образует लिखाई (почерк / письмо)."
+          },
+          "from": "n-likh-root",
+          "label": {
+            "en": "+ आई (abstract f.)",
+            "ru": "+ आई (отвлеч. ж. р.)"
+          },
+          "to": "n-likhaai"
+        },
+        {
+          "explanation": {
+            "en": "Sanskrit vowel strengthening (लिख -> लेख) + -अक forms लेखक (writer).",
+            "ru": "Санскритское чередование гласной (लिख -> लेख) + -अक даёт लेखक (писатель)."
+          },
+          "from": "n-likh-root",
+          "label": {
+            "en": "guna + अक (agent)",
+            "ru": "гуна + अक (деятель)"
+          },
+          "to": "n-lekhak"
+        }
+      ],
+      "id": "connection:derivational-roots",
+      "nodes": [
+        {
+          "en": "study root",
+          "hi": "पढ़-",
+          "id": "n-padh-root",
+          "ru": "корень чтения/учёбы"
+        },
+        {
+          "en": "to read and study (verb)",
+          "hi": "पढ़ना",
+          "id": "n-padhna-w",
+          "ru": "читать и учиться (глагол)"
+        },
+        {
+          "en": "studies and education (f. noun)",
+          "hi": "पढ़ाई",
+          "id": "n-padhaai",
+          "ru": "учёба (сущ. ж. р.)"
+        },
+        {
+          "en": "write root",
+          "hi": "लिख-",
+          "id": "n-likh-root",
+          "ru": "корень письма"
+        },
+        {
+          "en": "to write (verb)",
+          "hi": "लिखना",
+          "id": "n-likhna-w",
+          "ru": "писать (глагол)"
+        },
+        {
+          "en": "handwriting and writing (f. noun)",
+          "hi": "लिखाई",
+          "id": "n-likhaai",
+          "ru": "почерк и письмо (сущ. ж. р.)"
+        },
+        {
+          "en": "author and writer (tatsama)",
+          "hi": "लेखक",
+          "id": "n-lekhak",
+          "ru": "писатель и автор (татсама)"
+        }
+      ],
+      "summary": {
+        "en": "Recognising shared verb and Sanskrit/Prakrit roots connects infinitives, abstract nouns, and agent nouns.",
+        "ru": "Узнавание общих корней связывает глаголы, отвлечённые существительные и названия деятелей."
+      },
+      "title": {
+        "en": "Derivational root families",
+        "hi": "धातु और शब्द-परिवार",
+        "ru": "Корневые словообразовательные семьи"
+      }
+    }
+  ],
+  "disclaimer": {
+    "en": "Cross-level enrichment module: complements A1 and A2 units without locking learners into a strict CEFR sequence.",
+    "ru": "Межуровневый модуль обогащения: дополняет уроки A1 и A2 без жёсткой привязки к порядку CEFR."
+  },
+  "enrichmentScope": "cross-level-enrichment",
+  "forgeTargets": [
+    {
+      "componentTiles": [
+        "कमरे",
+        "में"
+      ],
+      "cyrillicApprox": "камре ме",
+      "distractorTiles": [
+        "कमरा",
+        "पर"
+      ],
+      "en": "in the room",
+      "explanation": {
+        "en": "Marked masculine कमरा shifts to oblique कमरे before postposition में.",
+        "ru": "Существительное कमरा переходит в косвенную форму कमरे перед послелогом में."
+      },
+      "id": "forge:kamre-men",
+      "latinApprox": "kamre men",
+      "ru": "в комнате",
+      "targetHi": "कमरे में",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "मुझे",
+        "चाय",
+        "चाहिए"
+      ],
+      "cyrillicApprox": "муджхе чай чахие",
+      "distractorTiles": [
+        "मैं",
+        "हूँ"
+      ],
+      "en": "I would like tea",
+      "explanation": {
+        "en": "Use dative मुझे (not nominative मैं) with desired item + चाहिए.",
+        "ru": "С चाहिए используется дательный падеж मुझे (а не मैं)."
+      },
+      "id": "forge:mujhe-chaahiye",
+      "latinApprox": "mujhe chaay chaahiye",
+      "ru": "Мне нужен чай",
+      "targetHi": "मुझे चाय चाहिए",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "पढ़",
+        "आई"
+      ],
+      "cyrillicApprox": "падхаи",
+      "distractorTiles": [
+        "ना",
+        "ईं"
+      ],
+      "en": "studies and studying",
+      "explanation": {
+        "en": "Adding feminine abstract suffix -आई to the stem पढ़- forms पढ़ाई (studies).",
+        "ru": "Присоединение суффикса -आई к основе पढ़- даёт существительное पढ़ाई (учёба)."
+      },
+      "id": "forge:padhaai",
+      "latinApprox": "padhaaii",
+      "ru": "учёба и занятия",
+      "targetHi": "पढ़ाई",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "रोट",
+        "इयाँ"
+      ],
+      "cyrillicApprox": "ротия",
+      "distractorTiles": [
+        "एँ",
+        "ओं"
+      ],
+      "en": "flatbreads (plural)",
+      "explanation": {
+        "en": "Feminine nouns in -ई shorten to -इयाँ in the direct plural.",
+        "ru": "Существительные женского рода на -ई в прямом множественном числе образуют -इयाँ."
+      },
+      "id": "forge:rotiyaan",
+      "latinApprox": "rotiyaan",
+      "ru": "лепёшки роти (мн. ч.)",
+      "targetHi": "रोटियाँ",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "किताबों",
+        "में"
+      ],
+      "cyrillicApprox": "китабо ме",
+      "distractorTiles": [
+        "किताबें",
+        "को"
+      ],
+      "en": "in the books",
+      "explanation": {
+        "en": "Plural nouns take oblique -ओं before a postposition: किताबों में.",
+        "ru": "Во множественном числе перед послелогом используется окончание -ओं: किताबों में."
+      },
+      "id": "forge:kitaabon-men",
+      "latinApprox": "kitaabon men",
+      "ru": "в книгах",
+      "targetHi": "किताबों में",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "मैंने",
+        "देखा"
+      ],
+      "cyrillicApprox": "мэне декха",
+      "distractorTiles": [
+        "मैं",
+        "गया"
+      ],
+      "en": "I saw (it)",
+      "explanation": {
+        "en": "Transitive देखना in perfective past takes ergative मैंने.",
+        "ru": "Переходный глагол देखना в простом прошедшем требует эргатива मैंने."
+      },
+      "id": "forge:mainne-dekhaa",
+      "latinApprox": "mainne dekhaa",
+      "ru": "я видел(а)",
+      "targetHi": "मैंने देखा",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "पार्क",
+        "के सामने"
+      ],
+      "cyrillicApprox": "парк ке самне",
+      "distractorTiles": [
+        "का पास",
+        "की में"
+      ],
+      "en": "in front of the park",
+      "explanation": {
+        "en": "Compound postposition के सामने always uses fixed के.",
+        "ru": "Сложный послелог के सामने всегда сохраняет неизменяемое के."
+      },
+      "id": "forge:ke-saamne",
+      "latinApprox": "paark ke saamne",
+      "ru": "напротив парка",
+      "targetHi": "पार्क के सामने",
+      "xp": 10
+    },
+    {
+      "componentTiles": [
+        "मेरे",
+        "सिर",
+        "में"
+      ],
+      "cyrillicApprox": "мере сир ме",
+      "distractorTiles": [
+        "मेरा",
+        "मेरी"
+      ],
+      "en": "in my head",
+      "explanation": {
+        "en": "Before सिर में, possessive मेरा shifts to oblique मेरे.",
+        "ru": "Перед सिर में притяжательное मेरा переходит в косвенную форму मेरे."
+      },
+      "id": "forge:mere-sir-men",
+      "latinApprox": "mere sir men",
+      "ru": "у меня в голове",
+      "targetHi": "मेरे सिर में",
+      "xp": 10
+    }
+  ],
+  "version": 1
+}

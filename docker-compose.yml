@@ -1,0 +1,26 @@
+services:
+  preview:
+    build:
+      context: .
+      target: preview
+    ports:
+      - "${PORT:-4173}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+    restart: unless-stopped
+
+  test:
+    build:
+      context: .
+      target: local-test
+    profiles:
+      - test
+
+  vercel-check:
+    build:
+      context: .
+      target: vercel-check
+    profiles:
+      - test

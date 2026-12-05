@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "notes": "Internal curriculum authoring provenance and CEFR alignment rationale. Never exposed in learner-facing UI or src/generated/.",
+  "evidenceByLessonId": {
+    "lesson:a1-01-first-connections": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["SOV copula हूँ/है/हो/हैं", "आप plural agreement", "EN/RU contrast bridge"]
+    },
+    "lesson:a1-02-chai-stall-cafe": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["दही/पानी masculine exceptions", "चाय/कॉफ़ी/रोटी feminine", "dative चाहिए/पसंद"]
+    },
+    "lesson:a1-03-city-directions": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["postpositions post-nominal", "कमरा->कमरे oblique singular", "यह->इस demonstrative oblique"]
+    },
+    "lesson:a1-04-local-market-shop": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["कितने का/की/के agreement", "केला->केले, रुपया->रुपये", "chandrabindu in महँगा"]
+    },
+    "lesson:a1-05-home-and-family": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["का/के/की possessed-noun agreement", "पिता unmarked masculine", "के पास vs family possession"]
+    },
+    "lesson:a1-06-daily-routine": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["एक बजा है vs दो बजे हैं", "डेढ़, ढाई, साढ़े", "habitual -ता/-ती/-ते + होना"]
+    },
+    "lesson:a2-01-travel-train-tickets": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["progressive रहा/रही/रहे", "obligative होना/पड़ना agreement", "प्लेटफ़ॉर्म nukta फ़"]
+    },
+    "lesson:a2-02-practical-health-needs": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["को experiencer मुझे बुखार है", "मेरे सिर में दर्द है", "बुखार/दर्द masc vs दवाई/तबीयत/सर्दी/खाँसी fem"]
+    },
+    "lesson:a2-03-weekend-stories": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["split-ergative ने object agreement", "intransitives without ने", "था/थी/थे/थीं", "पर homograph contrast"]
+    },
+    "lesson:a2-04-invitations-and-plans": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["future -गा/-गी/-गे", "subjunctive invitations", "क्योंकि vs इसलिए"]
+    },
+    "lesson:a2-05-hotel-stay": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["कीजिए/दीजिए/लीजिए polite imperatives", "नहीं चल रहा है", "सोना homograph contrast"]
+    },
+    "lesson:a2-06-conversation-repair": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": ["समझना intransitive past without ने", "कि complementiser", "मेरे विचार से opinion frame"]
+    }
+  }
+}

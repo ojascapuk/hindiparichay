@@ -1,0 +1,17 @@
+material/
+materials/
+.curriculum-cache/
+.test-build/
+curriculum-work/
+content/staging/
+content/generated/
+scripts/*.py
+tests/
+Dockerfile
+docker-compose.yml
+.dockerignore
+nginx.conf
+tsconfig.test.json
+*.pdf
+*.sqlite
+*.sqlite3
