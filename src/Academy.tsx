@@ -17,6 +17,7 @@ import {
   X,
 } from 'lucide-react';
 import { ReadingAids, SupportCopy } from './BilingualText.js';
+import { ArticulationLabPanel } from './BlueprintResources.js';
 import {
   badgesFor,
   canSort,
@@ -265,7 +266,7 @@ export function Course({
             All {level} units
           </button>
           <span>
-            {level} · Week {selected.weekNumber} · {selected.strand}
+            {level} · Unit {selected.weekNumber} · {selected.strand}
           </span>
         </div>
         <div className="reader-heading">
@@ -460,8 +461,14 @@ export function Course({
           </div>
         </div>
         <p className="scope-inline">
-          Devanagari vowels, consonants, matras, noun gender and oblique endings, simple and compound postpositions, pronouns, verb paradigms, and clock time.
+          Devanagari vowels, consonants, matras, noun gender and oblique endings, simple and compound postpositions, pronouns, verb paradigms, extended kinship, register doublets, numbers 1 to 100, and clock time.
         </p>
+        <ArticulationLabPanel
+          supportLang={supportLang}
+          showLatin={showLatin}
+          showCyrillic={showCyrillic}
+          speak={speak}
+        />
         {referenceTables.map((table) => (
           <section className="reader-section" key={table.id}>
             <h3>
@@ -602,7 +609,7 @@ export function Course({
             <button className="course-tile" key={unit.id} onClick={() => select(unit.id)}>
               <div className="roadmap-top">
                 <span className="eyebrow muted">
-                  WEEK {unit.weekNumber} · {unit.strand}
+                  UNIT {unit.weekNumber} · {unit.strand}
                 </span>
                 <span className="level-tag">{unit.level}</span>
               </div>
@@ -636,7 +643,7 @@ export function Course({
         <div>
           <h3>Honest foundation scope</h3>
           <p>
-            The 12 foundation units establish A1 and A2 conversation and grammar. Add varied human listening, graded reading, and conversation with fluent speakers alongside portal practice.
+            The 26 foundation units establish A1 and A2 conversation and grammar. Add varied human listening, graded reading, and conversation with fluent speakers alongside portal practice.
           </p>
         </div>
       </div>

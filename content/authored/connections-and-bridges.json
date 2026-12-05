@@ -369,6 +369,394 @@
           }
         }
       ]
+    },
+    {
+      "id": "connection:modal-constructions",
+      "title": {
+        "hi": "सहायक क्रिया और अनंत रूप",
+        "en": "Modal verbs: bare stem vs oblique -ने infinitive",
+        "ru": "Модальные связки: чистая основа и инфинитив на -ने"
+      },
+      "summary": {
+        "en": "Hindi separates bare-stem modals (सकना, पाना, चुकना without ने) from oblique-infinitive constructions (लगना, देना, वाला with -ने).",
+        "ru": "Хинди чётко разделяет глаголы с чистой основой (सकना, पाना, चुकना без ने) и конструкции с инфинитивом на -ने (लगना, देना, वाला)."
+      },
+      "nodes": [
+        {
+          "id": "n-stem-root",
+          "hi": "पढ़- (धातु)",
+          "en": "Verb stem (bare)",
+          "ru": "Чистая основа глагола"
+        },
+        {
+          "id": "n-sakna-node",
+          "hi": "पढ़ सकता है",
+          "en": "can read (no ने)",
+          "ru": "может читать (без ने)"
+        },
+        {
+          "id": "n-chukna-node",
+          "hi": "पढ़ चुका है",
+          "en": "has already read (no ने)",
+          "ru": "уже прочитал (без ने)"
+        },
+        {
+          "id": "n-obl-inf",
+          "hi": "पढ़ने (तिर्यक)",
+          "en": "Oblique infinitive (-ने)",
+          "ru": "Косвенный инфинитив (-ने)"
+        },
+        {
+          "id": "n-lagna-node",
+          "hi": "पढ़ने लगा",
+          "en": "began to read",
+          "ru": "начал читать"
+        },
+        {
+          "id": "n-dena-node",
+          "hi": "पढ़ने दिया",
+          "en": "allowed to read (with ने)",
+          "ru": "позволил читать (с ने)"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n-stem-root",
+          "to": "n-sakna-node",
+          "label": {
+            "en": "+ सकना / पाना",
+            "ru": "+ सकना / पाना"
+          },
+          "explanation": {
+            "en": "Attach सकना or पाना directly to the stem for ability or outcome.",
+            "ru": "Добавьте सकना или पाना к основе без суффикса -ना."
+          }
+        },
+        {
+          "from": "n-stem-root",
+          "to": "n-chukna-node",
+          "label": {
+            "en": "+ चुकना",
+            "ru": "+ चुकना"
+          },
+          "explanation": {
+            "en": "चुकना marks completion without requiring ने even in past.",
+            "ru": "चुकना показывает завершённость и никогда не берёт ने."
+          }
+        },
+        {
+          "from": "n-obl-inf",
+          "to": "n-lagna-node",
+          "label": {
+            "en": "+ लगना",
+            "ru": "+ लगना"
+          },
+          "explanation": {
+            "en": "Oblique -ने + लगना expresses the start of an action.",
+            "ru": "Форма на -ने + लगना означает начало действия."
+          }
+        },
+        {
+          "from": "n-obl-inf",
+          "to": "n-dena-node",
+          "label": {
+            "en": "+ देना (allow)",
+            "ru": "+ देना (позволить)"
+          },
+          "explanation": {
+            "en": "Oblique -ने + देना grants permission and takes ने in past.",
+            "ru": "Форма на -ने + देना выражает разрешение (в прошлом берёт ने)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "connection:pronoun-oblique-map",
+      "title": {
+        "hi": "सर्वनाम, को-रूप और ने-प्रयोग",
+        "en": "Pronoun shifts: direct -> oblique -> को and ने",
+        "ru": "Формы местоимений: прямой, косвенный, को и ने"
+      },
+      "summary": {
+        "en": "Pronouns shift stem before postpositions and split between dative को experiencers (मुझे, उसे) and ergative ने (मैंने, उसने).",
+        "ru": "Местоимения меняют основу перед послелогами и делятся на дательный (मुझे, उसे) и эргативный (मैंने, उसने) варианты."
+      },
+      "nodes": [
+        {
+          "id": "n-main-dir",
+          "hi": "मैं",
+          "en": "I (direct)",
+          "ru": "я (прямой)"
+        },
+        {
+          "id": "n-mujhe",
+          "hi": "मुझे / मुझ में",
+          "en": "to me / in me",
+          "ru": "мне / во мне"
+        },
+        {
+          "id": "n-mainne",
+          "hi": "मैंने",
+          "en": "I (ergative ने)",
+          "ru": "я (эргатив ने)"
+        },
+        {
+          "id": "n-vah-dir",
+          "hi": "वह",
+          "en": "that / he or she (direct)",
+          "ru": "он или она (прямой)"
+        },
+        {
+          "id": "n-use",
+          "hi": "उसे / उस पर",
+          "en": "to him or her / on it",
+          "ru": "ему или ей / на нём"
+        },
+        {
+          "id": "n-usne",
+          "hi": "उसने",
+          "en": "he or she (ergative ने)",
+          "ru": "он или она (эргатив ने)"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n-main-dir",
+          "to": "n-mujhe",
+          "label": {
+            "en": "को / सामान्य तिर्यक",
+            "ru": "को / косвенный"
+          },
+          "explanation": {
+            "en": "मैं shifts to मुझ before में/से/पर and merges with को into मुझे.",
+            "ru": "मैं переходит в मुझ перед में/से и сливается с को в मुझे."
+          }
+        },
+        {
+          "from": "n-main-dir",
+          "to": "n-mainne",
+          "label": {
+            "en": "+ ने (अपवाद)",
+            "ru": "+ ने (исключение)"
+          },
+          "explanation": {
+            "en": "Exception: मैं keeps मैं before ने -> मैंने (never मुझने).",
+            "ru": "Исключение: с ने сохраняется मैं -> मैंने."
+          }
+        },
+        {
+          "from": "n-vah-dir",
+          "to": "n-use",
+          "label": {
+            "en": "उस + को",
+            "ru": "उस + को"
+          },
+          "explanation": {
+            "en": "Demonstrative वह turns into उस before postpositions and merges with को into उसे.",
+            "ru": "वह переходит в उस перед послелогом и даёт उसे."
+          }
+        },
+        {
+          "from": "n-vah-dir",
+          "to": "n-usne",
+          "label": {
+            "en": "उस + ने",
+            "ru": "उस + ने"
+          },
+          "explanation": {
+            "en": "Third-person वह cleanly takes oblique उस + ने -> उसने in transitive past.",
+            "ru": "В прошедшем времени переходного глагола वह + ने даёт उसने."
+          }
+        }
+      ]
+    },
+    {
+      "id": "connection:three-way-possession",
+      "title": {
+        "hi": "संबंध, अधिकार और अनुभूति ('होना / पास')",
+        "en": "Hindi's three ways to say 'to have'",
+        "ru": "Три способа выразить обладание («у меня есть»)"
+      },
+      "summary": {
+        "en": "Hindi separates family/body ties (का/के/की), portable physical items (के पास), and illnesses or abstract experiences (को).",
+        "ru": "Хинди разделяет родственные и неотделимые связи (का/के/की), физические предметы (के पास) и состояния/ощущения (को)."
+      },
+      "nodes": [
+        {
+          "id": "n-have-root",
+          "hi": "मेरे / मेरा / मुझे",
+          "en": "Possessor forms",
+          "ru": "Формы обладателя"
+        },
+        {
+          "id": "n-kin-ka",
+          "hi": "मेरे दो मामा हैं",
+          "en": "Kinship / body (का/के/की)",
+          "ru": "Родня / части тела (का/के/की)"
+        },
+        {
+          "id": "n-item-paas",
+          "hi": "मेरे पास घड़ी है",
+          "en": "Portable item (के पास)",
+          "ru": "Предмет при себе (के पास)"
+        },
+        {
+          "id": "n-exp-ko",
+          "hi": "मुझे बुखार है",
+          "en": "State / illness / need (को)",
+          "ru": "Состояние / нужда (को)"
+        },
+        {
+          "id": "n-apna-refl",
+          "hi": "अपना काम / अपनी किताब",
+          "en": "Subject's own (अपना)",
+          "ru": "Возвратное «свой» (अपना)"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n-have-root",
+          "to": "n-kin-ka",
+          "label": {
+            "en": "का / के / की",
+            "ru": "का / के / की"
+          },
+          "explanation": {
+            "en": "Use का/के/की (or मेरा/मेरी/मेरे) for relatives, body parts, and fixed traits.",
+            "ru": "Для родных и частей тела используйте का/के/की (или मेरा/मेरे/मेरी)."
+          }
+        },
+        {
+          "from": "n-have-root",
+          "to": "n-item-paas",
+          "label": {
+            "en": "के पास",
+            "ru": "के पास"
+          },
+          "explanation": {
+            "en": "Use के पास for portable items, money, books, or time in hand.",
+            "ru": "Для переносных вещей, денег или времени ставьте के पास."
+          }
+        },
+        {
+          "from": "n-have-root",
+          "to": "n-exp-ko",
+          "label": {
+            "en": "को (dative)",
+            "ru": "को (дат. падеж)"
+          },
+          "explanation": {
+            "en": "Use को experiencers for fever, aches, joy, liking, or obligations.",
+            "ru": "Для чувств, болезней, вкусов и долженствования нужен дательный को."
+          }
+        },
+        {
+          "from": "n-have-root",
+          "to": "n-apna-refl",
+          "label": {
+            "en": "कर्ता -> अपना",
+            "ru": "подлежащее -> अपना"
+          },
+          "explanation": {
+            "en": "Whenever the owner is also the clause subject, replace मेरा/उसका with अपना/अपनी/अपने.",
+            "ru": "При совпадении обладателя с подлежащим ставится अपना («свой»)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "connection:register-spectrum",
+      "title": {
+        "hi": "भाषा-स्तर: बोलचाल, शुद्ध हिंदी और शहरी हिंदी",
+        "en": "Three-tier register spectrum (Hindustani, Shuddh, and urban)",
+        "ru": "Три стилистических пласта современного хинди"
+      },
+      "summary": {
+        "en": "Everyday conversation anchors on colloquial Hindustani words, formal signage switches to Sanskritized tatsama doublets, and urban speech embeds English nouns.",
+        "ru": "Разговорная речь держится на слое хиндустани, вывески и новости — на санскритских дублетах, а городская речь естественно включает англицизмы."
+      },
+      "nodes": [
+        {
+          "id": "n-meaning-root",
+          "hi": "समान अर्थ · अलग स्तर",
+          "en": "Shared meaning",
+          "ru": "Единый смысл"
+        },
+        {
+          "id": "n-colloq-akhbar",
+          "hi": "अख़बार · किताब · सुबह",
+          "en": "Colloquial Hindustani core",
+          "ru": "Разговорный хиндустани"
+        },
+        {
+          "id": "n-shuddh-patra",
+          "hi": "समाचार-पत्र · पुस्तक · प्रातः",
+          "en": "Formal Shuddh (signs/news)",
+          "ru": "Книжный шуддх хинди"
+        },
+        {
+          "id": "n-urban-meeting",
+          "hi": "मीटिंग · फ़्लाइट · नंबर",
+          "en": "Urban Hinglish nouns",
+          "ru": "Городские англицизмы"
+        },
+        {
+          "id": "n-frame-hindi",
+          "hi": "हिंदी व्याकरण (होगी / में)",
+          "en": "Hindi SOV grammar frame",
+          "ru": "Единая грамматика хинди"
+        }
+      ],
+      "edges": [
+        {
+          "from": "n-meaning-root",
+          "to": "n-colloq-akhbar",
+          "label": {
+            "en": "बोलचाल",
+            "ru": "разговорн."
+          },
+          "explanation": {
+            "en": "Natural spoken core shared smoothly across Hindi and everyday Urdu.",
+            "ru": "Базовый разговорный словарь, общий для живого хинди и урду."
+          }
+        },
+        {
+          "from": "n-meaning-root",
+          "to": "n-shuddh-patra",
+          "label": {
+            "en": "औपचारिक / शुद्ध",
+            "ru": "официоз"
+          },
+          "explanation": {
+            "en": "Sanskritized tatsama doublets appearing on signs, books, and formal notices.",
+            "ru": "Санскритизмы для табличек, новостей и официальных объявлений."
+          }
+        },
+        {
+          "from": "n-meaning-root",
+          "to": "n-urban-meeting",
+          "label": {
+            "en": "शहरी प्रयोग",
+            "ru": "городской"
+          },
+          "explanation": {
+            "en": "English nouns receive Hindi gender, postpositions, and verb frames.",
+            "ru": "Англицизмы принимают род и послелоги хинди."
+          }
+        },
+        {
+          "from": "n-urban-meeting",
+          "to": "n-frame-hindi",
+          "label": {
+            "en": "व्याकरण",
+            "ru": "грамматика"
+          },
+          "explanation": {
+            "en": "Even English nouns trigger Hindi gender agreement (मीटिंग होगी).",
+            "ru": "Даже англицизмы управляют родом сказуемого (मीटिंग होगी)."
+          }
+        }
+      ]
     }
   ],
   "forgeTargets": [
@@ -541,6 +929,290 @@
         "en": "Before सिर में, possessive मेरा shifts to oblique मेरे.",
         "ru": "Перед सिर में притяжательное मेरा переходит в косвенную форму मेरे."
       }
+    },
+    {
+      "id": "forge:neele-vaala",
+      "xp": 10,
+      "targetHi": "नीले रंग वाला थैला",
+      "latinApprox": "neele rang vaalaa thailaa",
+      "cyrillicApprox": "ниле ранг вала тхэйла",
+      "en": "the blue-coloured bag",
+      "ru": "сумка синего цвета",
+      "componentTiles": [
+        "नीले",
+        "रंग",
+        "वाला",
+        "थैला"
+      ],
+      "distractorTiles": [
+        "नीली",
+        "वाली",
+        "थैले"
+      ],
+      "explanation": {
+        "en": "थैला is masculine singular so वाला stays -आ, while नीला shifts to oblique नीले before रंग.",
+        "ru": "थैला мужского рода, поэтому वाला сохраняет -आ, а नीला перед रंग переходит в नीले."
+      }
+    },
+    {
+      "id": "forge:madad-kee",
+      "xp": 10,
+      "targetHi": "उसने मेरी मदद की",
+      "latinApprox": "usne meree madad kee",
+      "cyrillicApprox": "усне мери мадад ки",
+      "en": "he or she helped me",
+      "ru": "он или она помог(ла) мне",
+      "componentTiles": [
+        "उसने",
+        "मेरी",
+        "मदद",
+        "की"
+      ],
+      "distractorTiles": [
+        "वहने",
+        "किया",
+        "मेरा"
+      ],
+      "explanation": {
+        "en": "वह + ने becomes उसने, and feminine conjunct noun मदद requires मेरी and past verb की.",
+        "ru": "वह + ने даёт उसने, а слово женского рода मदद требует मेरी и की."
+      }
+    },
+    {
+      "id": "forge:hansne-lagaa",
+      "xp": 10,
+      "targetHi": "बच्चा हँसने लगा",
+      "latinApprox": "bachchaa hansne lagaa",
+      "cyrillicApprox": "бачча хансне лага",
+      "en": "the child began to laugh",
+      "ru": "ребёнок начал смеяться",
+      "componentTiles": [
+        "बच्चा",
+        "हँसने",
+        "लगा"
+      ],
+      "distractorTiles": [
+        "हँसना",
+        "लगी",
+        "बच्चे ने"
+      ],
+      "explanation": {
+        "en": "Inceptive लगना takes the oblique -ने infinitive हँसने and agrees with masculine singular बच्चा without ने.",
+        "ru": "Глагол लगना требует инфинитива на -ने (हँसने) и согласуется с बच्चा без ने."
+      }
+    },
+    {
+      "id": "forge:dukaandaar",
+      "xp": 10,
+      "targetHi": "दुकानदार ने रसीद दी",
+      "latinApprox": "dukaandaar ne raseed dee",
+      "cyrillicApprox": "дукандар не расид ди",
+      "en": "the shopkeeper gave a receipt",
+      "ru": "продавец выдал чек",
+      "componentTiles": [
+        "दुकानदार",
+        "ने",
+        "रसीद",
+        "दी"
+      ],
+      "distractorTiles": [
+        "दिया",
+        "रसीदें",
+        "को"
+      ],
+      "explanation": {
+        "en": "रसीद (receipt) is feminine singular, so transitive देना + ने becomes दी.",
+        "ru": "रसीद женского рода ед. ч., поэтому прошедшая форма от देना будет दी."
+      }
+    },
+    {
+      "id": "forge:usne-bhejaa",
+      "xp": 10,
+      "targetHi": "अध्यापक ने संदेश भेजा",
+      "latinApprox": "adhyaapak ne sandesh bhejaa",
+      "cyrillicApprox": "адхьяпак не сандеш бхеджа",
+      "en": "the teacher sent a message",
+      "ru": "преподаватель отправил сообщение",
+      "componentTiles": [
+        "अध्यापक",
+        "ने",
+        "संदेश",
+        "भेजा"
+      ],
+      "distractorTiles": [
+        "भेजी",
+        "संदेशों",
+        "गया"
+      ],
+      "explanation": {
+        "en": "संदेश is masculine singular, so past transitive भेजना agrees as भेजा.",
+        "ru": "संदेश мужского рода ед. ч., поэтому глагол ставится в форму भेजा."
+      }
+    },
+    {
+      "id": "forge:sooti-kapde",
+      "xp": 10,
+      "targetHi": "गरमी में सूती कपड़े",
+      "latinApprox": "garmee men sootee kapde",
+      "cyrillicApprox": "гарми мен сути капде",
+      "en": "cotton clothes in summer",
+      "ru": "хлопковая одежда летом",
+      "componentTiles": [
+        "गरमी",
+        "में",
+        "सूती",
+        "कपड़े"
+      ],
+      "distractorTiles": [
+        "सूता",
+        "कपड़ा",
+        "पर"
+      ],
+      "explanation": {
+        "en": "Invariant material adjective सूती stays unchanged before plural कपड़े.",
+        "ru": "Прилагательное सूती не меняется перед множественным कपड़े."
+      }
+    },
+    {
+      "id": "forge:bhaaiyon-ke-liye",
+      "xp": 10,
+      "targetHi": "भाइयों के लिए उपहार",
+      "latinApprox": "bhaaiyon ke liye upahaar",
+      "cyrillicApprox": "бхаиён ке лие упахар",
+      "en": "gifts for brothers",
+      "ru": "подарки для братьев",
+      "componentTiles": [
+        "भाइयों",
+        "के लिए",
+        "उपहार"
+      ],
+      "distractorTiles": [
+        "भाई",
+        "के बिना",
+        "भाईयों"
+      ],
+      "explanation": {
+        "en": "Plural भाई shifts to oblique plural भाइयों before compound postposition के लिए.",
+        "ru": "Множественное число от भाई перед के लिए переходит в भाइयों."
+      }
+    },
+    {
+      "id": "forge:aane-vaalee",
+      "xp": 10,
+      "targetHi": "गाड़ी आने वाली है",
+      "latinApprox": "gaadee aane vaalee hai",
+      "cyrillicApprox": "гади аане вали хэ",
+      "en": "the train is about to arrive",
+      "ru": "поезд вот-вот прибудет",
+      "componentTiles": [
+        "गाड़ी",
+        "आने",
+        "वाली",
+        "है"
+      ],
+      "distractorTiles": [
+        "आना",
+        "वाला",
+        "हैं"
+      ],
+      "explanation": {
+        "en": "Oblique infinitive आने + वाली agrees with feminine गाड़ी to signal imminent arrival.",
+        "ru": "Инфинитив आने + वाली согласуется с женским गाड़ी для ближайшего действия."
+      }
+    },
+    {
+      "id": "forge:khaanaa-khaakar",
+      "xp": 10,
+      "targetHi": "खाना खाकर आइए",
+      "latinApprox": "khaanaa khaakar aaiye",
+      "cyrillicApprox": "кхана кхакар аайе",
+      "en": "eat food and then come",
+      "ru": "поев, приходите",
+      "componentTiles": [
+        "खाना",
+        "खाकर",
+        "आइए"
+      ],
+      "distractorTiles": [
+        "खानाकर",
+        "आकर",
+        "पिए"
+      ],
+      "explanation": {
+        "en": "Conjunctive participle खा- + -कर ('having eaten') chains cleanly before polite imperative आइए.",
+        "ru": "Деепричастие खाकर («поев») ставится перед вежливым आइए."
+      }
+    },
+    {
+      "id": "forge:ghar-par-hogaa",
+      "xp": 10,
+      "targetHi": "भाई घर पर होगा",
+      "latinApprox": "bhaaee ghar par hogaa",
+      "cyrillicApprox": "бхаи гхар пар хога",
+      "en": "brother must be at home",
+      "ru": "брат, должно быть, дома",
+      "componentTiles": [
+        "भाई",
+        "घर",
+        "पर",
+        "होगा"
+      ],
+      "distractorTiles": [
+        "होगी",
+        "में",
+        "हुआ"
+      ],
+      "explanation": {
+        "en": "Presumptive future होगा with masculine singular भाई expresses a present assumption ('must be / probably').",
+        "ru": "Форма होगा выражает предположение о настоящем с мужским родом भाई."
+      }
+    },
+    {
+      "id": "forge:naanaa-naanee",
+      "xp": 10,
+      "targetHi": "नाना के पास घड़ी है",
+      "latinApprox": "naanaa ke paas ghadee hai",
+      "cyrillicApprox": "нана ке паас гхади хэ",
+      "en": "maternal grandfather has a watch",
+      "ru": "у дедушки по матери есть часы",
+      "componentTiles": [
+        "नाना",
+        "के पास",
+        "घड़ी",
+        "है"
+      ],
+      "distractorTiles": [
+        "नाने",
+        "का",
+        "हैं"
+      ],
+      "explanation": {
+        "en": "Unmarked kin noun नाना stays नाना before के पास (never *नाने); portable watch uses के पास.",
+        "ru": "Немаркированное नाना не меняется перед के पास, а часы передаются через के पास."
+      }
+    },
+    {
+      "id": "forge:samaachaar-patra",
+      "xp": 10,
+      "targetHi": "सुबह समाचार-पत्र पढ़िए",
+      "latinApprox": "subah samaachaar-patra padhiye",
+      "cyrillicApprox": "субах самачар-патра падхие",
+      "en": "read the newspaper in the morning",
+      "ru": "читайте газету утром",
+      "componentTiles": [
+        "सुबह",
+        "समाचार-पत्र",
+        "पढ़िए"
+      ],
+      "distractorTiles": [
+        "पढ़ना",
+        "पढ़ी",
+        "रातें"
+      ],
+      "explanation": {
+        "en": "समाचार-पत्र is the formal tatsama equivalent of colloquial अख़बार, paired with polite -इए.",
+        "ru": "समाचार-पत्र — книжный синоним अख़बार в сочетании с вежливым पढ़िए."
+      }
     }
   ],
   "bridgeCards": [
@@ -698,6 +1370,162 @@
       "note": {
         "en": "False friend alert: Hindi दाम means 'price' (from drachma/dramma), unrelated to Russian 'дама' or French 'dame'. Surface similarity alone never proves shared origin.",
         "ru": "Ложный друг переводчика: दाम в хинди означает «цена» и не имеет ничего общего с русским словом «дама». Внешнее созвучие само по себе не доказывает родство."
+      }
+    },
+    {
+      "id": "bridge:pie-ten",
+      "category": "pie-cognate",
+      "hi": "दस",
+      "latinApprox": "das",
+      "cyrillicApprox": "дас",
+      "ru": "десять",
+      "en": "ten",
+      "note": {
+        "en": "Inherited sister cognate tracing back to Proto-Indo-European *déḱm̥; palatalisation changed *ḱ differently into Indic स, Slavic с, and Germanic t.",
+        "ru": "Исконно родственное слово из праиндоевропейского *déḱm̥; в индийском дало दस, в русском — десять, в английском — ten."
+      }
+    },
+    {
+      "id": "bridge:pie-give",
+      "category": "pie-cognate",
+      "hi": "देना",
+      "latinApprox": "denaa",
+      "cyrillicApprox": "дена",
+      "ru": "дать",
+      "en": "give (related via donor and data)",
+      "note": {
+        "en": "Root दे- matches Russian дать from Proto-Indo-European *deh₃- (the same ancient root English sees in borrowed 'donor' and 'date').",
+        "ru": "Корень दे- восходит к тому же праиндоевропейскому корню *deh₃-, что и русское «дать»."
+      }
+    },
+    {
+      "id": "bridge:pie-star",
+      "category": "pie-cognate",
+      "hi": "तारा",
+      "latinApprox": "taaraa",
+      "cyrillicApprox": "тара",
+      "ru": "звезда (родств. англ. star)",
+      "en": "star",
+      "note": {
+        "en": "Inherited from Proto-Indo-European *h₂stḗr -> Sanskrit tārá and English star (unrelated to Russian звезда, which uses a different Slavic root).",
+        "ru": "Унаследовано из праиндоевропейского *h₂stḗr (как английское star и греческое астро-), тогда как в русском утвердилось другое слово."
+      }
+    },
+    {
+      "id": "bridge:loan-karma",
+      "category": "cultural-areal-loanword",
+      "hi": "कर्म",
+      "latinApprox": "karma",
+      "cyrillicApprox": "карма",
+      "ru": "карма",
+      "en": "karma (from Sanskrit action)",
+      "note": {
+        "en": "Cultural philosophical borrowing from Sanskrit karman ('deed / action', built from the same root कर- as करना) into both English and Russian.",
+        "ru": "Культурное заимствование из санскрита (karman — «действие», от корня कर-) в русский и английский языки."
+      }
+    },
+    {
+      "id": "bridge:loan-kaagaz",
+      "category": "cultural-areal-loanword",
+      "hi": "काग़ज़",
+      "latinApprox": "kaagaz",
+      "cyrillicApprox": "кагаз",
+      "ru": "бумага (ср. тюрк. кагаз)",
+      "en": "paper (Central Asian trade route)",
+      "note": {
+        "en": "Entered Hindi via Persian from Central Asian paper trade networks, explaining the shared Persian-Turkic word form still heard across Central Asia.",
+        "ru": "Попало в хинди через персидский из среднеазиатского торгового пути бумаги (общее с тюркским «кагаз»)."
+      }
+    },
+    {
+      "id": "bridge:loan-kurta",
+      "category": "cultural-areal-loanword",
+      "hi": "कुर्ता",
+      "latinApprox": "kurtaa",
+      "cyrillicApprox": "курта",
+      "ru": "курта (и родств. куртка)",
+      "en": "kurta (collarless tunic)",
+      "note": {
+        "en": "Entered South Asia via Persian/Turkic textile trade and then spread internationally into English and Russian fashion vocabulary; note Turkic roots also relate to Russian куртка.",
+        "ru": "Пришло в Южную Азию через персидско-тюркскую культуру одежды и вошло в мировой обиход; по происхождению перекликается с русским «куртка»."
+      }
+    },
+    {
+      "id": "bridge:trap-bas",
+      "category": "false-friend",
+      "hi": "बस",
+      "latinApprox": "bas",
+      "cyrillicApprox": "бас",
+      "ru": "достаточно / автобус (ложный друг к рус. бас)",
+      "en": "enough (Persian) or bus (English) — not musical bass",
+      "note": {
+        "en": "Not related to musical 'bass' or Russian 'бас': Hindi बस means both 'enough / stop' (Persian) and 'bus' (English loan), clearly separated by context.",
+        "ru": "Не связано с музыкальным словом «бас»: в хинди बस означает либо «достаточно» (персидское), либо «автобус» (из английского)."
+      }
+    },
+    {
+      "id": "bridge:trap-baal",
+      "category": "false-friend",
+      "hi": "बाल",
+      "latinApprox": "baal",
+      "cyrillicApprox": "баль",
+      "ru": "волосы / ребёнок (ложный друг к «бал» и «ball»)",
+      "en": "hair or child — unrelated to English ball or dance",
+      "note": {
+        "en": "Despite sounding like English 'ball' or Russian 'бал', Hindi बाल means either 'hair' (mostly plural) or 'child / young' (Sanskrit bāla).",
+        "ru": "Несмотря на созвучие со словом «бал» или английским «ball», в хинди बाल значит «волосы» или «ребёнок»."
+      }
+    },
+    {
+      "id": "bridge:pie-door",
+      "category": "pie-cognate",
+      "hi": "द्वार",
+      "latinApprox": "dvaar",
+      "cyrillicApprox": "двар",
+      "ru": "дверь",
+      "en": "door and gate",
+      "note": {
+        "en": "Cognate across Indic द्वार (formal/literary), Slavic дверь, and Germanic door from Proto-Indo-European *dʰwor-.",
+        "ru": "Общеиндоевропейский корень *dʰwor-: санскритско-хинди द्वार, русское «дверь» и английское «door»."
+      }
+    },
+    {
+      "id": "bridge:pie-honey",
+      "category": "pie-cognate",
+      "hi": "मधु",
+      "latinApprox": "madhu",
+      "cyrillicApprox": "мадху",
+      "ru": "мёд",
+      "en": "honey (cognate of mead)",
+      "note": {
+        "en": "Inherited sister noun from Proto-Indo-European *médʰu -> Sanskrit/Hindi मधु, Russian мёд, and English mead (sweetened honey drink).",
+        "ru": "Древнее родственное слово из *médʰu: хинди मधु, русское «мёд» и английское «mead»."
+      }
+    },
+    {
+      "id": "bridge:loan-khabar",
+      "category": "cultural-areal-loanword",
+      "hi": "अख़बार",
+      "latinApprox": "akhbaar",
+      "cyrillicApprox": "акхбар",
+      "ru": "газета (ср. араб./перс. ахбар, хабар)",
+      "en": "newspaper (Arabic broken plural of khabar)",
+      "note": {
+        "en": "Arabic broken plural akhbār (from khabar 'news') entered Persian, Hindi-Urdu (अख़बार), and Turkic languages (compare Kazakh/Tatar хабар 'news').",
+        "ru": "Арабское множественное число akhbār («новости») вошло в персидский, хинди-урду (अख़बार) и тюркские языки (хабар)."
+      }
+    },
+    {
+      "id": "bridge:trap-dal",
+      "category": "false-friend",
+      "hi": "दल",
+      "latinApprox": "dal",
+      "cyrillicApprox": "даль",
+      "ru": "группа / партия (ложный друг к рус. «даль»)",
+      "en": "group, team, or political party — not English dull or Russian distance",
+      "note": {
+        "en": "Hindi दल (short a, dental d) means 'group/team/petal', contrasting inside Hindi with दाल (long ā, 'lentils') and unrelated to Russian даль ('distance').",
+        "ru": "Слово दल («группа/партия») созвучно русскому «даль», но не связано с ним; внутри хинди отличайте दल от दाल («чечевица»)."
       }
     }
   ]

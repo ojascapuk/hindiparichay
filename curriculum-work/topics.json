@@ -2,20 +2,68 @@
   "version": 1,
   "coverageSummary": {
     "referenceCoverage": {
-      "A1": {"grammarRules": 16, "referenceTables": 5},
-      "A2": {"grammarRules": 14, "referenceTables": 1},
-      "B1": {"grammarRules": 0, "referenceTables": 0},
-      "B2": {"grammarRules": 0, "referenceTables": 0},
-      "C1": {"grammarRules": 0, "referenceTables": 0},
-      "C2": {"grammarRules": 0, "referenceTables": 0}
+      "A1": {
+        "grammarRules": 29,
+        "referenceTables": 6
+      },
+      "A2": {
+        "grammarRules": 39,
+        "referenceTables": 4
+      },
+      "B1": {
+        "grammarRules": 0,
+        "referenceTables": 0
+      },
+      "B2": {
+        "grammarRules": 0,
+        "referenceTables": 0
+      },
+      "C1": {
+        "grammarRules": 0,
+        "referenceTables": 0
+      },
+      "C2": {
+        "grammarRules": 0,
+        "referenceTables": 0
+      }
     },
     "publishedAssessedCourseCoverage": {
-      "A1": {"status": "foundation", "publishedLessons": 6, "assessedChecks": 36, "vocabularyItems": 99},
-      "A2": {"status": "foundation", "publishedLessons": 6, "assessedChecks": 36, "vocabularyItems": 89},
-      "B1": {"status": "focused-lessons-pending", "publishedLessons": 0, "assessedChecks": 0, "vocabularyItems": 0},
-      "B2": {"status": "focused-lessons-pending", "publishedLessons": 0, "assessedChecks": 0, "vocabularyItems": 0},
-      "C1": {"status": "focused-lessons-pending", "publishedLessons": 0, "assessedChecks": 0, "vocabularyItems": 0},
-      "C2": {"status": "focused-lessons-pending", "publishedLessons": 0, "assessedChecks": 0, "vocabularyItems": 0}
+      "A1": {
+        "status": "foundation",
+        "publishedLessons": 12,
+        "assessedChecks": 72,
+        "vocabularyItems": 238
+      },
+      "A2": {
+        "status": "foundation",
+        "publishedLessons": 14,
+        "assessedChecks": 84,
+        "vocabularyItems": 248
+      },
+      "B1": {
+        "status": "focused-lessons-pending",
+        "publishedLessons": 0,
+        "assessedChecks": 0,
+        "vocabularyItems": 0
+      },
+      "B2": {
+        "status": "focused-lessons-pending",
+        "publishedLessons": 0,
+        "assessedChecks": 0,
+        "vocabularyItems": 0
+      },
+      "C1": {
+        "status": "focused-lessons-pending",
+        "publishedLessons": 0,
+        "assessedChecks": 0,
+        "vocabularyItems": 0
+      },
+      "C2": {
+        "status": "focused-lessons-pending",
+        "publishedLessons": 0,
+        "assessedChecks": 0,
+        "vocabularyItems": 0
+      }
     }
   },
   "topics": [
@@ -27,13 +75,21 @@
       "topic": "Greetings, honourific register (आप/तुम), and present copula (हूँ/है/हो/हैं)",
       "outcome": "Learner greets politely, introduces name and origin, and uses SOV word order with present copula under strong scaffolding.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
       "prerequisiteIds": [],
       "rationale": "Concrete personal introductory formulaic exchanges with immediate contextual support.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-01-first-connections"]
+      "publishedIds": [
+        "lesson:a1-01-first-connections"
+      ]
     },
     {
       "id": "topic:a1-02-chai-stall-cafe",
@@ -43,13 +99,23 @@
       "topic": "Ordering drinks/snacks, polite requests (चाहिए, कृपया), and preferences (पसंद है)",
       "outcome": "Learner places simple café orders, states sugar/milk preferences, and recognises feminine vs masculine beverage nouns.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-01-first-connections"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-01-first-connections"
+      ],
       "rationale": "Routine highly concrete transactional requests using fixed dative frames.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-02-chai-stall-cafe"]
+      "publishedIds": [
+        "lesson:a1-02-chai-stall-cafe"
+      ]
     },
     {
       "id": "topic:a1-03-city-directions",
@@ -59,13 +125,23 @@
       "topic": "Asking कहाँ है?, spatial postpositions (में, पर, के पास, के सामने), and oblique singular",
       "outcome": "Learner asks for and follows simple neighbourhood landmarks and shifts -आ nouns to -ए before postpositions.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-02-chai-stall-cafe"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-02-chai-stall-cafe"
+      ],
       "rationale": "Simple spatial orientation using short formulaic instructions.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-03-city-directions"]
+      "publishedIds": [
+        "lesson:a1-03-city-directions"
+      ]
     },
     {
       "id": "topic:a1-04-local-market-shop",
@@ -75,13 +151,23 @@
       "topic": "Asking prices (कितने का/की/के है?), numbers, quantities, and -आ -> -ए noun plurals",
       "outcome": "Learner asks prices, specifies basic quantities and fresh/cheap/expensive qualities, and inflects marked masculine plurals.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-03-city-directions"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-03-city-directions"
+      ],
       "rationale": "Concrete shopping exchanges relying on numbers and immediate visual/contextual cues.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-04-local-market-shop"]
+      "publishedIds": [
+        "lesson:a1-04-local-market-shop"
+      ]
     },
     {
       "id": "topic:a1-05-home-and-family",
@@ -91,13 +177,23 @@
       "topic": "Family, home description, possessive का/के/की, के पास possession, and feminine plurals",
       "outcome": "Learner describes family members and rooms with accurate possessive agreement and distinguishes के पास from का/के/की.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-04-local-market-shop"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-04-local-market-shop"
+      ],
       "rationale": "Simple personal description of immediate home and family environment.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-05-home-and-family"]
+      "publishedIds": [
+        "lesson:a1-05-home-and-family"
+      ]
     },
     {
       "id": "topic:a1-06-daily-routine",
@@ -107,13 +203,179 @@
       "topic": "Clock time (बजा/बजे, डेढ़, ढाई, साढ़े) and imperfective habitual (-ता/-ती/-ते + होना)",
       "outcome": "Learner tells clock time and states recurring daily habits in simple connected sentences.",
       "level": "A1",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-05-home-and-family"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-05-home-and-family"
+      ],
       "rationale": "Habitual everyday time expressions and simple routine descriptions bridging A1 to A2.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a1-06-daily-routine"]
+      "publishedIds": [
+        "lesson:a1-06-daily-routine"
+      ]
+    },
+    {
+      "id": "topic:a1-07-devanagari-and-sounds",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Devanagari matras, halant conjuncts, nasalisation (ँ/ं), nukta, and schwa deletion",
+      "outcome": "Learner reads and writes core matras, conjuncts, nasalisation, and nukta loans cleanly while distinguishing aspiration and retroflex pairs.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-06-daily-routine"
+      ],
+      "rationale": "Phonological foundations across Devanagari matras, conjuncts, and minimal pairs.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-07-devanagari-and-sounds"
+      ]
+    },
+    {
+      "id": "topic:a1-08-numbers-days-and-calendar",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Numbers 0 to 100, ordinals (पहला/दूसरा/तीसरा), weekdays with को, and dates",
+      "outcome": "Learner counts through 100, uses agreeing ordinals, names weekdays with को, and states dates.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-07-devanagari-and-sounds"
+      ],
+      "rationale": "Essential quantitative and calendar frame anchoring A1 daily life.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-08-numbers-days-and-calendar"
+      ]
+    },
+    {
+      "id": "topic:a1-09-people-colours-and-clothes",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Describing people, colours, clothes, and variable vs invariant adjective agreement",
+      "outcome": "Learner describes outfits and shifts -आ adjectives to -ए before oblique postpositions while leaving invariant adjectives unchanged.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-08-numbers-days-and-calendar"
+      ],
+      "rationale": "Concrete descriptive phrases tying adjective agreement to oblique nouns.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-09-people-colours-and-clothes"
+      ]
+    },
+    {
+      "id": "topic:a1-10-food-meals-and-cooking",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Meals, flavours (मीठा/तीखा/खट्टा/नमकीन), and polite prohibitions with मत",
+      "outcome": "Learner orders meals, states spice and taste preferences, and distinguishes मत from नहीं in polite requests.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-09-people-colours-and-clothes"
+      ],
+      "rationale": "Everyday dining exchanges pairing flavour vocabulary with imperative negation.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-10-food-meals-and-cooking"
+      ]
+    },
+    {
+      "id": "topic:a1-11-work-study-and-languages",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Study, offices, asking why (क्यों), and expressing language skills (को + भाषा आना)",
+      "outcome": "Learner describes study/work routines and reports known languages with dative को + आती है/हैं.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-10-food-meals-and-cooking"
+      ],
+      "rationale": "Core A1 communicative exchange on work, study, and linguistic ability.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-11-work-study-and-languages"
+      ]
+    },
+    {
+      "id": "topic:a1-12-weather-hobbies-and-free-time",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Weather frames, hobbies with अच्छा लगना, and introductory particles भी and ही",
+      "outcome": "Learner comments on sunshine/wind/heat/cold, expresses hobbies via अच्छा लगना, and places भी and ही cleanly.",
+      "level": "A1",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-11-work-study-and-languages"
+      ],
+      "rationale": "Capstone A1 topic consolidating weather, leisure, and focus particles.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a1-12-weather-hobbies-and-free-time"
+      ]
     },
     {
       "id": "topic:a2-01-travel-train-tickets",
@@ -123,13 +385,23 @@
       "topic": "Train travel, platforms, progressive aspect (रहा/रही/रहे), and obligative (होना/पड़ना)",
       "outcome": "Learner handles railway counter inquiries, confirms platforms and delays, and expresses travel obligations.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a1-06-daily-routine"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a1-12-weather-hobbies-and-free-time"
+      ],
       "rationale": "Routine familiar travel transactions requiring multi-turn coordination and modality.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-01-travel-train-tickets"]
+      "publishedIds": [
+        "lesson:a2-01-travel-train-tickets"
+      ]
     },
     {
       "id": "topic:a2-02-practical-health-needs",
@@ -139,13 +411,23 @@
       "topic": "Health symptoms via को experiencer, body-part locatives, and dosage instructions",
       "outcome": "Learner reports symptoms and aches accurately and understands clinic/pharmacy directions.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a2-01-travel-train-tickets"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-01-travel-train-tickets"
+      ],
       "rationale": "Practical health transactions requiring non-nominative experiencer syntax.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-02-practical-health-needs"]
+      "publishedIds": [
+        "lesson:a2-02-practical-health-needs"
+      ]
     },
     {
       "id": "topic:a2-03-weekend-stories",
@@ -155,13 +437,23 @@
       "topic": "Past narratives with था/थी/थे, intransitive past, and split-ergative ने",
       "outcome": "Learner recounts weekend events accurately separating intransitive non-ने verbs from transitive ने agreement.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a2-02-practical-health-needs"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-02-practical-health-needs"
+      ],
       "rationale": "Simple connected past descriptions of familiar weekend activities.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-03-weekend-stories"]
+      "publishedIds": [
+        "lesson:a2-03-weekend-stories"
+      ]
     },
     {
       "id": "topic:a2-04-invitations-and-plans",
@@ -171,13 +463,23 @@
       "topic": "Future tense (-गा/-गी/-गे), subjunctive invitations, and क्योंकि/इसलिए reasons",
       "outcome": "Learner proposes shared plans, accepts or schedules invitations, and gives simple reasons.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a2-03-weekend-stories"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-03-weekend-stories"
+      ],
       "rationale": "Routine social coordination with future plans and causal linking.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-04-invitations-and-plans"]
+      "publishedIds": [
+        "lesson:a2-04-invitations-and-plans"
+      ]
     },
     {
       "id": "topic:a2-05-hotel-stay",
@@ -187,13 +489,23 @@
       "topic": "Hotel check-in, reporting room issues (नहीं चल रहा है), and polite imperatives (कीजिए/दीजिए/लीजिए)",
       "outcome": "Learner checks into lodging, reports malfunctioning amenities, and requests resolution courteously.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a2-04-invitations-and-plans"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-04-invitations-and-plans"
+      ],
       "rationale": "Routine hospitality transactions involving problem reporting and polite directives.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-05-hotel-stay"]
+      "publishedIds": [
+        "lesson:a2-05-hotel-stay"
+      ]
     },
     {
       "id": "topic:a2-06-conversation-repair",
@@ -203,13 +515,231 @@
       "topic": "Conversation repair (फिर से बोलिए, इसका मतलब क्या है?) and opinion frames with कि",
       "outcome": "Learner manages comprehension gaps politely and expresses simple personal opinions.",
       "level": "A2",
-      "skills": ["reading", "listening", "writing", "speaking", "dialogue"],
-      "prerequisiteIds": ["topic:a2-05-hotel-stay"],
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-05-hotel-stay"
+      ],
       "rationale": "Independent communication maintenance and simple opinion exchange completing A2.",
       "confidence": "high",
       "qualityIssues": [],
       "status": "published",
-      "publishedIds": ["lesson:a2-06-conversation-repair"]
+      "publishedIds": [
+        "lesson:a2-06-conversation-repair"
+      ]
+    },
+    {
+      "id": "topic:a2-07-comparisons-and-shopping",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Comparisons with से / सबसे, shopping details, and -वाला/-वाली/-वाले",
+      "outcome": "Learner compares items and prices using से and सबसे and selects items via agreeing -वाला phrases.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-06-conversation-repair"
+      ],
+      "rationale": "Practical A2 shopping and comparison tasks with -वाला identification.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-07-comparisons-and-shopping"
+      ]
+    },
+    {
+      "id": "topic:a2-08-ability-permission-and-completion",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Modals (सकना, पाना, चुकना) without ने vs oblique infinitives (लगना, देना)",
+      "outcome": "Learner expresses ability, obstacle-bound outcomes, completion, inception, and permission without overapplying ergative ने.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-07-comparisons-and-shopping"
+      ],
+      "rationale": "Routine A2 modal control separating bare-stem modals from -ने infinitive verbs.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-08-ability-permission-and-completion"
+      ]
+    },
+    {
+      "id": "topic:a2-09-past-habits-and-ongoing-stories",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Past habitual (-ता था), past progressive (रहा था), perfect tenses, जब...तब, and अपना",
+      "outcome": "Learner recounts childhood routines and backgrounded past events accurately using reflexive possessive अपना.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-08-ability-permission-and-completion"
+      ],
+      "rationale": "Connected past narratives integrating imperfective aspect and reflexive possession.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-09-past-habits-and-ongoing-stories"
+      ]
+    },
+    {
+      "id": "topic:a2-10-conjunct-verbs-and-daily-errands",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Conjunct verbs (मदद/इंतज़ार/शुरू/ख़त्म करना), extended compound postpositions, and errands",
+      "outcome": "Learner handles bank and post-office errands while tracking conjunct-noun gender and compound postpositions.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-09-past-habits-and-ongoing-stories"
+      ],
+      "rationale": "Routine civic transactions built around Noun+करना gender and postpositional linkage.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-10-conjunct-verbs-and-daily-errands"
+      ]
+    },
+    {
+      "id": "topic:a2-11-conditions-relatives-and-advice",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Real conditionals (अगर...तो), relative-correlatives (जो...वह, जहाँ...वहाँ), and नहीं तो",
+      "outcome": "Learner gives practical advice, expresses problem-solving conditions, and chains fronted relative clauses cleanly.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-10-conjunct-verbs-and-daily-errands"
+      ],
+      "rationale": "Complex two-clause A2 reasoning and conditional planning.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-11-conditions-relatives-and-advice"
+      ]
+    },
+    {
+      "id": "topic:a2-12-festivals-causatives-and-messages",
+      "sourceId": "internal-cefr-spine",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Festivals, foundational causative pairs (-आ-), reported speech (कि), and तक / सिर्फ़",
+      "outcome": "Learner discusses festivals, pairs intransitives with -आ- causatives, reports messages via कि, and bounds scope with तक and सिर्फ़.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-11-conditions-relatives-and-advice"
+      ],
+      "rationale": "Capstone A2 synthesis uniting culture, causatives, reported clauses, and limits.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-12-festivals-causatives-and-messages"
+      ]
+    },
+    {
+      "id": "topic:a2-13-extended-family-and-kinship",
+      "sourceId": "internal-cefr-blueprint",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Extended paternal vs maternal kinship grid, three-way possession, and -कर / -के sequencing",
+      "outcome": "Learner distinguishes paternal vs maternal ancestors, sibling spouses, and in-laws accurately and chains actions cleanly with -कर / करके.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-12-festivals-causatives-and-messages"
+      ],
+      "rationale": "Complete A2 family taxonomy and same-subject clause chaining per blueprint.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-13-extended-family-and-kinship"
+      ]
+    },
+    {
+      "id": "topic:a2-14-registers-presumptive-and-numbers",
+      "sourceId": "internal-cefr-blueprint",
+      "sourceSha256": null,
+      "pdfPages": [],
+      "topic": "Diglossia register doublets (Hindustani, Shuddh, urban), presumptive होना, and irregular numerals 1 to 100 with fractions",
+      "outcome": "Learner speaks naturally in colloquial Hindi, recognises Shuddh signage doublets, forms present guesses with होगा/होंगे, and handles 1 to 100 numerals plus डेढ़/ढाई/सवा/पौने.",
+      "level": "A2",
+      "skills": [
+        "reading",
+        "listening",
+        "writing",
+        "speaking",
+        "dialogue"
+      ],
+      "prerequisiteIds": [
+        "topic:a2-13-extended-family-and-kinship"
+      ],
+      "rationale": "Complete A2 sociolinguistic register, presumptive aspect, and full 1-to-100 numerical mastery per blueprint.",
+      "confidence": "high",
+      "qualityIssues": [],
+      "status": "published",
+      "publishedIds": [
+        "lesson:a2-14-registers-presumptive-and-numbers"
+      ]
     }
   ]
 }

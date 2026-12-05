@@ -22,15 +22,15 @@ export interface CefrStage {
 
 export const cefrStages: Record<CefrLevel, CefrStage> = {
   A1: {
-    name: 'Breakthrough · Foundation',
-    hindi: 'प्रारंभिक परिचय (A1)',
-    purpose: 'Handle concrete personal needs, polite greetings, café orders, city directions, local shopping, family descriptions, and daily clock routines.',
+    name: 'Breakthrough · Complete A1 Foundation',
+    hindi: 'प्रारंभिक परिचय (A1 · 12 इकाइयाँ)',
+    purpose: 'Build complete A1 foundations across 12 units: script and phonology contrasts, greetings, cafés, city directions, shopping, family, clock routines, numbers 0 to 100, weekdays, colours, clothes, meals, study, and weather.',
     targets: {
-      grammar: 'Use present copula हूँ/है/हो/हैं, polite आप vs familiar तुम, simple and compound postpositions, oblique singular, का/के/की, and habitual -ता/-ती/-ते.',
-      reading: 'Understand short signs, café menus, neighbourhood directions, shopping lists, and simple daily journals.',
-      listening: 'Catch key numbers, times, prices, and places in slow synthetic hi-IN prompts before checking the hidden transcript.',
-      writing: 'Write 3 to 4 simple connected sentences introducing yourself, describing family, or sharing daily times.',
-      speaking: 'Complete short 30 to 60 second supported exchanges with polite requests (कृपया, दीजिए) and clear aspiration.',
+      grammar: 'Use present copula हूँ/है/हो/हैं, polite आप vs तुम, oblique -आ -> -ए and plural -ओं, का/के/की, habitual -ता/-ती/-ते, adjective agreement, मत prohibitions, and को + भाषा आना.',
+      reading: 'Understand signs, café menus, calendars, family notes, meal boards, schedules, and short personal letters in clean Devanagari.',
+      listening: 'Catch numbers, weekdays, prices, colours, times, and locations in slow synthetic hi-IN prompts before checking the hidden transcript.',
+      writing: 'Write 3 to 4 connected sentences introducing yourself, describing outfits or meals, stating schedules, and expressing hobbies with भी and ही.',
+      speaking: 'Complete supported A1 exchanges with polite -इए requests, clear aspiration and retroflex contrasts, and natural SOV pacing.',
     },
     sequence: [
       {
@@ -44,26 +44,44 @@ export const cefrStages: Record<CefrLevel, CefrStage> = {
       },
       {
         title: 'Markets, family, and daily time',
-        focus: 'Combine numerals, gender plurals, possessive का/के/की, and habitual routines.',
+        focus: 'Combine core prices, family possessives, and habitual routines.',
         unitIds: [
           'lesson:a1-04-local-market-shop',
           'lesson:a1-05-home-and-family',
           'lesson:a1-06-daily-routine',
         ],
       },
+      {
+        title: 'Script, numbers, and everyday descriptions',
+        focus: 'Master Devanagari matras/conjuncts/schwa rules, 0 to 100, weekdays, colours, and clothes.',
+        unitIds: [
+          'lesson:a1-07-devanagari-and-sounds',
+          'lesson:a1-08-numbers-days-and-calendar',
+          'lesson:a1-09-people-colours-and-clothes',
+        ],
+      },
+      {
+        title: 'Meals, study, and free time',
+        focus: 'Consolidate polite imperatives with मत, को + आना language skills, weather, and hobbies.',
+        unitIds: [
+          'lesson:a1-10-food-meals-and-cooking',
+          'lesson:a1-11-work-study-and-languages',
+          'lesson:a1-12-weather-hobbies-and-free-time',
+        ],
+      },
     ],
-    nextEvidence: 'Complete the 6 A1 units, retrieve core A1 vocabulary in flashcards, and test yourself in role-play before moving into A2.',
+    nextEvidence: 'Complete all 12 A1 units, retrieve core A1 vocabulary in flashcards, and test yourself in role-play before moving into A2.',
   },
   A2: {
-    name: 'Waystage · Everyday independence',
-    hindi: 'व्यावहारिक संवाद (A2)',
-    purpose: 'Navigate train travel, describe health symptoms, narrate weekend events with split-ergative ने, make plans, solve hotel issues, and repair conversations.',
+    name: 'Waystage · Complete A2 Independence',
+    hindi: 'व्यावहारिक संवाद (A2 · 14 इकाइयाँ)',
+    purpose: 'Master all 14 A2 units: train travel, health experiencers, weekend ने narratives, plans, hotels, repair, comparisons with से/सबसे, modals, past aspect, conjunct verbs, conditionals/relatives, festivals, extended kinship, registers, and numbers 1 to 100.',
     targets: {
-      grammar: 'Contrast progressive रहा/रही/रहे, obligative होना/पड़ना, ko experiencers, split-ergative ने vs intransitive past, future -गा/-गी/-गे, subjunctive, and -जिए imperatives.',
-      reading: 'Follow platform notices, clinic notes, personal weekend diaries, invitations, and guest cards.',
-      listening: 'Extract platform numbers, symptoms, past events, and polite requests from synthetic hi-IN clips.',
-      writing: 'Compose 3 to 4 sentence messages reporting symptoms, recounting weekend events, or requesting hotel help.',
-      speaking: 'Sustain 2 to 3 minute familiar transactions, explain reasons with क्योंकि/इसलिए, and ask for clarification politely.',
+      grammar: 'Control progressive रहा, obligative, को experiencers, split-ergative ने, future, presumptive होगा, subjunctive, -जिए imperatives, modals, past -ता था/रहा था, अपना, अगर...तो, जो...वह, -कर sequencing, and -आ- causatives.',
+      reading: 'Follow platform notices, clinic notes, childhood diaries, errand notes, formal Shuddh signage, and festival invitations.',
+      listening: 'Extract trip details, symptoms, comparisons, kinship relations, register shifts, and fractional times from synthetic hi-IN clips.',
+      writing: 'Compose connected 3 to 4 sentence diaries, errand notes, kinship stories, conditional advice, and presumptive guesses.',
+      speaking: 'Sustain familiar transactions, compare choices, narrate family visits, contrast spoken vs formal terms, and handle clarification politely.',
     },
     sequence: [
       {
@@ -84,8 +102,34 @@ export const cefrStages: Record<CefrLevel, CefrStage> = {
           'lesson:a2-06-conversation-repair',
         ],
       },
+      {
+        title: 'Comparisons, modals, and past aspect',
+        focus: 'Contrast से/सबसे/वाला, bare-stem modals without ने, -ता था/रहा था, and अपना.',
+        unitIds: [
+          'lesson:a2-07-comparisons-and-shopping',
+          'lesson:a2-08-ability-permission-and-completion',
+          'lesson:a2-09-past-habits-and-ongoing-stories',
+        ],
+      },
+      {
+        title: 'Errands, conditionals, and festivals',
+        focus: 'Unify conjunct verbs, compound postpositions, अगर...तो, जो...वह, and causative pairs.',
+        unitIds: [
+          'lesson:a2-10-conjunct-verbs-and-daily-errands',
+          'lesson:a2-11-conditions-relatives-and-advice',
+          'lesson:a2-12-festivals-causatives-and-messages',
+        ],
+      },
+      {
+        title: 'Extended kinship, registers, and precision',
+        focus: 'Master paternal/maternal kinship, -कर sequencing, Shuddh vs colloquial doublets, presumptive होगा, and 1 to 100 fractions.',
+        unitIds: [
+          'lesson:a2-13-extended-family-and-kinship',
+          'lesson:a2-14-registers-presumptive-and-numbers',
+        ],
+      },
     ],
-    nextEvidence: 'Complete all 6 A2 units, self-review your writing and speaking prompts, and keep A1/A2 flashcards active.',
+    nextEvidence: 'Complete all 14 A2 units, self-review your writing and speaking prompts, and keep A1/A2 flashcards active.',
   },
   B1: {
     name: 'Threshold · Independent user',

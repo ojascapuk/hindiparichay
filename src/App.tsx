@@ -656,7 +656,7 @@ export default function App() {
                                     ? 'Cross-level enrichment: real word families, curated Word Forge, and sourced Hindi–Russian–English bridges.'
                                     : view === 'games'
                                       ? 'Untimed meaning practice, balanced word-class sorting, and morphology puzzles.'
-                                      : 'A flexible 12-week roadmap for Modern Standard Hindi taught through English and Russian.'}
+                                      : '24 complete A1 and A2 foundation units for Modern Standard Hindi taught through English and Russian.'}
                 </p>
               </div>
               <span className="level-pill">
@@ -676,6 +676,10 @@ export default function App() {
               onChange={chooseLevel}
               onCourse={() => navigate('course')}
               onSkills={() => navigate('skills')}
+              supportLang={preferences.supportLang}
+              showLatin={preferences.showLatin}
+              showCyrillic={preferences.showCyrillic}
+              speak={speak}
             />
           )}
 
@@ -841,7 +845,7 @@ export default function App() {
                             >
                               <div className="roadmap-top">
                                 <span className="eyebrow">
-                                  WEEK {String(lesson.weekNumber).padStart(2, '0')}
+                                  UNIT {String(lesson.weekNumber).padStart(2, '0')}
                                 </span>
                                 <span className="level-tag">{lesson.level}</span>
                               </div>
@@ -1236,7 +1240,7 @@ function ConversationLab({
           <div className="dialogue-heading">
             <div>
               <span className="eyebrow muted">
-                {lesson.level} · WEEK {String(lesson.weekNumber).padStart(2, '0')} · CONVERSATION{' '}
+                {lesson.level} · UNIT {String(lesson.weekNumber).padStart(2, '0')} · CONVERSATION{' '}
                 {String(index + 1).padStart(2, '0')} / {conversations.length}
               </span>
               <h2>

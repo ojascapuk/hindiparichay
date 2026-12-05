@@ -16,7 +16,7 @@ test("Vocabulary levels support Meaning Trail and Word-Class Orchard invariants"
   const vocab = readGen("levelVocabulary.json");
   for (const level of ["A1", "A2"]) {
     const items = vocab.levels[level];
-    assert.ok(items.length >= 80, `Expected >=80 items in ${level}`);
+    assert.ok(items.length >= 230, `Expected >=230 items in ${level}`);
 
     const enSet = new Set(items.map((w) => w.en.toLowerCase()));
     const ruSet = new Set(items.map((w) => w.ru.toLowerCase()));
@@ -57,8 +57,9 @@ test("All interactive checks and Word Forge targets have unique 10 XP IDs and 4 
       }
     }
   }
-  assert.deepEqual(counts, [18, 18, 18, 18]);
+  assert.deepEqual(counts, [39, 39, 39, 39]);
 
+  assert.equal(cb.forgeTargets.length, 20);
   for (const target of cb.forgeTargets) {
     assert.ok(!seenIds.has(target.id), `Duplicate forge id ${target.id}`);
     seenIds.add(target.id);
@@ -70,6 +71,7 @@ test("All interactive checks and Word Forge targets have unique 10 XP IDs and 4 
 
 test("Grammar Atlas covers 5 layers and 8 Hindi areas", () => {
   const atlas = readGen("grammarAtlas.json");
+  assert.ok(atlas.nodes.length >= 160);
   const layers = new Set(atlas.nodes.map((n) => n.layer));
   assert.deepEqual(
     new Set(["system", "area", "topic", "rule", "example"]),
@@ -81,11 +83,12 @@ test("Grammar Atlas covers 5 layers and 8 Hindi areas", () => {
 
 test("Reference tables and Word Workshop bridge cards cover all required categories", () => {
   const tables = readGen("referenceTables.json");
-  assert.equal(tables.tables.length, 6);
+  assert.equal(tables.tables.length, 10);
 
   const cb = readGen("connectionsAndBridges.json");
   assert.equal(cb.enrichmentScope, "cross-level-enrichment");
-  assert.equal(cb.connections.length, 4);
+  assert.equal(cb.connections.length, 8);
+  assert.equal(cb.bridgeCards.length, 24);
 
   const categories = new Set(cb.bridgeCards.map((c) => c.category));
   assert.deepEqual(

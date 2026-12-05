@@ -383,12 +383,14 @@ def build() -> dict:
     write_bytes_if_changed(SRC_GENERATED_DIR / "contentManifest.json", manifest_bytes)
 
     # Emit inspectable Markdown overview in content/generated/
+    a1_lessons = [l for l in lessons_doc["lessons"] if l["level"] == "A1"]
+    a2_lessons = [l for l in lessons_doc["lessons"] if l["level"] == "A2"]
     overview_lines = [
         "# HindiParichay Curriculum Graph Overview",
         "",
         f"- Nodes: `{manifest['nodeCount']}`",
         f"- Edges: `{manifest['edgeCount']}`",
-        f"- Foundational lessons: `{manifest['lessonCount']}` (A1: 6, A2: 6)",
+        f"- Foundational lessons: `{manifest['lessonCount']}` (A1: {len(a1_lessons)}, A2: {len(a2_lessons)})",
         f"- Curated vocabulary senses: `{manifest['vocabularyCount']}` (A1: {len(levels_vocab['A1'])}, A2: {len(levels_vocab['A2'])})",
         f"- Grammar atlas nodes: `{manifest['grammarNodeCount']}`",
         f"- Reference tables: `{manifest['referenceTableCount']}`",

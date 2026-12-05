@@ -1,37 +1,37 @@
 {
-  "bridgeCardCount": 12,
-  "edgeCount": 1056,
-  "forgeTargetCount": 8,
-  "grammarNodeCount": 92,
+  "bridgeCardCount": 24,
+  "edgeCount": 2646,
+  "forgeTargetCount": 20,
+  "grammarNodeCount": 160,
   "graphHashes": {
-    "edges.jsonl": "32bff107d8a6728fe88844fed9c9a56494dea04e7cfe19ff3ee683a58552bffe",
-    "nodes.jsonl": "c92e1b777379b78a149b5409db5aa6030ca94a261303b9a7e3d2072b1b79a42d"
+    "edges.jsonl": "cd980e3b9253473cafbb96a4fe104434cde622a11369aae947205a6e44751b2b",
+    "nodes.jsonl": "93d9dc770855c975d31ce5743a4e5e2e7ad3dc0fa1e8d08cd2a9033b350042c6"
   },
-  "lessonCount": 12,
-  "nodeCount": 478,
+  "lessonCount": 26,
+  "nodeCount": 1072,
   "projections": {
     "connectionsAndBridges.json": {
-      "bytes": 28143,
-      "sha256": "381c47325e7e64cd8ab70411a67f074e479bc6a48c514e84438ec9f6b3b7684c"
+      "bytes": 62828,
+      "sha256": "863f3381d46a37a9e2cf21a59bc9f666d693b02329b051a7a591c9fea3b0cade"
     },
     "grammarAtlas.json": {
-      "bytes": 94200,
-      "sha256": "9b9d81496dbdf8f7e17d937dbc8c1f581b40021dd159760d209f9d906964a880"
+      "bytes": 181173,
+      "sha256": "6aa6d5591cdb502a393fa49164090b4db00bf815d9a6835fbc9a9f74767ddfcc"
     },
     "levelVocabulary.json": {
-      "bytes": 189333,
-      "sha256": "73d0bfd12877dfb1d06e55829c59ae47eb08fca82d1048fd17143cb0cd4673eb"
+      "bytes": 517396,
+      "sha256": "26230a1625dc2971e4a3c87648ea05f1f228ec2fbf5601e2e7538bfc75a73472"
     },
     "linkedLessons.json": {
-      "bytes": 353543,
-      "sha256": "525f4c654099d71ec8225e54bb975f99a7a3c6d3b621ea59f657f454dcf1f8ba"
+      "bytes": 775890,
+      "sha256": "129e466b982026184d5cfecfc42a5c886865788d46a1d96f0d4f35465e098a23"
     },
     "referenceTables.json": {
-      "bytes": 28742,
-      "sha256": "39c281a9e6809426af8591dbe048b3569681b79c4844043ac0385b436f98d1c9"
+      "bytes": 64958,
+      "sha256": "0a7abae6de5fa14f17ec59a731b7462ea8d2d3bc0ad39acbfbb6d5103bedff8d"
     }
   },
-  "referenceTableCount": 6,
+  "referenceTableCount": 10,
   "version": 1,
-  "vocabularyCount": 188
+  "vocabularyCount": 486
 }

@@ -19,8 +19,8 @@ export const curriculum: readonly LevelModule[] = [
   {
     level: 'A1',
     status: 'available',
-    title: 'First connections and foundations',
-    goal: 'Handle everyday greetings, café orders, city directions, local shopping, home and family, and daily clock routines in Hindi.',
+    title: 'Complete A1 foundations (12 units)',
+    goal: 'Master Devanagari contrasts, greetings, cafés, directions, shopping, family, clock routines, numbers 0 to 100, weekdays, colours, clothes, meals, study, and weather across 12 foundation units.',
     units: course.filter((u) => u.level === 'A1'),
     linkedLessons: lessons.filter((l) => l.level === 'A1'),
     conversations: lessons.filter((l) => l.level === 'A1'),
@@ -30,8 +30,8 @@ export const curriculum: readonly LevelModule[] = [
   {
     level: 'A2',
     status: 'available',
-    title: 'Everyday independence',
-    goal: 'Handle train travel, health symptoms, weekend past stories with ने, invitations and plans, hotel stays, and conversation repair.',
+    title: 'Complete A2 independence (14 units)',
+    goal: 'Handle train travel, health experiencers, weekend stories with ने, invitations, hotel stays, repair, comparisons, modals, past aspect, errands, conditionals, festivals, extended kinship, diglossia registers, presumptive होना, and numbers 1 to 100 across 14 foundation units.',
     units: course.filter((u) => u.level === 'A2'),
     linkedLessons: lessons.filter((l) => l.level === 'A2'),
     conversations: lessons.filter((l) => l.level === 'A2'),

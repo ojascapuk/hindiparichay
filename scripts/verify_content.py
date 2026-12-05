@@ -163,15 +163,16 @@ def verify_all() -> None:
     vocab_proj = json.loads((SRC_GENERATED_DIR / "levelVocabulary.json").read_text(encoding="utf-8"))
     all_words = vocab_proj["levels"]["A1"] + vocab_proj["levels"]["A2"]
     word_by_id = {w["id"]: w for w in all_words}
-    for required_homograph in ("कल", "पर", "सोना", "आम"):
+    for required_homograph in ("कल", "पर", "सोना", "आम", "हार", "उत्तर", "फल", "मगर"):
         senses = [w for w in all_words if w["devanagari"] == required_homograph]
         assert len(senses) >= 2, f"Homograph {required_homograph} must have >=2 distinct senses"
     same_spelling_edges = [e for e in edges if e["type"] == "same-spelling"]
-    assert len(same_spelling_edges) >= 6, "Expected same-spelling edges across homographs"
+    assert len(same_spelling_edges) >= 10, "Expected same-spelling edges across homographs"
 
     # 5. Per-level class diversity and distinct glosses for Meaning Trail / Word-Class Orchard
     for lvl in ("A1", "A2"):
         items = vocab_proj["levels"][lvl]
+        assert len(items) >= 230, f"{lvl} must have >=230 vocabulary senses, got {len(items)}"
         classes = {w["wordClass"] for w in items}
         assert len(classes) >= 6, f"{lvl} must have >=6 word classes, got {classes}"
         en_glosses = [w["en"].lower() for w in items]
@@ -182,9 +183,10 @@ def verify_all() -> None:
     # 6. Lessons completeness, check distinctness, anti-spoiler, and balanced answer indices
     lessons_proj = json.loads((SRC_GENERATED_DIR / "linkedLessons.json").read_text(encoding="utf-8"))
     answer_counts = {0: 0, 1: 0, 2: 0, 3: 0}
+    expected_counts = {"A1": 12, "A2": 14}
     for lvl in ("A1", "A2"):
         lvl_lessons = lessons_proj["levels"][lvl]
-        assert len(lvl_lessons) == 6, f"Expected 6 {lvl} lessons"
+        assert len(lvl_lessons) == expected_counts[lvl], f"Expected {expected_counts[lvl]} {lvl} lessons"
         for l in lvl_lessons:
             assert l["courseStatus"] == "foundation"
             assert l["listening"]["ttsMode"] == "synthetic-browser-tts"
@@ -204,7 +206,7 @@ def verify_all() -> None:
                 sigs = {json.dumps(o, ensure_ascii=False, sort_keys=True) for o in chk["options"]}
                 assert len(sigs) == 4, f"Non-distinct options in {chk['id']}"
     for idx, cnt in answer_counts.items():
-        assert cnt >= 12, f"Unbalanced correctIndex {idx}: {cnt}"
+        assert cnt >= 36, f"Unbalanced correctIndex {idx}: {cnt}"
 
     # 7. SQLite FTS5 presence check
     assert SQLITE_PATH.exists(), "Missing .curriculum-cache/learning.sqlite"
@@ -219,7 +221,7 @@ def verify_all() -> None:
 
     print(
         f"Verified {len(nodes)} nodes, {len(edges)} edges, "
-        f"{len(all_words)} vocabulary entries, 12 lessons, and SQLite FTS5 index."
+        f"{len(all_words)} vocabulary entries, {manifest['lessonCount']} lessons, and SQLite FTS5 index."
     )
 
 

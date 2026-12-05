@@ -1,7 +1,9 @@
 import { ArrowRight, ArrowUpRight, BookOpen, Check, Clock3, MessageCircle, Sprout } from 'lucide-react';
+import { StructuralLeapPanel } from './BlueprintResources.js';
 import { curriculum, moduleFor } from './curriculum.js';
 import type { CefrLevel } from './levels.js';
 import { cefrStages } from './skills.js';
+import type { SupportLang } from './text.js';
 
 export function LevelPicker({
   level,
@@ -78,11 +80,19 @@ export function ModuleOverview({
   onChange,
   onCourse,
   onSkills,
+  supportLang,
+  showLatin,
+  showCyrillic,
+  speak,
 }: {
   level: CefrLevel;
   onChange: (level: CefrLevel) => void;
   onCourse: () => void;
   onSkills: () => void;
+  supportLang: SupportLang;
+  showLatin: boolean;
+  showCyrillic: boolean;
+  speak: (text: string) => void;
 }) {
   const available = curriculum.filter((module) => module.status !== 'planned');
   const planned = curriculum.filter((module) => module.status === 'planned');
@@ -203,6 +213,13 @@ export function ModuleOverview({
           </article>
         ))}
       </div>
+
+      <StructuralLeapPanel
+        supportLang={supportLang}
+        showLatin={showLatin}
+        showCyrillic={showCyrillic}
+        speak={speak}
+      />
 
       {planned.length > 0 && (
         <section className="future-chapters" aria-labelledby="future-title">

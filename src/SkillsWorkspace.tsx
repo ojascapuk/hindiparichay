@@ -11,6 +11,7 @@ import {
   PencilLine,
 } from 'lucide-react';
 import { SupportCopy } from './BilingualText.js';
+import { StudyBenchmarksPanel } from './BlueprintResources.js';
 import { course } from './data.js';
 import type { CefrLevel } from './levels.js';
 import { PracticePanel } from './PracticePanel.js';
@@ -159,6 +160,8 @@ export function SkillsWorkspace({
               <ArrowRight size={16} />
             </button>
           </div>
+
+          <StudyBenchmarksPanel supportLang={supportLang} />
         </>
       )}
 

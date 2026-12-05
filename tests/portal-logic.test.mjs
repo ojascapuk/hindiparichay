@@ -35,6 +35,7 @@ import {
   parseProgress,
   schedule,
 } from "../.test-build/progress.js";
+import { affixes, morphologyQuestions } from "../.test-build/relations.js";
 import { HindiSpeechPlayer, speechChunks } from "../.test-build/speech.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -159,9 +160,14 @@ test("Preferences and hi-IN speech player behave safely", () => {
 test("Grammar atlas and source files keep clean HindiParichay hygiene", () => {
   assert.equal(grammarChildren(grammarRootId).length, 8);
   assert.ok(grammarSearch("पानी").length >= 1);
-  assert.equal(lessons.length, 12);
+  assert.equal(lessons.length, 26);
+  assert.equal(affixes.length, 10);
+  assert.equal(morphologyQuestions.length, 28);
+  const morphCounts = [0, 0, 0, 0];
+  for (const mq of morphologyQuestions) morphCounts[mq.correctIndex] += 1;
+  assert.deepEqual(morphCounts, [7, 7, 7, 7]);
 
-  // Ensure zero PDF/book leakage or Russian-exam leakage in src/
+  // Ensure zero PDF/book/textbook leakage or Russian-exam leakage in src/
   const srcDir = path.join(REPO_ROOT, "src");
   for (const file of fs.readdirSync(srcDir)) {
     if (!file.endsWith(".ts") && !file.endsWith(".tsx")) continue;
@@ -169,5 +175,6 @@ test("Grammar atlas and source files keep clean HindiParichay hygiene", () => {
     assert.ok(!/\.pdf\b/i.test(text), `PDF reference found in src/${file}`);
     assert.ok(!/curriculum-work/i.test(text), `curriculum-work reference found in src/${file}`);
     assert.ok(!/\bTORFL\b/i.test(text), `TORFL reference found in src/${file}`);
+    assert.ok(!/(Rupert Snell|Complete Hindi|SOAS|King's College|Lenguia|Flowzy)/i.test(text), `Source reference found in src/${file}`);
   }
 });

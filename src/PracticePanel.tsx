@@ -121,7 +121,7 @@ export function PracticePanel({
       <div className="book-practice-heading">
         <div>
           <span className="eyebrow muted">
-            {unit.level} · WEEK {unit.weekNumber} · FIVE-SKILL PRACTICE
+            {unit.level} · UNIT {unit.weekNumber} · FIVE-SKILL PRACTICE
           </span>
           <h2>
             <span lang="hi">{unit.hindiTitle}</span> ·{' '}

@@ -58,14 +58,22 @@ class TestContentPipeline(unittest.TestCase):
         self.assertEqual(set(groups["सोना"]), {"word:sona-to-sleep", "word:sona-gold"})
         self.assertIn("आम", groups)
         self.assertEqual(set(groups["आम"]), {"word:aam-mango", "word:aam-common"})
+        self.assertIn("हार", groups)
+        self.assertEqual(set(groups["हार"]), {"word:haar-defeat", "word:haar-garland"})
+        self.assertIn("उत्तर", groups)
+        self.assertEqual(set(groups["उत्तर"]), {"word:uttar-answer", "word:uttar-north"})
+        self.assertIn("फल", groups)
+        self.assertEqual(set(groups["फल"]), {"word:phal", "word:phal-result"})
+        self.assertIn("मगर", groups)
+        self.assertEqual(set(groups["मगर"]), {"word:magar-but", "word:magar-crocodile"})
 
     def test_lessons_12_week_five_skill_parity(self):
         proj = json.loads((REPO_ROOT / "src" / "generated" / "linkedLessons.json").read_text(encoding="utf-8"))
         a1 = proj["levels"]["A1"]
         a2 = proj["levels"]["A2"]
-        self.assertEqual(len(a1), 6)
-        self.assertEqual(len(a2), 6)
-        self.assertEqual([l["weekNumber"] for l in a1 + a2], list(range(1, 13)))
+        self.assertEqual(len(a1), 12)
+        self.assertEqual(len(a2), 14)
+        self.assertEqual([l["weekNumber"] for l in a1 + a2], list(range(1, 27)))
         idx_counts = {0: 0, 1: 0, 2: 0, 3: 0}
         for lesson in a1 + a2:
             self.assertEqual(lesson["courseStatus"], "foundation")
@@ -79,14 +87,14 @@ class TestContentPipeline(unittest.TestCase):
             self.assertTrue(lesson["speakingPrompt"]["modelResponse"]["hi"])
             for chk in list(lesson["checks"]) + list(lesson["reading"]["checks"]) + [lesson["listening"]["check"]]:
                 idx_counts[chk["correctIndex"]] += 1
-        self.assertEqual(idx_counts, {0: 18, 1: 18, 2: 18, 3: 18})
+        self.assertEqual(idx_counts, {0: 39, 1: 39, 2: 39, 3: 39})
 
     def test_sqlite_fts5_multilingual_search(self):
         db_path = REPO_ROOT / ".curriculum-cache" / "learning.sqlite"
         self.assertTrue(db_path.exists())
         conn = sqlite3.connect(db_path)
         try:
-            for query in ("चाय", "chaay", "чай", "mango", "вокзал"):
+            for query in ("चाय", "chaay", "чай", "mango", "вокзал", "बचपन", "दिवाली", "अख़बार", "मामा"):
                 rows = conn.execute(
                     "SELECT id FROM nodes_fts WHERE nodes_fts MATCH ?", (query,)
                 ).fetchall()

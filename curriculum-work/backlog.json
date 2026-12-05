@@ -48,6 +48,20 @@
       "status": "done"
     },
     {
+      "id": "backlog:a1-a2-full-foundation-expansion",
+      "priority": "P0",
+      "completionCriterion": "Expand A1 and A2 foundations to 24 five-skill units, 415 vocabulary entries, 148 Grammar Atlas nodes, 8 reference tables, 6 connection diagrams, 16 forge targets, 20 bridge cards, and 24 Pattern Detective puzzles.",
+      "dependencyIds": ["backlog:portal-frontend-ui"],
+      "status": "done"
+    },
+    {
+      "id": "backlog:a1-a2-blueprint-resources-upgrade",
+      "priority": "P0",
+      "completionCriterion": "Add detailed CEFR A1-A2 blueprint resources: 486 vocabulary entries, 26 five-skill units, 160 Grammar Atlas nodes, 10 reference tables (extended kinship and diglossia spectrum), 8 connections, 20 forge targets, 24 bridges, 28 Pattern Detective puzzles, and 3 interactive portal resource panels.",
+      "dependencyIds": ["backlog:a1-a2-full-foundation-expansion"],
+      "status": "done"
+    },
+    {
       "id": "backlog:b1-c2-focused-lessons",
       "priority": "P2",
       "completionCriterion": "Author B1 to C2 Focused lessons and ingest any source PDFs added to material/ or materials/.",

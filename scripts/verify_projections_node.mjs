@@ -81,8 +81,9 @@ const vocab = JSON.parse(fs.readFileSync(path.join(SRC_GEN_DIR, "levelVocabulary
 const lessons = JSON.parse(fs.readFileSync(path.join(SRC_GEN_DIR, "linkedLessons.json"), "utf8"));
 
 const answerCounts = [0, 0, 0, 0];
+const expectedLessons = { A1: 12, A2: 14 };
 for (const lvl of ["A1", "A2"]) {
-  assert(lessons.levels[lvl].length === 6, `Expected 6 ${lvl} lessons`);
+  assert(lessons.levels[lvl].length === expectedLessons[lvl], `Expected ${expectedLessons[lvl]} ${lvl} lessons`);
   for (const lesson of lessons.levels[lvl]) {
     const checks = [...lesson.checks, ...lesson.reading.checks, lesson.listening.check];
     for (const chk of checks) {
@@ -94,14 +95,15 @@ for (const lvl of ["A1", "A2"]) {
     }
   }
   const items = vocab.levels[lvl];
+  assert(items.length >= 230, `Expected >=230 items in ${lvl}`);
   const classes = new Set(items.map((w) => w.wordClass));
   assert(classes.size >= 6, `Expected >=6 word classes in ${lvl}`);
 }
 for (let i = 0; i < 4; i += 1) {
-  assert(answerCounts[i] >= 12, `Unbalanced correctIndex ${i}: ${answerCounts[i]}`);
+  assert(answerCounts[i] >= 36, `Unbalanced correctIndex ${i}: ${answerCounts[i]}`);
 }
 
-for (const homograph of ["कल", "पर", "सोना", "आम"]) {
+for (const homograph of ["कल", "पर", "सोना", "आम", "हार", "उत्तर", "फल", "मगर"]) {
   assert(
     Array.isArray(vocab.homographGroups[homograph]) && vocab.homographGroups[homograph].length >= 2,
     `Missing homograph group for ${homograph}`

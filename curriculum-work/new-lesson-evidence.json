@@ -5,62 +5,240 @@
     "lesson:a1-01-first-connections": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["SOV copula हूँ/है/हो/हैं", "आप plural agreement", "EN/RU contrast bridge"]
+      "verifiedConstraints": [
+        "SOV copula हूँ/है/हो/हैं",
+        "आप plural agreement",
+        "EN/RU contrast bridge"
+      ]
     },
     "lesson:a1-02-chai-stall-cafe": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["दही/पानी masculine exceptions", "चाय/कॉफ़ी/रोटी feminine", "dative चाहिए/पसंद"]
+      "verifiedConstraints": [
+        "दही/पानी masculine exceptions",
+        "चाय/कॉफ़ी/रोटी feminine",
+        "dative चाहिए/पसंद"
+      ]
     },
     "lesson:a1-03-city-directions": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["postpositions post-nominal", "कमरा->कमरे oblique singular", "यह->इस demonstrative oblique"]
+      "verifiedConstraints": [
+        "postpositions post-nominal",
+        "कमरा->कमरे oblique singular",
+        "यह->इस demonstrative oblique"
+      ]
     },
     "lesson:a1-04-local-market-shop": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["कितने का/की/के agreement", "केला->केले, रुपया->रुपये", "chandrabindu in महँगा"]
+      "verifiedConstraints": [
+        "कितने का/की/के agreement",
+        "केला->केले, रुपया->रुपये",
+        "chandrabindu in महँगा"
+      ]
     },
     "lesson:a1-05-home-and-family": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["का/के/की possessed-noun agreement", "पिता unmarked masculine", "के पास vs family possession"]
+      "verifiedConstraints": [
+        "का/के/की possessed-noun agreement",
+        "पिता unmarked masculine",
+        "के पास vs family possession"
+      ]
     },
     "lesson:a1-06-daily-routine": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["एक बजा है vs दो बजे हैं", "डेढ़, ढाई, साढ़े", "habitual -ता/-ती/-ते + होना"]
+      "verifiedConstraints": [
+        "एक बजा है vs दो बजे हैं",
+        "डेढ़, ढाई, साढ़े",
+        "habitual -ता/-ती/-ते + होना"
+      ]
     },
     "lesson:a2-01-travel-train-tickets": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["progressive रहा/रही/रहे", "obligative होना/पड़ना agreement", "प्लेटफ़ॉर्म nukta फ़"]
+      "verifiedConstraints": [
+        "progressive रहा/रही/रहे",
+        "obligative होना/पड़ना agreement",
+        "प्लेटफ़ॉर्म nukta फ़"
+      ]
     },
     "lesson:a2-02-practical-health-needs": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["को experiencer मुझे बुखार है", "मेरे सिर में दर्द है", "बुखार/दर्द masc vs दवाई/तबीयत/सर्दी/खाँसी fem"]
+      "verifiedConstraints": [
+        "को experiencer मुझे बुखार है",
+        "मेरे सिर में दर्द है",
+        "बुखार/दर्द masc vs दवाई/तबीयत/सर्दी/खाँसी fem"
+      ]
     },
     "lesson:a2-03-weekend-stories": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["split-ergative ने object agreement", "intransitives without ने", "था/थी/थे/थीं", "पर homograph contrast"]
+      "verifiedConstraints": [
+        "split-ergative ने object agreement",
+        "intransitives without ने",
+        "था/थी/थे/थीं",
+        "पर homograph contrast"
+      ]
     },
     "lesson:a2-04-invitations-and-plans": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["future -गा/-गी/-गे", "subjunctive invitations", "क्योंकि vs इसलिए"]
+      "verifiedConstraints": [
+        "future -गा/-गी/-गे",
+        "subjunctive invitations",
+        "क्योंकि vs इसलिए"
+      ]
     },
     "lesson:a2-05-hotel-stay": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["कीजिए/दीजिए/लीजिए polite imperatives", "नहीं चल रहा है", "सोना homograph contrast"]
+      "verifiedConstraints": [
+        "कीजिए/दीजिए/लीजिए polite imperatives",
+        "नहीं चल रहा है",
+        "सोना homograph contrast"
+      ]
     },
     "lesson:a2-06-conversation-repair": {
       "authoringMode": "original-trilingual-spine",
       "sourceBookPages": [],
-      "verifiedConstraints": ["समझना intransitive past without ने", "कि complementiser", "मेरे विचार से opinion frame"]
+      "verifiedConstraints": [
+        "समझना intransitive past without ने",
+        "कि complementiser",
+        "मेरे विचार से opinion frame"
+      ]
+    },
+    "lesson:a1-07-devanagari-and-sounds": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "independent vowels vs matras",
+        "halant conjuncts",
+        "chandrabindu vs anusvara",
+        "nukta minimal contrasts"
+      ]
+    },
+    "lesson:a1-08-numbers-days-and-calendar": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "0 to 100 lexical numerals",
+        "agreeing ordinals पहला/दूसरा/तीसरा",
+        "weekdays with को"
+      ]
+    },
+    "lesson:a1-09-people-colours-and-clothes": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "variable -आ/-ए/-ई vs invariant adjectives",
+        "oblique adjective lockstep agreement",
+        "unmarked kin चाचा"
+      ]
+    },
+    "lesson:a1-10-food-meals-and-cooking": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "polite -इए imperatives",
+        "मत vs नहीं negation split",
+        "दही masculine exception"
+      ]
+    },
+    "lesson:a1-11-work-study-and-languages": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "dative को + भाषा आना",
+        "क्यों placement",
+        "study and office lexicon"
+      ]
+    },
+    "lesson:a1-12-weather-hobbies-and-free-time": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "weather होना/पड़ना/चलना",
+        "अच्छा लगना with infinitives",
+        "introductory भी and ही"
+      ]
+    },
+    "lesson:a2-07-comparisons-and-shopping": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "comparative से after oblique noun",
+        "superlative सबसे",
+        "-वाला/-वाली/-वाले agreement"
+      ]
+    },
+    "lesson:a2-08-ability-permission-and-completion": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "bare-stem सकना/पाना/चुकना without ने",
+        "-ने लगना inceptive",
+        "-ने देना permissive"
+      ]
+    },
+    "lesson:a2-09-past-habits-and-ongoing-stories": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "past habitual -ता था",
+        "past progressive रहा था",
+        "reflexive अपना agreement",
+        "जब...तब"
+      ]
+    },
+    "lesson:a2-10-conjunct-verbs-and-daily-errands": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "conjunct Noun+करना gender (मदद की)",
+        "का इंतज़ार करना linking",
+        "compound postpositions के बारे में / की वजह से / के बीच"
+      ]
+    },
+    "lesson:a2-11-conditions-relatives-and-advice": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "paired अगर...तो conditionals",
+        "relative-correlative जो...वह / जहाँ...वहाँ",
+        "नहीं तो consequences"
+      ]
+    },
+    "lesson:a2-12-festivals-causatives-and-messages": {
+      "authoringMode": "original-trilingual-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "-आ- causative pairs (बनना/बनाना, सीखना/सिखाना, पढ़ना/पढ़ाना)",
+        "reported speech कि keeping tense",
+        "तक and सिर्फ़"
+      ]
+    },
+    "lesson:a2-13-extended-family-and-kinship": {
+      "authoringMode": "blueprint-aligned-original-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "paternal vs maternal kinship grid",
+        "-कर and करके conjunctive participle",
+        "three-way possession मेरा / के पास / को",
+        "मगर homograph contrast"
+      ]
+    },
+    "lesson:a2-14-registers-presumptive-and-numbers": {
+      "authoringMode": "blueprint-aligned-original-spine",
+      "sourceBookPages": [],
+      "verifiedConstraints": [
+        "colloquial Hindustani vs Shuddh vs urban Hinglish doublets",
+        "presumptive होगा/होगी/होंगे",
+        "irregular 1-100 (43, 53, 59, 95) and डेढ़/ढाई/सवा/पौने"
+      ]
     }
   }
 }
